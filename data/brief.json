@@ -1,146 +1,146 @@
 {
- "generated": "2026-11-30T22:52:22.499Z",
- "date": "2026-11-30",
- "word": "STAY IN",
- "grade": "stay",
- "score": 35,
- "headline": "Coffee first.",
+ "generated": "2026-12-02T07:13:37.956Z",
+ "date": "2026-12-02",
+ "word": "GO",
+ "grade": "go",
+ "score": 85,
+ "headline": "Get out there.",
  "why": [
-  "rain likely",
-  "4 notable reports nearby"
+  "calm winds",
+  "5 notable reports nearby"
  ],
- "whyLine": "A 9 mph breeze and rain is likely at sunrise, 46°. 4 unusual birds were reported nearby this week. Coffee first; watch the feeder and try tomorrow.",
- "wear": "46° at sunrise: a light jacket, rain shell, binoculars optional.",
- "firstSong": "6:21 AM",
- "leaveBy": "6:46 AM",
+ "whyLine": "Calm and dry at sunrise, 26°. 5 unusual birds were reported nearby this week. Worth getting out.",
+ "wear": "26° at sunrise, 41° later: winter coat, gloves and a hat, a thermos, binoculars optional.",
+ "firstSong": "6:23 AM",
+ "leaveBy": "6:48 AM",
  "lookFor": [
   {
    "key": "feeder birds",
-   "count": 12,
+   "count": 13,
    "species": [
+    "Northern Cardinal",
     "Black-capped Chickadee",
+    "Winter Wren",
+    "Mourning Dove",
+    "Cedar Waxwing",
+    "Blue Jay",
     "Tufted Titmouse",
     "White-breasted Nuthatch",
-    "Red-breasted Nuthatch",
-    "Mourning Dove",
-    "Blue Jay",
-    "Brown Creeper",
-    "Northern Cardinal",
-    "Carolina Wren",
     "Northern Mockingbird",
     "Rock Pigeon",
-    "Cedar Waxwing"
+    "Red-breasted Nuthatch",
+    "Brown Creeper",
+    "Carolina Wren"
    ],
    "label": "feeder birds",
    "tip": "Chickadees, titmice and nuthatches lead the mixed flocks. Follow the chickadees."
   },
   {
-   "key": "waterfowl",
+   "key": "sparrows",
    "count": 8,
    "species": [
-    "Canada Goose",
-    "Ring-necked Duck",
-    "Mallard",
-    "American Black Duck",
-    "Hooded Merganser",
-    "Common Goldeneye",
-    "Common Loon",
-    "Common Merganser"
-   ],
-   "label": "waterfowl",
-   "tip": "Scan the water from one spot for a few minutes. Ducks come in groups; count the different kinds."
-  },
-  {
-   "key": "sparrows",
-   "count": 6,
-   "species": [
-    "Dark-eyed Junco",
     "White-throated Sparrow",
-    "Snow Bunting",
+    "Dark-eyed Junco",
+    "House Sparrow",
     "American Tree Sparrow",
     "Song Sparrow",
-    "House Sparrow"
+    "Swamp Sparrow",
+    "Snow Bunting",
+    "White-crowned Sparrow"
    ],
    "label": "sparrows",
    "tip": "Little brown birds in the weeds and at the feeder. Look for stripes on the head."
+  },
+  {
+   "key": "waterfowl",
+   "count": 8,
+   "species": [
+    "Common Merganser",
+    "Canada Goose",
+    "American Black Duck",
+    "Hooded Merganser",
+    "Mallard",
+    "Ring-necked Duck",
+    "Greater Scaup",
+    "Common Goldeneye"
+   ],
+   "label": "waterfowl",
+   "tip": "Scan the water from one spot for a few minutes. Ducks come in groups; count the different kinds."
   }
  ],
- "groupsLine": "Most likely: feeder birds (12 kinds reported), waterfowl (8 kinds reported), sparrows (6 kinds reported).",
+ "groupsLine": "Most likely: feeder birds (13 kinds reported), sparrows (8 kinds reported), waterfowl (8 kinds reported).",
  "soaring": {
-  "rating": "poor",
+  "rating": "good",
   "why": [
-   "overcast",
-   "little warm-up",
-   "a light breeze"
+   "sunny by midday",
+   "a 15° warm-up",
+   "dead calm"
   ],
-  "line": "Poor soaring day for hawks: overcast, little warm-up, a light breeze."
+  "line": "Good soaring day for hawks: sunny by midday, a 15° warm-up, dead calm. Thermals build late morning, so 10 AM to 2 PM beats dawn for hawks."
  },
- "tomorrow": {
-  "score": 80,
-  "grade": "go",
-  "word": "GO",
-  "headline": "Get out there.",
-  "why": [
-   "dry",
-   "fallwind",
-   "notable"
-  ],
-  "temp": 32,
-  "wind": 10,
-  "rain": 0
- },
+ "tomorrow": null,
  "wx": {
-  "temp": 46,
-  "wind": 9,
-  "windDir": 144,
-  "rain": 91,
-  "cloud": 100,
-  "cloudMid": 100,
-  "windMid": 5,
-  "high": 51,
-  "low": 33,
-  "sunrise": "07:01",
+  "temp": 26,
+  "wind": 2,
+  "windDir": 294,
+  "rain": 3,
+  "cloud": 54,
+  "cloudMid": 0,
+  "windMid": 1,
+  "high": 41,
+  "low": 22,
+  "sunrise": "07:03",
   "sunset": "16:13",
-  "date": "2026-11-30"
+  "date": "2026-12-02"
  },
  "spots": [
-  {
-   "name": "Simon Pearce",
-   "locId": "L2876751",
-   "lat": 43.516484,
-   "lng": -72.401556,
-   "species": 9
-  },
   {
    "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
    "locId": "L752029",
    "lat": 43.4844036,
    "lng": -72.393348,
-   "species": 5
-  },
-  {
-   "name": "piney",
-   "locId": "L22743182",
-   "lat": 43.7125397,
-   "lng": -72.317421,
-   "species": 4
-  },
-  {
-   "name": "Huntley Street",
-   "locId": "L2014932",
-   "lat": 43.71941,
-   "lng": -72.31385,
-   "species": 4
+   "species": 11
   },
   {
    "name": "Wilder Dam--boat ramp",
    "locId": "L687022",
    "lat": 43.6744694,
    "lng": -72.3030036,
+   "species": 7
+  },
+  {
+   "name": "287 Morrison Rd, West Windsor US-VT 43.51909, -72.46651",
+   "locId": "L54200720",
+   "lat": 43.51909,
+   "lng": -72.466515,
+   "species": 6
+  },
+  {
+   "name": "Co-op Community Garden and Fields",
+   "locId": "L2362933",
+   "lat": 43.6984257,
+   "lng": -72.3146135,
    "species": 4
+  },
+  {
+   "name": "North Hartland Dam",
+   "locId": "L165341",
+   "lat": 43.6042,
+   "lng": -72.361,
+   "species": 3
   }
  ],
  "notable": [
+  {
+   "comName": "Yellow-rumped Warbler",
+   "howMany": 1,
+   "locName": "Borwell Bldg",
+   "obsDt": "2026-12-01 12:35",
+   "subId": "S414410578",
+   "locId": "L59067656",
+   "lat": 43.673653,
+   "lng": -72.272333
+  },
   {
    "comName": "Swamp Sparrow",
    "howMany": 1,
@@ -183,59 +183,61 @@
   }
  ],
  "recent": [
+  "White-throated Sparrow",
+  "Northern Cardinal",
+  "American Crow",
   "Black-capped Chickadee",
+  "Winter Wren",
+  "Mourning Dove",
+  "European Starling",
+  "American Robin",
+  "Cedar Waxwing",
+  "Common Merganser",
+  "Bald Eagle",
+  "Red-bellied Woodpecker",
+  "Hairy Woodpecker",
+  "Blue Jay",
+  "Common Raven",
   "Tufted Titmouse",
   "White-breasted Nuthatch",
-  "Red-breasted Nuthatch",
-  "Canada Goose",
-  "Mourning Dove",
-  "Bald Eagle",
-  "Red-tailed Hawk",
-  "Blue Jay",
-  "American Crow",
-  "Brown Creeper",
   "Dark-eyed Junco",
-  "Northern Cardinal",
-  "Red-bellied Woodpecker",
+  "Red-tailed Hawk",
   "Downy Woodpecker",
-  "American Robin",
-  "White-throated Sparrow",
-  "Ring-necked Duck",
+  "Eastern Bluebird",
   "American Goldfinch",
-  "Snow Bunting",
-  "Carolina Wren",
-  "House Finch",
-  "Mallard",
+  "Canada Goose",
   "American Black Duck",
   "Hooded Merganser",
-  "Common Raven",
-  "Hairy Woodpecker",
-  "European Starling",
-  "Wild Turkey",
-  "Northern Mockingbird",
   "Great Blue Heron",
+  "House Sparrow",
+  "House Finch",
   "American Tree Sparrow",
+  "Wild Turkey",
+  "Mallard",
+  "Ring-necked Duck",
+  "Greater Scaup",
+  "Common Goldeneye",
+  "Pileated Woodpecker",
+  "Northern Mockingbird",
+  "Belted Kingfisher",
   "Song Sparrow",
   "Rock Pigeon",
-  "Pine Siskin",
-  "Eastern Bluebird",
-  "Cedar Waxwing",
-  "Purple Finch",
+  "Cooper's Hawk",
+  "Red-breasted Nuthatch",
+  "Brown Creeper",
+  "Swamp Sparrow",
+  "Snow Bunting",
+  "Carolina Wren",
   "Red-winged Blackbird",
-  "Pileated Woodpecker",
-  "House Sparrow",
+  "White-crowned Sparrow",
+  "Pine Siskin",
+  "Purple Finch",
   "Common Grackle",
   "Hermit Thrush",
-  "Belted Kingfisher",
   "Sharp-shinned Hawk",
-  "Northern Flicker",
-  "Cooper's Hawk",
-  "Common Goldeneye",
-  "Common Loon",
-  "Common Merganser",
-  "Barred Owl"
+  "Northern Flicker"
  ],
- "recentCount": 51,
+ "recentCount": 53,
  "errors": [],
  "engine": 2
 }
