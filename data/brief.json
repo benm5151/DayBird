@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-02T07:13:37.956Z",
- "date": "2026-12-02",
+ "generated": "2026-12-03T12:00:15.519Z",
+ "date": "2026-12-03",
  "word": "GO",
  "grade": "go",
  "score": 85,
  "headline": "Get out there.",
  "why": [
   "calm winds",
-  "5 notable reports nearby"
+  "3 notable reports nearby"
  ],
- "whyLine": "Calm and dry at sunrise, 26°. 5 unusual birds were reported nearby this week. Worth getting out.",
- "wear": "26° at sunrise, 41° later: winter coat, gloves and a hat, a thermos, binoculars optional.",
- "firstSong": "6:23 AM",
- "leaveBy": "6:48 AM",
+ "whyLine": "Calm and dry at sunrise, 28°. 3 unusual birds were reported nearby this week. Worth getting out.",
+ "wear": "28° at sunrise, 50° later: winter coat, gloves and a hat, a thermos, binoculars optional.",
+ "firstSong": "6:24 AM",
+ "leaveBy": "6:49 AM",
  "lookFor": [
   {
    "key": "feeder birds",
@@ -20,117 +20,126 @@
    "species": [
     "Northern Cardinal",
     "Black-capped Chickadee",
-    "Winter Wren",
-    "Mourning Dove",
     "Cedar Waxwing",
     "Blue Jay",
+    "Rock Pigeon",
     "Tufted Titmouse",
     "White-breasted Nuthatch",
-    "Northern Mockingbird",
-    "Rock Pigeon",
     "Red-breasted Nuthatch",
+    "Northern Mockingbird",
     "Brown Creeper",
-    "Carolina Wren"
+    "Carolina Wren",
+    "Mourning Dove",
+    "Winter Wren"
    ],
    "label": "feeder birds",
    "tip": "Chickadees, titmice and nuthatches lead the mixed flocks. Follow the chickadees."
   },
   {
-   "key": "sparrows",
-   "count": 8,
-   "species": [
-    "White-throated Sparrow",
-    "Dark-eyed Junco",
-    "House Sparrow",
-    "American Tree Sparrow",
-    "Song Sparrow",
-    "Swamp Sparrow",
-    "Snow Bunting",
-    "White-crowned Sparrow"
-   ],
-   "label": "sparrows",
-   "tip": "Little brown birds in the weeds and at the feeder. Look for stripes on the head."
-  },
-  {
    "key": "waterfowl",
    "count": 8,
    "species": [
+    "Mallard",
+    "Hooded Merganser",
+    "Ring-necked Duck",
     "Common Merganser",
     "Canada Goose",
     "American Black Duck",
-    "Hooded Merganser",
-    "Mallard",
-    "Ring-necked Duck",
     "Greater Scaup",
     "Common Goldeneye"
    ],
    "label": "waterfowl",
    "tip": "Scan the water from one spot for a few minutes. Ducks come in groups; count the different kinds."
+  },
+  {
+   "key": "sparrows",
+   "count": 7,
+   "species": [
+    "American Tree Sparrow",
+    "Dark-eyed Junco",
+    "Song Sparrow",
+    "White-throated Sparrow",
+    "House Sparrow",
+    "Swamp Sparrow",
+    "Snow Bunting"
+   ],
+   "label": "sparrows",
+   "tip": "Little brown birds in the weeds and at the feeder. Look for stripes on the head."
   }
  ],
- "groupsLine": "Most likely: feeder birds (13 kinds reported), sparrows (8 kinds reported), waterfowl (8 kinds reported).",
+ "groupsLine": "Most likely: feeder birds (13 kinds reported), waterfowl (8 kinds reported), sparrows (7 kinds reported).",
  "soaring": {
   "rating": "good",
   "why": [
    "sunny by midday",
-   "a 15° warm-up",
-   "dead calm"
+   "a 22° warm-up",
+   "a light breeze"
   ],
-  "line": "Good soaring day for hawks: sunny by midday, a 15° warm-up, dead calm. Thermals build late morning, so 10 AM to 2 PM beats dawn for hawks."
+  "line": "Good soaring day for hawks: sunny by midday, a 22° warm-up, a light breeze. Thermals build late morning, so 10 AM to 2 PM beats dawn for hawks."
  },
  "tomorrow": null,
  "wx": {
-  "temp": 26,
-  "wind": 2,
-  "windDir": 294,
-  "rain": 3,
-  "cloud": 54,
-  "cloudMid": 0,
-  "windMid": 1,
-  "high": 41,
-  "low": 22,
-  "sunrise": "07:03",
-  "sunset": "16:13",
-  "date": "2026-12-02"
+  "temp": 28,
+  "wind": 4,
+  "windDir": 84,
+  "rain": 1,
+  "cloud": 25,
+  "cloudMid": 2,
+  "windMid": 6,
+  "high": 50,
+  "low": 25,
+  "sunrise": "07:04",
+  "sunset": "16:12",
+  "date": "2026-12-03"
  },
  "spots": [
-  {
-   "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
-   "locId": "L752029",
-   "lat": 43.4844036,
-   "lng": -72.393348,
-   "species": 11
-  },
   {
    "name": "Wilder Dam--boat ramp",
    "locId": "L687022",
    "lat": 43.6744694,
    "lng": -72.3030036,
-   "species": 7
+   "species": 14
   },
   {
-   "name": "287 Morrison Rd, West Windsor US-VT 43.51909, -72.46651",
-   "locId": "L54200720",
-   "lat": 43.51909,
-   "lng": -72.466515,
+   "name": "Vermont Center for Ecostudies Office",
+   "locId": "L461502",
+   "lat": 43.6961141,
+   "lng": -72.3197365,
    "species": 6
-  },
-  {
-   "name": "Co-op Community Garden and Fields",
-   "locId": "L2362933",
-   "lat": 43.6984257,
-   "lng": -72.3146135,
-   "species": 4
   },
   {
    "name": "North Hartland Dam",
    "locId": "L165341",
    "lat": 43.6042,
    "lng": -72.361,
+   "species": 5
+  },
+  {
+   "name": "163 Clay Hill Rd, Hartland US-VT (43.5938,-72.3811)",
+   "locId": "L17454648",
+   "lat": 43.593774,
+   "lng": -72.381062,
+   "species": 3
+  },
+  {
+   "name": "230 Elm St, Norwich",
+   "locId": "L297975",
+   "lat": 43.7099964,
+   "lng": -72.320131,
    "species": 3
   }
  ],
  "notable": [
+  {
+   "comName": "Ruby-crowned Kinglet",
+   "howMany": 1,
+   "locName": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
+   "obsDt": "2026-12-02 12:38",
+   "subId": "S414597878",
+   "locId": "L47800014",
+   "lat": 43.517208,
+   "lng": -72.401711
+  },
   {
    "comName": "Yellow-rumped Warbler",
    "howMany": 1,
@@ -150,94 +159,59 @@
    "locId": "L2876751",
    "lat": 43.516484,
    "lng": -72.401556
-  },
-  {
-   "comName": "White-crowned Sparrow",
-   "howMany": 2,
-   "locName": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
-   "obsDt": "2026-11-29 14:15",
-   "subId": "S414086833",
-   "locId": "L752029",
-   "lat": 43.4844036,
-   "lng": -72.393348
-  },
-  {
-   "comName": "White-crowned Sparrow",
-   "howMany": 1,
-   "locName": "Wilder Dam--boat ramp",
-   "obsDt": "2026-11-29 12:05",
-   "subId": "S414045177",
-   "locId": "L687022",
-   "lat": 43.6744694,
-   "lng": -72.3030036
-  },
-  {
-   "comName": "Hermit Thrush",
-   "howMany": 1,
-   "locName": "44 Britton Ln, Lyme",
-   "obsDt": "2026-11-29 09:26",
-   "subId": "S413994149",
-   "locId": "L16789757",
-   "lat": 43.818742,
-   "lng": -72.156535
   }
  ],
  "recent": [
-  "White-throated Sparrow",
+  "Mallard",
   "Northern Cardinal",
   "American Crow",
   "Black-capped Chickadee",
-  "Winter Wren",
-  "Mourning Dove",
-  "European Starling",
   "American Robin",
   "Cedar Waxwing",
-  "Common Merganser",
-  "Bald Eagle",
-  "Red-bellied Woodpecker",
-  "Hairy Woodpecker",
+  "House Finch",
+  "Purple Finch",
+  "Hooded Merganser",
   "Blue Jay",
   "Common Raven",
+  "American Goldfinch",
+  "Red-tailed Hawk",
+  "Ring-necked Duck",
+  "Common Merganser",
+  "Rock Pigeon",
   "Tufted Titmouse",
   "White-breasted Nuthatch",
+  "Red-breasted Nuthatch",
+  "Northern Mockingbird",
+  "American Tree Sparrow",
   "Dark-eyed Junco",
-  "Red-tailed Hawk",
-  "Downy Woodpecker",
-  "Eastern Bluebird",
-  "American Goldfinch",
+  "Song Sparrow",
   "Canada Goose",
+  "Hairy Woodpecker",
+  "Brown Creeper",
   "American Black Duck",
-  "Hooded Merganser",
+  "Pileated Woodpecker",
+  "Red-bellied Woodpecker",
+  "Carolina Wren",
+  "Eastern Bluebird",
+  "Downy Woodpecker",
+  "Mourning Dove",
+  "White-throated Sparrow",
+  "Winter Wren",
+  "European Starling",
+  "Bald Eagle",
+  "Yellow-rumped Warbler",
   "Great Blue Heron",
   "House Sparrow",
-  "House Finch",
-  "American Tree Sparrow",
   "Wild Turkey",
-  "Mallard",
-  "Ring-necked Duck",
   "Greater Scaup",
   "Common Goldeneye",
-  "Pileated Woodpecker",
-  "Northern Mockingbird",
   "Belted Kingfisher",
-  "Song Sparrow",
-  "Rock Pigeon",
   "Cooper's Hawk",
-  "Red-breasted Nuthatch",
-  "Brown Creeper",
   "Swamp Sparrow",
   "Snow Bunting",
-  "Carolina Wren",
-  "Red-winged Blackbird",
-  "White-crowned Sparrow",
-  "Pine Siskin",
-  "Purple Finch",
-  "Common Grackle",
-  "Hermit Thrush",
-  "Sharp-shinned Hawk",
-  "Northern Flicker"
+  "Red-winged Blackbird"
  ],
- "recentCount": 53,
+ "recentCount": 48,
  "errors": [],
  "engine": 2
 }
