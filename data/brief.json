@@ -1,49 +1,46 @@
 {
- "generated": "2026-12-04T18:19:36.079Z",
- "date": "2026-12-04",
+ "generated": "2026-12-05T18:22:53.598Z",
+ "date": "2026-12-05",
  "word": "MAYBE",
  "grade": "maybe",
- "score": 50,
+ "score": 65,
  "headline": "Worth a look.",
  "why": [
-  "no weather data"
+  "calm winds"
  ],
- "whyLine": "No weather data for the morning, so this is a guess from the bird reports alone. Pick the closest spot and give it an hour.",
- "wear": "",
- "firstSong": "",
- "leaveBy": "",
+ "whyLine": "Calm and mostly dry at sunrise, 42°. Pick the closest spot and give it an hour.",
+ "wear": "42° at sunrise: warm jacket and a hat, a thermos, binoculars optional.",
+ "firstSong": "6:26 AM",
+ "leaveBy": "6:51 AM",
  "lookFor": [
   {
    "key": "feeder birds",
-   "count": 13,
+   "count": 11,
    "species": [
-    "Black-capped Chickadee",
-    "Mourning Dove",
-    "Tufted Titmouse",
-    "White-breasted Nuthatch",
     "Northern Cardinal",
-    "Blue Jay",
-    "Red-breasted Nuthatch",
-    "Carolina Wren",
-    "Cedar Waxwing",
-    "Rock Pigeon",
+    "Mourning Dove",
+    "Black-capped Chickadee",
+    "Tufted Titmouse",
     "Northern Mockingbird",
+    "Blue Jay",
+    "White-breasted Nuthatch",
+    "Red-breasted Nuthatch",
     "Brown Creeper",
-    "Winter Wren"
+    "Cedar Waxwing",
+    "Carolina Wren"
    ],
    "label": "feeder birds",
    "tip": "Chickadees, titmice and nuthatches lead the mixed flocks. Follow the chickadees."
   },
   {
    "key": "waterfowl",
-   "count": 6,
+   "count": 5,
    "species": [
-    "Canada Goose",
     "Mallard",
+    "American Black Duck",
     "Hooded Merganser",
-    "Ring-necked Duck",
-    "Common Merganser",
-    "American Black Duck"
+    "Common Loon",
+    "Canada Goose"
    ],
    "label": "waterfowl",
    "tip": "Scan the water from one spot for a few minutes. Ducks come in groups; count the different kinds."
@@ -61,105 +58,134 @@
    "tip": "Little brown birds in the weeds and at the feeder. Look for stripes on the head."
   }
  ],
- "groupsLine": "Most likely: feeder birds (13 kinds reported), waterfowl (6 kinds reported), sparrows (4 kinds reported).",
- "soaring": null,
- "tomorrow": null,
- "wx": null,
+ "groupsLine": "Most likely: feeder birds (11 kinds reported), waterfowl (5 kinds reported), sparrows (4 kinds reported).",
+ "soaring": {
+  "rating": "poor",
+  "why": [
+   "overcast",
+   "a 9° warm-up",
+   "dead calm"
+  ],
+  "line": "Poor soaring day for hawks: overcast, a 9° warm-up, dead calm."
+ },
+ "tomorrow": {
+  "score": 75,
+  "grade": "go",
+  "word": "GO",
+  "headline": "Get out there.",
+  "why": [
+   "calm",
+   "dry"
+  ],
+  "temp": 33,
+  "wind": 2,
+  "rain": 0
+ },
+ "wx": {
+  "temp": 42,
+  "wind": 6,
+  "windDir": 99,
+  "rain": 26,
+  "cloud": 100,
+  "cloudMid": 99,
+  "windMid": 3,
+  "high": 51,
+  "low": 32,
+  "sunrise": "07:06",
+  "sunset": "16:12",
+  "date": "2026-12-05"
+ },
  "spots": [
-  {
-   "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
-   "locId": "L752029",
-   "lat": 43.4844036,
-   "lng": -72.393348,
-   "species": 12
-  },
   {
    "name": "Wilder Dam--boat ramp",
    "locId": "L687022",
    "lat": 43.6744694,
    "lng": -72.3030036,
-   "species": 6
+   "species": 12
   },
   {
-   "name": "163 Clay Hill Rd, Hartland US-VT 43.59538, -72.38111",
-   "locId": "L16786624",
-   "lat": 43.595382,
-   "lng": -72.381115,
-   "species": 5
-  },
-  {
-   "name": "LT-2, Windsor US-VT (43.5452,-72.4841)",
-   "locId": "L80260092",
-   "lat": 43.545247,
-   "lng": -72.484051,
+   "name": "Moore Forest",
+   "locId": "L65413580",
+   "lat": 43.73284,
+   "lng": -72.458091,
    "species": 4
   },
   {
-   "name": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
-   "locId": "L47800014",
-   "lat": 43.517208,
-   "lng": -72.401711,
+   "name": "Lily Pond, White River Junction",
+   "locId": "L14872818",
+   "lat": 43.6451551,
+   "lng": -72.3235486,
+   "species": 3
+  },
+  {
+   "name": "Backyard, 2 Aldrich Ave, West Lebanon",
+   "locId": "L25632606",
+   "lat": 43.64204,
+   "lng": -72.307644,
+   "species": 3
+  },
+  {
+   "name": "163 Clay Hill Rd, Hartland US-VT (43.5938,-72.3811)",
+   "locId": "L17454648",
+   "lat": 43.593774,
+   "lng": -72.381062,
    "species": 3
   }
  ],
  "notable": [
   {
-   "comName": "Ruby-crowned Kinglet",
+   "comName": "Red-shouldered Hawk",
    "howMany": 1,
-   "locName": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
-   "obsDt": "2026-12-02 12:38",
-   "subId": "S414597878",
-   "locId": "L47800014",
-   "lat": 43.517208,
-   "lng": -72.401711
+   "locName": "US-VT-Strafford-93-107 Justin Morrill Memorial Hwy",
+   "obsDt": "2026-12-05 11:12",
+   "subId": "S415232539",
+   "locId": "L3575858",
+   "lat": 43.84851,
+   "lng": -72.371947
   }
  ],
  "recent": [
-  "Barred Owl",
-  "American Crow",
-  "Common Raven",
-  "Black-capped Chickadee",
-  "Canada Goose",
   "Mallard",
+  "American Black Duck",
+  "Northern Cardinal",
+  "Red-tailed Hawk",
   "Hooded Merganser",
   "Mourning Dove",
-  "Great Blue Heron",
+  "Common Loon",
+  "Belted Kingfisher",
+  "Downy Woodpecker",
+  "Hairy Woodpecker",
+  "American Crow",
+  "Black-capped Chickadee",
   "Tufted Titmouse",
-  "White-breasted Nuthatch",
-  "American Goldfinch",
+  "Northern Mockingbird",
   "American Tree Sparrow",
   "Dark-eyed Junco",
-  "Song Sparrow",
-  "Northern Cardinal",
-  "Wild Turkey",
-  "Red-bellied Woodpecker",
+  "European Starling",
+  "American Robin",
+  "Eastern Bluebird",
   "Blue Jay",
+  "House Finch",
+  "American Goldfinch",
+  "Wild Turkey",
+  "Bald Eagle",
+  "Pileated Woodpecker",
+  "Common Raven",
+  "White-breasted Nuthatch",
   "Red-breasted Nuthatch",
+  "Brown Creeper",
+  "Red-bellied Woodpecker",
+  "Canada Goose",
+  "Song Sparrow",
+  "Cedar Waxwing",
+  "Barred Owl",
+  "Great Blue Heron",
   "Carolina Wren",
   "White-throated Sparrow",
   "Peregrine Falcon",
-  "Hairy Woodpecker",
-  "American Robin",
-  "Downy Woodpecker",
-  "House Finch",
-  "Cedar Waxwing",
-  "Purple Finch",
-  "Red-tailed Hawk",
-  "Ring-necked Duck",
-  "Common Merganser",
-  "Rock Pigeon",
-  "Northern Mockingbird",
-  "Brown Creeper",
-  "American Black Duck",
-  "Pileated Woodpecker",
-  "Eastern Bluebird",
-  "Winter Wren",
-  "European Starling",
-  "Bald Eagle"
+  "Purple Finch"
  ],
- "recentCount": 41,
- "errors": [
-  "weather: 429 from api.open-meteo.com"
- ],
+ "recentCount": 39,
+ "errors": [],
  "engine": 2
 }

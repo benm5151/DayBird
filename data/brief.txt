@@ -1,9 +1,12 @@
-MAYBE — Worth a look.  (score 50)
-No weather data for the morning, so this is a guess from the bird reports alone. Pick the closest spot and give it an hour.
+MAYBE — Worth a look.  (score 65)
+Calm and mostly dry at sunrise, 42°. Pick the closest spot and give it an hour.
 
-Lebanon, New Hampshire · Friday, Dec 4, 6–9 AM (this morning)
+Lebanon, New Hampshire · Saturday, Dec 5, 6–9 AM (this morning)
+42°F · wind 6 mph E · rain 26% · sunrise 7:06 AM
+Wear: 42° at sunrise: warm jacket and a hat, a thermos, binoculars optional.
+First song around 6:26 AM; leave by 6:51 AM to catch sunrise.
 
-Most likely: feeder birds (13 kinds reported), waterfowl (6 kinds reported), sparrows (4 kinds reported).
+Most likely: feeder birds (11 kinds reported), waterfowl (5 kinds reported), sparrows (4 kinds reported).
 - feeder birds: Chickadees, titmice and nuthatches lead the mixed flocks. Follow the chickadees.
 - waterfowl: Scan the water from one spot for a few minutes. Ducks come in groups; count the different kinds.
 - sparrows: Little brown birds in the weeds and at the feeder. Look for stripes on the head.
@@ -11,18 +14,21 @@ Most likely: feeder birds (13 kinds reported), waterfowl (6 kinds reported), spa
 Tip:
 - Start at the closest edge where trees meet open ground; that line is where the birds are.
 
+Poor soaring day for hawks: overcast, a 9° warm-up, dead calm.
+
+Tomorrow looks like GO (33°, wind 2 mph, rain 0%).
+
 Where to go (species reported in the last 3 days, within 25 km):
-1. Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park — 12 species — https://ebird.org/hotspot/L752029
-2. Wilder Dam--boat ramp — 6 species — https://ebird.org/hotspot/L687022
-3. 163 Clay Hill Rd, Hartland US-VT 43.59538, -72.38111 — 5 species — https://ebird.org/hotspot/L16786624
-4. LT-2, Windsor US-VT (43.5452,-72.4841) — 4 species — https://ebird.org/hotspot/L80260092
-5. Simon Pearce - Windsor US-VT 43.51721, -72.40171 — 3 species — https://ebird.org/hotspot/L47800014
+1. Wilder Dam--boat ramp — 12 species — https://ebird.org/hotspot/L687022
+2. Moore Forest — 4 species — https://ebird.org/hotspot/L65413580
+3. Lily Pond, White River Junction — 3 species — https://ebird.org/hotspot/L14872818
+4. Backyard, 2 Aldrich Ave, West Lebanon — 3 species — https://ebird.org/hotspot/L25632606
+5. 163 Clay Hill Rd, Hartland US-VT (43.5938,-72.3811) — 3 species — https://ebird.org/hotspot/L17454648
 
 Notable nearby:
-- Ruby-crowned Kinglet ×1 — Simon Pearce - Windsor US-VT 43.51721, -72.40171, 2026-12-02 12:38 — https://ebird.org/checklist/S414597878
+- Red-shouldered Hawk ×1 — US-VT-Strafford-93-107 Justin Morrill Memorial Hwy, 2026-12-05 11:12 — https://ebird.org/checklist/S415232539
 
 Migration last night: https://dashboard.birdcast.info/
 Full brief: https://day-bird.com/
-Data notes: weather: 429 from api.open-meteo.com
 
 Grade yesterday's call on the site so the accuracy score improves.
