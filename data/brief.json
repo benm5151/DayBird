@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T01:32:04.852Z",
- "date": "2026-12-12",
+ "generated": "2026-12-14T01:19:07.940Z",
+ "date": "2026-12-13",
  "word": "GO",
  "grade": "go",
  "score": 75,
@@ -8,8 +8,8 @@
  "why": [
   "calm winds"
  ],
- "whyLine": "Calm and dry at sunrise, 34°. Worth getting out.",
- "wear": "34° at sunrise: winter coat, gloves and a hat, a thermos, binoculars optional.",
+ "whyLine": "Calm and dry at sunrise, 27°. Worth getting out.",
+ "wear": "27° at sunrise, 48° later: winter coat, gloves and a hat, a thermos, binoculars optional.",
  "firstSong": "6:33 AM",
  "leaveBy": "6:58 AM",
  "lookFor": [
@@ -19,32 +19,31 @@
    "species": [
     "Black-capped Chickadee",
     "Tufted Titmouse",
-    "White-breasted Nuthatch",
-    "Cedar Waxwing",
+    "Northern Mockingbird",
     "Northern Cardinal",
-    "Mourning Dove",
     "Blue Jay",
-    "Red-breasted Nuthatch",
-    "Carolina Wren",
+    "White-breasted Nuthatch",
     "Brown Creeper",
     "Rock Pigeon",
-    "Northern Mockingbird"
+    "Cedar Waxwing",
+    "Mourning Dove",
+    "Red-breasted Nuthatch",
+    "Carolina Wren"
    ],
    "label": "feeder birds",
    "tip": "Chickadees, titmice and nuthatches lead the mixed flocks. Follow the chickadees."
   },
   {
    "key": "waterfowl",
-   "count": 8,
+   "count": 7,
    "species": [
-    "Hooded Merganser",
-    "Canada Goose",
     "Mallard",
     "Common Merganser",
+    "Canada Goose",
+    "Hooded Merganser",
     "American Black Duck",
-    "Ring-necked Duck",
     "Common Goldeneye",
-    "Snow Goose"
+    "Ring-necked Duck"
    ],
    "label": "waterfowl",
    "tip": "Scan the water from one spot for a few minutes. Ducks come in groups; count the different kinds."
@@ -53,79 +52,89 @@
    "key": "sparrows",
    "count": 5,
    "species": [
-    "Dark-eyed Junco",
-    "White-throated Sparrow",
-    "Song Sparrow",
     "American Tree Sparrow",
+    "Dark-eyed Junco",
+    "Song Sparrow",
+    "White-throated Sparrow",
     "House Sparrow"
    ],
    "label": "sparrows",
    "tip": "Little brown birds in the weeds and at the feeder. Look for stripes on the head."
   }
  ],
- "groupsLine": "Most likely: feeder birds (12 kinds reported), waterfowl (8 kinds reported), sparrows (5 kinds reported).",
+ "groupsLine": "Most likely: feeder birds (12 kinds reported), waterfowl (7 kinds reported), sparrows (5 kinds reported).",
  "soaring": {
-  "rating": "poor",
+  "rating": "good",
   "why": [
-   "overcast",
-   "little warm-up",
+   "sunny by midday",
+   "a 21° warm-up",
    "a light breeze"
   ],
-  "line": "Poor soaring day for hawks: overcast, little warm-up, a light breeze."
+  "line": "Good soaring day for hawks: sunny by midday, a 21° warm-up, a light breeze. Thermals build late morning, so 10 AM to 2 PM beats dawn for hawks."
  },
  "tomorrow": null,
  "wx": {
-  "temp": 34,
-  "wind": 3,
-  "windDir": 262,
+  "temp": 27,
+  "wind": 5,
+  "windDir": 99,
   "rain": 0,
-  "cloud": 54,
-  "cloudMid": 100,
-  "windMid": 7,
-  "high": 40,
-  "low": 29,
+  "cloud": 40,
+  "cloudMid": 4,
+  "windMid": 9,
+  "high": 48,
+  "low": 22,
   "sunrise": "07:13",
   "sunset": "16:12",
-  "date": "2026-12-12"
+  "date": "2026-12-13"
  },
  "spots": [
-  {
-   "name": "Huntley Street",
-   "locId": "L2014932",
-   "lat": 43.71941,
-   "lng": -72.31385,
-   "species": 10
-  },
-  {
-   "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
-   "locId": "L42097329",
-   "lat": 43.805987,
-   "lng": -72.120534,
-   "species": 8
-  },
-  {
-   "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
-   "locId": "L752029",
-   "lat": 43.4844036,
-   "lng": -72.393348,
-   "species": 5
-  },
-  {
-   "name": "Britton Ln, Lyme",
-   "locId": "L23931274",
-   "lat": 43.819069,
-   "lng": -72.156404,
-   "species": 4
-  },
   {
    "name": "Wilder Dam--boat ramp",
    "locId": "L687022",
    "lat": 43.6744694,
    "lng": -72.3030036,
+   "species": 12
+  },
+  {
+   "name": "North Hartland Dam",
+   "locId": "L165341",
+   "lat": 43.6042,
+   "lng": -72.361,
+   "species": 5
+  },
+  {
+   "name": "Stevens Road",
+   "locId": "L2867570",
+   "lat": 43.7788757,
+   "lng": -72.2106499,
    "species": 3
+  },
+  {
+   "name": "Pompy Farm Oxbow",
+   "locId": "L8092679",
+   "lat": 43.7460881,
+   "lng": -72.2390352,
+   "species": 3
+  },
+  {
+   "name": "Patchen's Point",
+   "locId": "L28576745",
+   "lat": 43.7349379,
+   "lng": -72.265873,
+   "species": 2
   }
  ],
  "notable": [
+  {
+   "comName": "Red-shouldered Hawk",
+   "howMany": 1,
+   "locName": "Summer Street, Hanover, New Hampshire, US (43.7, -72.282)",
+   "obsDt": "2026-12-13 15:06",
+   "subId": "S417044023",
+   "locId": "L80547288",
+   "lat": 43.7001707,
+   "lng": -72.2819857
+  },
   {
    "comName": "Wilson's Snipe",
    "howMany": 1,
@@ -138,53 +147,51 @@
   }
  ],
  "recent": [
-  "Common Raven",
-  "Downy Woodpecker",
-  "Hairy Woodpecker",
-  "Black-capped Chickadee",
-  "Tufted Titmouse",
-  "White-breasted Nuthatch",
-  "Cedar Waxwing",
-  "Dark-eyed Junco",
-  "Northern Cardinal",
-  "Mourning Dove",
-  "Red-bellied Woodpecker",
-  "Pileated Woodpecker",
-  "Blue Jay",
-  "American Crow",
-  "Red-breasted Nuthatch",
-  "Carolina Wren",
-  "House Finch",
-  "American Goldfinch",
-  "White-throated Sparrow",
-  "Hooded Merganser",
-  "American Robin",
-  "Canada Goose",
-  "Red-tailed Hawk",
   "Mallard",
   "Common Merganser",
-  "Song Sparrow",
-  "Bald Eagle",
-  "Brown Creeper",
+  "Downy Woodpecker",
+  "American Crow",
+  "Black-capped Chickadee",
+  "Tufted Titmouse",
+  "Northern Mockingbird",
+  "House Finch",
   "American Tree Sparrow",
+  "Dark-eyed Junco",
+  "Northern Cardinal",
+  "Bald Eagle",
+  "Red-tailed Hawk",
+  "Blue Jay",
+  "White-breasted Nuthatch",
+  "Brown Creeper",
+  "Common Raven",
+  "Canada Goose",
+  "Hooded Merganser",
+  "European Starling",
+  "Eastern Bluebird",
+  "American Goldfinch",
+  "Rock Pigeon",
+  "Pileated Woodpecker",
+  "Cedar Waxwing",
+  "Song Sparrow",
+  "Mourning Dove",
+  "Red-breasted Nuthatch",
+  "American Black Duck",
+  "Hairy Woodpecker",
+  "American Robin",
+  "Common Goldeneye",
+  "Red-bellied Woodpecker",
+  "Carolina Wren",
+  "White-throated Sparrow",
   "Red-winged Blackbird",
   "Wilson's Snipe",
-  "Rock Pigeon",
-  "European Starling",
-  "American Black Duck",
   "Ring-necked Duck",
-  "Northern Mockingbird",
   "Merlin",
   "House Sparrow",
-  "Eastern Bluebird",
   "Wild Turkey",
   "Belted Kingfisher",
-  "Common Goldeneye",
-  "Great Horned Owl",
-  "Snow Goose",
-  "Barred Owl"
+  "Great Horned Owl"
  ],
- "recentCount": 45,
+ "recentCount": 43,
  "errors": [],
  "engine": 2
 }
