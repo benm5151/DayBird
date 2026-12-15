@@ -1,34 +1,35 @@
 {
- "generated": "2026-12-14T01:19:07.940Z",
- "date": "2026-12-13",
+ "generated": "2026-12-15T07:00:00.845Z",
+ "date": "2026-12-15",
  "word": "GO",
  "grade": "go",
- "score": 75,
+ "score": 85,
  "headline": "Get out there.",
  "why": [
-  "calm winds"
+  "calm winds",
+  "3 notable reports nearby"
  ],
- "whyLine": "Calm and dry at sunrise, 27°. Worth getting out.",
- "wear": "27° at sunrise, 48° later: winter coat, gloves and a hat, a thermos, binoculars optional.",
- "firstSong": "6:33 AM",
- "leaveBy": "6:58 AM",
+ "whyLine": "Calm and dry at sunrise, 58°. 3 unusual birds were reported nearby this week. Worth getting out.",
+ "wear": "58° at sunrise: long sleeves, binoculars optional.",
+ "firstSong": "6:35 AM",
+ "leaveBy": "7:00 AM",
  "lookFor": [
   {
    "key": "feeder birds",
    "count": 12,
    "species": [
+    "Rock Pigeon",
+    "Blue Jay",
     "Black-capped Chickadee",
     "Tufted Titmouse",
     "Northern Mockingbird",
-    "Northern Cardinal",
-    "Blue Jay",
     "White-breasted Nuthatch",
+    "Carolina Wren",
+    "Northern Cardinal",
     "Brown Creeper",
-    "Rock Pigeon",
     "Cedar Waxwing",
-    "Mourning Dove",
     "Red-breasted Nuthatch",
-    "Carolina Wren"
+    "Mourning Dove"
    ],
    "label": "feeder birds",
    "tip": "Chickadees, titmice and nuthatches lead the mixed flocks. Follow the chickadees."
@@ -64,28 +65,28 @@
  ],
  "groupsLine": "Most likely: feeder birds (12 kinds reported), waterfowl (7 kinds reported), sparrows (5 kinds reported).",
  "soaring": {
-  "rating": "good",
+  "rating": "poor",
   "why": [
-   "sunny by midday",
-   "a 21° warm-up",
+   "overcast",
+   "little warm-up",
    "a light breeze"
   ],
-  "line": "Good soaring day for hawks: sunny by midday, a 21° warm-up, a light breeze. Thermals build late morning, so 10 AM to 2 PM beats dawn for hawks."
+  "line": "Poor soaring day for hawks: overcast, little warm-up, a light breeze."
  },
  "tomorrow": null,
  "wx": {
-  "temp": 27,
+  "temp": 58,
   "wind": 5,
-  "windDir": 99,
-  "rain": 0,
-  "cloud": 40,
-  "cloudMid": 4,
-  "windMid": 9,
-  "high": 48,
-  "low": 22,
-  "sunrise": "07:13",
+  "windDir": 168,
+  "rain": 3,
+  "cloud": 100,
+  "cloudMid": 100,
+  "windMid": 7,
+  "high": 63,
+  "low": 51,
+  "sunrise": "07:15",
   "sunset": "16:12",
-  "date": "2026-12-13"
+  "date": "2026-12-15"
  },
  "spots": [
   {
@@ -93,44 +94,54 @@
    "locId": "L687022",
    "lat": 43.6744694,
    "lng": -72.3030036,
-   "species": 12
+   "species": 11
+  },
+  {
+   "name": "Wilder Dam Reservoir, Lebanon",
+   "locId": "L167093",
+   "lat": 43.67184,
+   "lng": -72.302414,
+   "species": 5
+  },
+  {
+   "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
+   "locId": "L752029",
+   "lat": 43.4844036,
+   "lng": -72.393348,
+   "species": 5
   },
   {
    "name": "North Hartland Dam",
    "locId": "L165341",
    "lat": 43.6042,
    "lng": -72.361,
-   "species": 5
+   "species": 4
   },
   {
-   "name": "Stevens Road",
-   "locId": "L2867570",
-   "lat": 43.7788757,
-   "lng": -72.2106499,
-   "species": 3
-  },
-  {
-   "name": "Pompy Farm Oxbow",
-   "locId": "L8092679",
-   "lat": 43.7460881,
-   "lng": -72.2390352,
-   "species": 3
-  },
-  {
-   "name": "Patchen's Point",
-   "locId": "L28576745",
-   "lat": 43.7349379,
-   "lng": -72.265873,
-   "species": 2
+   "name": "163 Clay Hill Rd, Hartland US-VT 43.59667, -72.37963",
+   "locId": "L15696642",
+   "lat": 43.596665,
+   "lng": -72.379625,
+   "species": 4
   }
  ],
  "notable": [
+  {
+   "comName": "Red-breasted Merganser",
+   "howMany": 1,
+   "locName": "Wilder Dam--boat ramp",
+   "obsDt": "2026-12-14 09:27",
+   "subId": "S417136900",
+   "locId": "L687022",
+   "lat": 43.6744694,
+   "lng": -72.3030036
+  },
   {
    "comName": "Red-shouldered Hawk",
    "howMany": 1,
    "locName": "Summer Street, Hanover, New Hampshire, US (43.7, -72.282)",
    "obsDt": "2026-12-13 15:06",
-   "subId": "S417044023",
+   "subId": "S417000668",
    "locId": "L80547288",
    "lat": 43.7001707,
    "lng": -72.2819857
@@ -148,50 +159,48 @@
  ],
  "recent": [
   "Mallard",
-  "Common Merganser",
-  "Downy Woodpecker",
+  "Rock Pigeon",
+  "Red-tailed Hawk",
+  "Hairy Woodpecker",
+  "Blue Jay",
   "American Crow",
+  "House Finch",
+  "American Goldfinch",
+  "American Tree Sparrow",
+  "Dark-eyed Junco",
+  "Common Merganser",
+  "Red-bellied Woodpecker",
   "Black-capped Chickadee",
   "Tufted Titmouse",
   "Northern Mockingbird",
-  "House Finch",
-  "American Tree Sparrow",
-  "Dark-eyed Junco",
-  "Northern Cardinal",
-  "Bald Eagle",
-  "Red-tailed Hawk",
-  "Blue Jay",
+  "Downy Woodpecker",
   "White-breasted Nuthatch",
-  "Brown Creeper",
+  "Barred Owl",
+  "Bald Eagle",
+  "Pileated Woodpecker",
   "Common Raven",
+  "Carolina Wren",
+  "European Starling",
+  "American Robin",
+  "Northern Cardinal",
   "Canada Goose",
   "Hooded Merganser",
-  "European Starling",
-  "Eastern Bluebird",
-  "American Goldfinch",
-  "Rock Pigeon",
-  "Pileated Woodpecker",
-  "Cedar Waxwing",
   "Song Sparrow",
-  "Mourning Dove",
+  "Brown Creeper",
+  "Eastern Bluebird",
+  "Cedar Waxwing",
   "Red-breasted Nuthatch",
+  "Mourning Dove",
   "American Black Duck",
-  "Hairy Woodpecker",
-  "American Robin",
   "Common Goldeneye",
-  "Red-bellied Woodpecker",
-  "Carolina Wren",
   "White-throated Sparrow",
   "Red-winged Blackbird",
   "Wilson's Snipe",
   "Ring-necked Duck",
   "Merlin",
-  "House Sparrow",
-  "Wild Turkey",
-  "Belted Kingfisher",
-  "Great Horned Owl"
+  "House Sparrow"
  ],
- "recentCount": 43,
+ "recentCount": 41,
  "errors": [],
  "engine": 2
 }
