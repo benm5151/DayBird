@@ -1,15 +1,14 @@
 {
- "generated": "2026-12-15T07:00:00.845Z",
+ "generated": "2026-12-16T04:30:39.085Z",
  "date": "2026-12-15",
  "word": "GO",
  "grade": "go",
- "score": 85,
+ "score": 75,
  "headline": "Get out there.",
  "why": [
-  "calm winds",
-  "3 notable reports nearby"
+  "calm winds"
  ],
- "whyLine": "Calm and dry at sunrise, 58°. 3 unusual birds were reported nearby this week. Worth getting out.",
+ "whyLine": "Calm and dry at sunrise, 58°. Worth getting out.",
  "wear": "58° at sunrise: long sleeves, binoculars optional.",
  "firstSong": "6:35 AM",
  "leaveBy": "7:00 AM",
@@ -18,111 +17,109 @@
    "key": "feeder birds",
    "count": 12,
    "species": [
-    "Rock Pigeon",
     "Blue Jay",
     "Black-capped Chickadee",
-    "Tufted Titmouse",
-    "Northern Mockingbird",
-    "White-breasted Nuthatch",
-    "Carolina Wren",
-    "Northern Cardinal",
     "Brown Creeper",
     "Cedar Waxwing",
-    "Red-breasted Nuthatch",
-    "Mourning Dove"
+    "Northern Cardinal",
+    "Tufted Titmouse",
+    "Carolina Wren",
+    "Rock Pigeon",
+    "Northern Mockingbird",
+    "Mourning Dove",
+    "White-breasted Nuthatch",
+    "Red-breasted Nuthatch"
    ],
    "label": "feeder birds",
    "tip": "Chickadees, titmice and nuthatches lead the mixed flocks. Follow the chickadees."
   },
   {
    "key": "waterfowl",
-   "count": 7,
+   "count": 6,
    "species": [
     "Mallard",
+    "American Black Duck",
     "Common Merganser",
     "Canada Goose",
     "Hooded Merganser",
-    "American Black Duck",
-    "Common Goldeneye",
-    "Ring-necked Duck"
+    "Common Goldeneye"
    ],
    "label": "waterfowl",
    "tip": "Scan the water from one spot for a few minutes. Ducks come in groups; count the different kinds."
   },
   {
    "key": "sparrows",
-   "count": 5,
+   "count": 4,
    "species": [
     "American Tree Sparrow",
     "Dark-eyed Junco",
     "Song Sparrow",
-    "White-throated Sparrow",
     "House Sparrow"
    ],
    "label": "sparrows",
    "tip": "Little brown birds in the weeds and at the feeder. Look for stripes on the head."
   }
  ],
- "groupsLine": "Most likely: feeder birds (12 kinds reported), waterfowl (7 kinds reported), sparrows (5 kinds reported).",
+ "groupsLine": "Most likely: feeder birds (12 kinds reported), waterfowl (6 kinds reported), sparrows (4 kinds reported).",
  "soaring": {
   "rating": "poor",
   "why": [
    "overcast",
    "little warm-up",
-   "a light breeze"
+   "dead calm"
   ],
-  "line": "Poor soaring day for hawks: overcast, little warm-up, a light breeze."
+  "line": "Poor soaring day for hawks: overcast, little warm-up, dead calm."
  },
  "tomorrow": null,
  "wx": {
   "temp": 58,
-  "wind": 5,
-  "windDir": 168,
+  "wind": 4,
+  "windDir": 144,
   "rain": 3,
-  "cloud": 100,
-  "cloudMid": 100,
-  "windMid": 7,
-  "high": 63,
-  "low": 51,
+  "cloud": 86,
+  "cloudMid": 80,
+  "windMid": 3,
+  "high": 64,
+  "low": 52,
   "sunrise": "07:15",
   "sunset": "16:12",
   "date": "2026-12-15"
  },
  "spots": [
   {
-   "name": "Wilder Dam--boat ramp",
-   "locId": "L687022",
-   "lat": 43.6744694,
-   "lng": -72.3030036,
-   "species": 11
-  },
-  {
-   "name": "Wilder Dam Reservoir, Lebanon",
-   "locId": "L167093",
-   "lat": 43.67184,
-   "lng": -72.302414,
-   "species": 5
-  },
-  {
-   "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
-   "locId": "L752029",
-   "lat": 43.4844036,
-   "lng": -72.393348,
-   "species": 5
-  },
-  {
    "name": "North Hartland Dam",
    "locId": "L165341",
    "lat": 43.6042,
    "lng": -72.361,
+   "species": 9
+  },
+  {
+   "name": "Pompy Farm Oxbow",
+   "locId": "L8092679",
+   "lat": 43.7460881,
+   "lng": -72.2390352,
+   "species": 8
+  },
+  {
+   "name": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
+   "locId": "L47800014",
+   "lat": 43.517208,
+   "lng": -72.401711,
    "species": 4
   },
   {
-   "name": "163 Clay Hill Rd, Hartland US-VT 43.59667, -72.37963",
-   "locId": "L15696642",
-   "lat": 43.596665,
-   "lng": -72.379625,
-   "species": 4
+   "name": "Wilder Dam--boat ramp",
+   "locId": "L687022",
+   "lat": 43.6744694,
+   "lng": -72.3030036,
+   "species": 3
+  },
+  {
+   "name": "230 Elm St, Norwich",
+   "locId": "L297975",
+   "lat": 43.7099964,
+   "lng": -72.320131,
+   "species": 3
   }
  ],
  "notable": [
@@ -145,62 +142,50 @@
    "locId": "L80547288",
    "lat": 43.7001707,
    "lng": -72.2819857
-  },
-  {
-   "comName": "Wilson's Snipe",
-   "howMany": 1,
-   "locName": "Lebanon Airport",
-   "obsDt": "2026-12-12 10:37",
-   "subId": "S416678792",
-   "locId": "L1869469",
-   "lat": 43.6278647,
-   "lng": -72.3109549
   }
  ],
  "recent": [
   "Mallard",
-  "Rock Pigeon",
+  "American Black Duck",
+  "Bald Eagle",
   "Red-tailed Hawk",
+  "Downy Woodpecker",
   "Hairy Woodpecker",
   "Blue Jay",
   "American Crow",
+  "Common Raven",
+  "Black-capped Chickadee",
+  "Brown Creeper",
+  "European Starling",
+  "Cedar Waxwing",
   "House Finch",
-  "American Goldfinch",
+  "Purple Finch",
   "American Tree Sparrow",
   "Dark-eyed Junco",
-  "Common Merganser",
-  "Red-bellied Woodpecker",
-  "Black-capped Chickadee",
-  "Tufted Titmouse",
-  "Northern Mockingbird",
-  "Downy Woodpecker",
-  "White-breasted Nuthatch",
-  "Barred Owl",
-  "Bald Eagle",
-  "Pileated Woodpecker",
-  "Common Raven",
-  "Carolina Wren",
-  "European Starling",
-  "American Robin",
+  "Song Sparrow",
   "Northern Cardinal",
+  "American Goldfinch",
+  "Tufted Titmouse",
+  "Eastern Bluebird",
+  "American Robin",
+  "Red-bellied Woodpecker",
+  "Carolina Wren",
+  "Barred Owl",
+  "Rock Pigeon",
+  "Northern Mockingbird",
+  "House Sparrow",
+  "Mourning Dove",
+  "White-breasted Nuthatch",
+  "Red-winged Blackbird",
+  "Common Merganser",
+  "Pileated Woodpecker",
   "Canada Goose",
   "Hooded Merganser",
-  "Song Sparrow",
-  "Brown Creeper",
-  "Eastern Bluebird",
-  "Cedar Waxwing",
+  "Red-shouldered Hawk",
   "Red-breasted Nuthatch",
-  "Mourning Dove",
-  "American Black Duck",
-  "Common Goldeneye",
-  "White-throated Sparrow",
-  "Red-winged Blackbird",
-  "Wilson's Snipe",
-  "Ring-necked Duck",
-  "Merlin",
-  "House Sparrow"
+  "Common Goldeneye"
  ],
- "recentCount": 41,
+ "recentCount": 39,
  "errors": [],
  "engine": 2
 }
