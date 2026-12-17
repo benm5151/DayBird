@@ -1,16 +1,15 @@
 {
- "generated": "2026-12-16T19:37:27.683Z",
- "date": "2026-12-16",
+ "generated": "2026-12-17T16:01:11.368Z",
+ "date": "2026-12-17",
  "word": "GO",
  "grade": "go",
- "score": 85,
+ "score": 75,
  "headline": "Get out there.",
  "why": [
-  "calm winds",
-  "3 notable reports nearby"
+  "calm winds"
  ],
- "whyLine": "Calm and dry at sunrise, 44°. 3 unusual birds were reported nearby this week. Worth getting out.",
- "wear": "44° at sunrise: warm jacket and a hat, a thermos, binoculars optional.",
+ "whyLine": "Calm and dry at sunrise, 23°. Worth getting out.",
+ "wear": "23° at sunrise: winter coat, gloves and a hat, a thermos, binoculars optional.",
  "firstSong": "6:36 AM",
  "leaveBy": "7:01 AM",
  "lookFor": [
@@ -18,17 +17,17 @@
    "key": "feeder birds",
    "count": 12,
    "species": [
-    "Blue Jay",
-    "Northern Cardinal",
+    "Mourning Dove",
     "Black-capped Chickadee",
     "Tufted Titmouse",
-    "Mourning Dove",
     "White-breasted Nuthatch",
+    "Carolina Wren",
+    "Red-breasted Nuthatch",
+    "Blue Jay",
+    "Northern Cardinal",
     "Cedar Waxwing",
     "Rock Pigeon",
-    "Carolina Wren",
     "Northern Mockingbird",
-    "Red-breasted Nuthatch",
     "Brown Creeper"
    ],
    "label": "feeder birds",
@@ -38,8 +37,8 @@
    "key": "sparrows",
    "count": 5,
    "species": [
-    "House Sparrow",
     "Dark-eyed Junco",
+    "House Sparrow",
     "American Tree Sparrow",
     "Song Sparrow",
     "White-throated Sparrow"
@@ -63,63 +62,63 @@
  ],
  "groupsLine": "Most likely: feeder birds (12 kinds reported), sparrows (5 kinds reported), waterfowl (5 kinds reported).",
  "soaring": {
-  "rating": "fair",
+  "rating": "good",
   "why": [
-   "overcast",
-   "a 8° warm-up",
+   "sunny by midday",
+   "a 9° warm-up",
    "a light breeze"
   ],
-  "line": "Fair soaring day for hawks: overcast, a 8° warm-up, a light breeze. Thermals build late morning, so 10 AM to 2 PM beats dawn for hawks."
+  "line": "Good soaring day for hawks: sunny by midday, a 9° warm-up, a light breeze. Thermals build late morning, so 10 AM to 2 PM beats dawn for hawks."
  },
  "tomorrow": null,
  "wx": {
-  "temp": 44,
-  "wind": 7,
-  "windDir": 329,
-  "rain": 17,
-  "cloud": 100,
-  "cloudMid": 100,
-  "windMid": 12,
-  "high": 52,
-  "low": 27,
+  "temp": 23,
+  "wind": 4,
+  "windDir": 294,
+  "rain": 0,
+  "cloud": 25,
+  "cloudMid": 16,
+  "windMid": 5,
+  "high": 32,
+  "low": 22,
   "sunrise": "07:16",
   "sunset": "16:13",
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "spots": [
+  {
+   "name": "9 Quail Drive, Etna",
+   "locId": "L4243625",
+   "lat": 43.6963003,
+   "lng": -72.2209024,
+   "species": 8
+  },
+  {
+   "name": "The Green, Woodstock US-VT 43.62459, -72.51926",
+   "locId": "L56056502",
+   "lat": 43.624595,
+   "lng": -72.519255,
+   "species": 5
+  },
   {
    "name": "Joan's House",
    "locId": "L38678987",
    "lat": 43.6177836,
    "lng": -72.5444343,
-   "species": 10
-  },
-  {
-   "name": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
-   "locId": "L47800014",
-   "lat": 43.517208,
-   "lng": -72.401711,
-   "species": 6
+   "species": 4
   },
   {
    "name": "King Farm",
    "locId": "L769962",
    "lat": 43.622635,
    "lng": -72.5428684,
-   "species": 5
-  },
-  {
-   "name": "Wilder Dam--boat ramp",
-   "locId": "L687022",
-   "lat": 43.6744694,
-   "lng": -72.3030036,
    "species": 4
   },
   {
-   "name": "Ottauquechee River Trail",
-   "locId": "L167714",
-   "lat": 43.632412,
-   "lng": -72.509285,
+   "name": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
+   "locId": "L47800014",
+   "lat": 43.517208,
+   "lng": -72.401711,
    "species": 3
   }
  ],
@@ -129,51 +128,33 @@
    "howMany": 1,
    "locName": "East End Park",
    "obsDt": "2026-12-16 08:30",
-   "subId": "S417510215",
+   "subId": "S417509780",
    "locId": "L6541499",
    "lat": 43.6274905,
    "lng": -72.509134
-  },
-  {
-   "comName": "Red-breasted Merganser",
-   "howMany": 1,
-   "locName": "Wilder Dam--boat ramp",
-   "obsDt": "2026-12-14 09:27",
-   "subId": "S417136900",
-   "locId": "L687022",
-   "lat": 43.6744694,
-   "lng": -72.3030036
-  },
-  {
-   "comName": "Red-shouldered Hawk",
-   "howMany": 1,
-   "locName": "Summer Street, Hanover, New Hampshire, US (43.7, -72.282)",
-   "obsDt": "2026-12-13 15:06",
-   "subId": "S417000668",
-   "locId": "L80547288",
-   "lat": 43.7001707,
-   "lng": -72.2819857
   }
  ],
  "recent": [
-  "Pileated Woodpecker",
-  "Blue Jay",
-  "American Crow",
-  "Northern Cardinal",
+  "Mourning Dove",
+  "Downy Woodpecker",
   "Black-capped Chickadee",
   "Tufted Titmouse",
-  "Mourning Dove",
-  "Red-bellied Woodpecker",
-  "Downy Woodpecker",
-  "Hairy Woodpecker",
   "White-breasted Nuthatch",
+  "Carolina Wren",
+  "American Goldfinch",
+  "Dark-eyed Junco",
+  "Red-breasted Nuthatch",
+  "Hairy Woodpecker",
+  "Blue Jay",
+  "American Crow",
+  "Common Raven",
+  "Northern Cardinal",
+  "Pileated Woodpecker",
+  "Red-bellied Woodpecker",
   "Cedar Waxwing",
   "House Sparrow",
   "House Finch",
-  "American Goldfinch",
-  "Dark-eyed Junco",
   "Northern Flicker",
-  "Common Raven",
   "Eastern Bluebird",
   "American Robin",
   "Purple Finch",
@@ -182,24 +163,21 @@
   "American Tree Sparrow",
   "Hooded Merganser",
   "Rock Pigeon",
-  "Carolina Wren",
   "Northern Mockingbird",
+  "Bald Eagle",
+  "Brown Creeper",
   "Golden-crowned Kinglet",
   "Canada Goose",
   "Song Sparrow",
-  "Red-breasted Nuthatch",
   "Ring-billed Gull",
-  "Brown Creeper",
   "White-throated Sparrow",
   "Red-winged Blackbird",
   "Mallard",
   "American Black Duck",
-  "Bald Eagle",
   "Barred Owl",
-  "Common Merganser",
-  "Red-shouldered Hawk"
+  "Common Merganser"
  ],
- "recentCount": 42,
+ "recentCount": 41,
  "errors": [],
  "engine": 2
 }
