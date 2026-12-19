@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18T15:55:47.927Z",
- "date": "2026-12-18",
+ "generated": "2026-12-19T15:09:14.371Z",
+ "date": "2026-12-19",
  "word": "GO",
  "grade": "go",
  "score": 75,
@@ -8,27 +8,26 @@
  "why": [
   "calm winds"
  ],
- "whyLine": "Calm and dry at sunrise, 22°. Worth getting out.",
- "wear": "22° at sunrise: winter coat, gloves and a hat, a thermos, binoculars optional.",
- "firstSong": "6:37 AM",
- "leaveBy": "7:02 AM",
+ "whyLine": "Calm and dry at sunrise, 26°. Worth getting out.",
+ "wear": "26° at sunrise: winter coat, gloves and a hat, a thermos, binoculars optional.",
+ "firstSong": "6:38 AM",
+ "leaveBy": "7:03 AM",
  "lookFor": [
   {
    "key": "feeder birds",
-   "count": 12,
+   "count": 11,
    "species": [
-    "Northern Cardinal",
-    "Black-capped Chickadee",
-    "White-breasted Nuthatch",
-    "Tufted Titmouse",
-    "Cedar Waxwing",
-    "Blue Jay",
-    "Red-breasted Nuthatch",
     "Mourning Dove",
+    "Blue Jay",
+    "Black-capped Chickadee",
+    "Tufted Titmouse",
+    "White-breasted Nuthatch",
     "Carolina Wren",
+    "Cedar Waxwing",
+    "Northern Cardinal",
     "Rock Pigeon",
     "Northern Mockingbird",
-    "Brown Creeper"
+    "Red-breasted Nuthatch"
    ],
    "label": "feeder birds",
    "tip": "Chickadees, titmice and nuthatches lead the mixed flocks. Follow the chickadees."
@@ -37,11 +36,11 @@
    "key": "sparrows",
    "count": 5,
    "species": [
-    "Song Sparrow",
     "Dark-eyed Junco",
     "White-throated Sparrow",
+    "House Sparrow",
     "American Tree Sparrow",
-    "House Sparrow"
+    "Song Sparrow"
    ],
    "label": "sparrows",
    "tip": "Little brown birds in the weeds and at the feeder. Look for stripes on the head."
@@ -50,134 +49,132 @@
    "key": "waterfowl",
    "count": 5,
    "species": [
-    "Common Merganser",
-    "Mallard",
-    "Hooded Merganser",
     "Canada Goose",
+    "Hooded Merganser",
+    "Mallard",
+    "Common Merganser",
     "American Black Duck"
    ],
    "label": "waterfowl",
    "tip": "Scan the water from one spot for a few minutes. Ducks come in groups; count the different kinds."
   }
  ],
- "groupsLine": "Most likely: feeder birds (12 kinds reported), sparrows (5 kinds reported), waterfowl (5 kinds reported).",
+ "groupsLine": "Most likely: feeder birds (11 kinds reported), sparrows (5 kinds reported), waterfowl (5 kinds reported).",
  "soaring": {
   "rating": "fair",
   "why": [
    "sunny by midday",
-   "a 12° warm-up",
-   "dead calm"
+   "little warm-up",
+   "a light breeze"
   ],
-  "line": "Fair soaring day for hawks: sunny by midday, a 12° warm-up, dead calm. Thermals build late morning, so 10 AM to 2 PM beats dawn for hawks."
+  "line": "Fair soaring day for hawks: sunny by midday, little warm-up, a light breeze. Thermals build late morning, so 10 AM to 2 PM beats dawn for hawks."
  },
  "tomorrow": null,
  "wx": {
-  "temp": 22,
-  "wind": 1,
-  "windDir": 272,
+  "temp": 26,
+  "wind": 2,
+  "windDir": 251,
   "rain": 0,
-  "cloud": 100,
-  "cloudMid": 4,
-  "windMid": 2,
-  "high": 34,
-  "low": 20,
-  "sunrise": "07:17",
-  "sunset": "16:13",
-  "date": "2026-12-18"
+  "cloud": 19,
+  "cloudMid": 20,
+  "windMid": 7,
+  "high": 31,
+  "low": 21,
+  "sunrise": "07:18",
+  "sunset": "16:14",
+  "date": "2026-12-19"
  },
  "spots": [
   {
-   "name": "Wilder Yard",
-   "locId": "L57377545",
-   "lat": 43.6749379,
-   "lng": -72.3104316,
-   "species": 7
+   "name": "White River Junction (village)",
+   "locId": "L165371",
+   "lat": 43.6463706,
+   "lng": -72.3266215,
+   "species": 10
+  },
+  {
+   "name": "North Hartland Dam",
+   "locId": "L165341",
+   "lat": 43.6042,
+   "lng": -72.361,
+   "species": 6
   },
   {
    "name": "Wilder Dam--boat ramp",
    "locId": "L687022",
    "lat": 43.6744694,
    "lng": -72.3030036,
-   "species": 6
-  },
-  {
-   "name": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
-   "locId": "L47800014",
-   "lat": 43.517208,
-   "lng": -72.401711,
-   "species": 5
-  },
-  {
-   "name": "Field behind Stella’s, Lyme, NH",
-   "locId": "L17226755",
-   "lat": 43.812578,
-   "lng": -72.158968,
-   "species": 5
-  },
-  {
-   "name": "9 Quail Drive, Etna",
-   "locId": "L4243625",
-   "lat": 43.6963003,
-   "lng": -72.2209024,
    "species": 4
+  },
+  {
+   "name": "Wilder Yard",
+   "locId": "L57377545",
+   "lat": 43.6749379,
+   "lng": -72.3104316,
+   "species": 3
+  },
+  {
+   "name": "Ompompanoosuc River flats",
+   "locId": "L166149",
+   "lat": 43.75693,
+   "lng": -72.23314,
+   "species": 3
   }
  ],
  "notable": [
   {
-   "comName": "Yellow-bellied Sapsucker",
+   "comName": "Red-breasted Merganser",
    "howMany": 1,
-   "locName": "East End Park",
-   "obsDt": "2026-12-16 08:30",
-   "subId": "S417509780",
-   "locId": "L6541499",
-   "lat": 43.6274905,
-   "lng": -72.509134
+   "locName": "Ledyard Bridge Area, Connecticut River",
+   "obsDt": "2026-12-18 13:05",
+   "subId": "S417890643",
+   "locId": "L209036",
+   "lat": 43.7045029,
+   "lng": -72.3042209
   }
  ],
  "recent": [
-  "Song Sparrow",
-  "Northern Cardinal",
-  "American Crow",
-  "Black-capped Chickadee",
-  "White-breasted Nuthatch",
-  "American Robin",
-  "American Goldfinch",
-  "Dark-eyed Junco",
-  "Tufted Titmouse",
-  "Cedar Waxwing",
-  "White-throated Sparrow",
-  "Downy Woodpecker",
-  "Blue Jay",
-  "Red-breasted Nuthatch",
-  "American Tree Sparrow",
   "Mourning Dove",
-  "Red-tailed Hawk",
-  "Hairy Woodpecker",
-  "Pileated Woodpecker",
+  "Cooper's Hawk",
+  "Blue Jay",
+  "Black-capped Chickadee",
+  "Tufted Titmouse",
+  "White-breasted Nuthatch",
   "Carolina Wren",
-  "Eastern Bluebird",
-  "Common Merganser",
-  "Rock Pigeon",
-  "Mallard",
-  "Hooded Merganser",
-  "Red-bellied Woodpecker",
-  "Northern Mockingbird",
-  "House Sparrow",
-  "House Finch",
+  "American Robin",
+  "Cedar Waxwing",
+  "Dark-eyed Junco",
   "Canada Goose",
-  "Common Raven",
-  "Barred Owl",
-  "European Starling",
   "Bald Eagle",
+  "Red-tailed Hawk",
+  "Pileated Woodpecker",
+  "American Crow",
+  "Common Raven",
+  "Hooded Merganser",
+  "Downy Woodpecker",
+  "House Finch",
+  "Northern Cardinal",
+  "White-throated Sparrow",
+  "Mallard",
+  "Rock Pigeon",
+  "Hairy Woodpecker",
+  "House Sparrow",
+  "American Goldfinch",
+  "Common Merganser",
+  "European Starling",
+  "Northern Mockingbird",
+  "American Tree Sparrow",
+  "Red-bellied Woodpecker",
+  "Eastern Bluebird",
+  "American Black Duck",
+  "Red-breasted Nuthatch",
+  "Pine Siskin",
+  "Song Sparrow",
+  "Barred Owl",
   "Northern Flicker",
-  "Purple Finch",
-  "Brown Creeper",
-  "Golden-crowned Kinglet",
-  "Ring-billed Gull",
-  "Red-winged Blackbird",
-  "American Black Duck"
+  "Purple Finch"
  ],
- "recentCount": 41,
+ "recentCount": 39,
  "errors": [],
  "engine": 2
 }
