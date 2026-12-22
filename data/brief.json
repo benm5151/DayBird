@@ -1,17 +1,16 @@
 {
- "generated": "2026-12-21T19:24:17.165Z",
- "date": "2026-12-21",
- "word": "MAYBE",
- "grade": "maybe",
- "score": 50,
- "headline": "Worth a look.",
+ "generated": "2026-12-22T17:11:49.122Z",
+ "date": "2026-12-22",
+ "word": "GO",
+ "grade": "go",
+ "score": 85,
+ "headline": "Get out there.",
  "why": [
   "calm winds",
-  "rain likely",
   "3 notable reports nearby"
  ],
- "whyLine": "Calm and rain is likely at sunrise, 30°. 3 unusual birds were reported nearby this week. Pick the closest spot and give it an hour.",
- "wear": "30° at sunrise: winter coat, gloves and a hat, rain shell, a thermos, binoculars optional.",
+ "whyLine": "Calm and dry at sunrise, 31°. 3 unusual birds were reported nearby this week. Worth getting out.",
+ "wear": "31° at sunrise: winter coat, gloves and a hat, a thermos, binoculars optional.",
  "firstSong": "6:39 AM",
  "leaveBy": "7:04 AM",
  "lookFor": [
@@ -19,35 +18,21 @@
    "key": "feeder birds",
    "count": 12,
    "species": [
+    "Mourning Dove",
     "Black-capped Chickadee",
+    "Carolina Wren",
+    "Blue Jay",
     "Tufted Titmouse",
     "White-breasted Nuthatch",
+    "Northern Cardinal",
     "Red-breasted Nuthatch",
     "Brown Creeper",
-    "Blue Jay",
     "Cedar Waxwing",
-    "Northern Cardinal",
-    "Mourning Dove",
-    "Carolina Wren",
     "Northern Mockingbird",
     "Rock Pigeon"
    ],
    "label": "feeder birds",
    "tip": "Chickadees, titmice and nuthatches lead the mixed flocks. Follow the chickadees."
-  },
-  {
-   "key": "waterfowl",
-   "count": 6,
-   "species": [
-    "Mallard",
-    "Hooded Merganser",
-    "Canada Goose",
-    "Common Goldeneye",
-    "Common Merganser",
-    "Common Loon"
-   ],
-   "label": "waterfowl",
-   "tip": "Scan the water from one spot for a few minutes. Ducks come in groups; count the different kinds."
   },
   {
    "key": "sparrows",
@@ -61,81 +46,81 @@
    ],
    "label": "sparrows",
    "tip": "Little brown birds in the weeds and at the feeder. Look for stripes on the head."
+  },
+  {
+   "key": "waterfowl",
+   "count": 5,
+   "species": [
+    "Mallard",
+    "Hooded Merganser",
+    "Canada Goose",
+    "Common Goldeneye",
+    "Common Merganser"
+   ],
+   "label": "waterfowl",
+   "tip": "Scan the water from one spot for a few minutes. Ducks come in groups; count the different kinds."
   }
  ],
- "groupsLine": "Most likely: feeder birds (12 kinds reported), waterfowl (6 kinds reported), sparrows (5 kinds reported).",
+ "groupsLine": "Most likely: feeder birds (12 kinds reported), sparrows (5 kinds reported), waterfowl (5 kinds reported).",
  "soaring": {
   "rating": "poor",
   "why": [
-   "overcast",
-   "a 9° warm-up",
-   "a light breeze"
+   "some sun",
+   "little warm-up",
+   "dead calm"
   ],
-  "line": "Poor soaring day for hawks: overcast, a 9° warm-up, a light breeze."
+  "line": "Poor soaring day for hawks: some sun, little warm-up, dead calm."
  },
- "tomorrow": {
-  "score": 85,
-  "grade": "go",
-  "word": "GO",
-  "headline": "Get out there.",
-  "why": [
-   "calm",
-   "dry",
-   "notable"
-  ],
-  "temp": 30,
-  "wind": 7,
-  "rain": 0
- },
+ "tomorrow": null,
  "wx": {
-  "temp": 30,
-  "wind": 4,
-  "windDir": 110,
-  "rain": 61,
-  "cloud": 100,
-  "cloudMid": 99,
-  "windMid": 9,
-  "high": 39,
-  "low": 27,
+  "temp": 31,
+  "wind": 3,
+  "windDir": 301,
+  "rain": 0,
+  "cloud": 25,
+  "cloudMid": 59,
+  "windMid": 4,
+  "high": 36,
+  "low": 30,
   "sunrise": "07:19",
   "sunset": "16:15",
-  "date": "2026-12-21"
+  "date": "2026-12-22"
  },
  "spots": [
+  {
+   "name": "Wilder Dam--boat ramp",
+   "locId": "L687022",
+   "lat": 43.6744694,
+   "lng": -72.3030036,
+   "species": 9
+  },
+  {
+   "name": "Wilder Yard",
+   "locId": "L57377545",
+   "lat": 43.6749379,
+   "lng": -72.3104316,
+   "species": 5
+  },
   {
    "name": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
    "locId": "L47800014",
    "lat": 43.517208,
    "lng": -72.401711,
-   "species": 9
+   "species": 4
   },
   {
    "name": "10 King Rd, Etna NH Home",
    "locId": "L78684623",
    "lat": 43.692995,
    "lng": -72.21323,
-   "species": 8
-  },
-  {
-   "name": "Wilder Dam--boat ramp",
-   "locId": "L687022",
-   "lat": 43.6744694,
-   "lng": -72.3030036,
-   "species": 8
-  },
-  {
-   "name": "Windsor Town Forest",
-   "locId": "L80781441",
-   "lat": 43.4850924,
-   "lng": -72.3956752,
-   "species": 3
+   "species": 4
   },
   {
    "name": "Cafe Dunsinane",
    "locId": "L21066114",
    "lat": 43.614829,
    "lng": -72.257781,
-   "species": 2
+   "species": 3
   }
  ],
  "notable": [
@@ -171,48 +156,46 @@
   }
  ],
  "recent": [
-  "American Robin",
-  "Downy Woodpecker",
-  "Hairy Woodpecker",
-  "Common Raven",
+  "Bald Eagle",
+  "Red-tailed Hawk",
+  "Mourning Dove",
+  "Dark-eyed Junco",
+  "American Crow",
   "Black-capped Chickadee",
+  "Mallard",
+  "Hooded Merganser",
+  "Cooper's Hawk",
+  "Carolina Wren",
+  "House Finch",
+  "Canada Goose",
+  "American Robin",
+  "Blue Jay",
+  "Common Raven",
   "Tufted Titmouse",
   "White-breasted Nuthatch",
+  "Northern Cardinal",
+  "Downy Woodpecker",
+  "Hairy Woodpecker",
   "Red-breasted Nuthatch",
   "Brown Creeper",
   "American Goldfinch",
-  "Red-tailed Hawk",
   "Red-bellied Woodpecker",
-  "Blue Jay",
-  "American Crow",
   "European Starling",
   "Cedar Waxwing",
-  "Dark-eyed Junco",
-  "Northern Cardinal",
-  "Mourning Dove",
-  "Mallard",
-  "Hooded Merganser",
-  "Carolina Wren",
   "Northern Mockingbird",
   "House Sparrow",
-  "House Finch",
   "American Tree Sparrow",
   "Song Sparrow",
   "Barred Owl",
   "Northern Shrike",
-  "Canada Goose",
+  "Pileated Woodpecker",
   "Common Goldeneye",
   "Common Merganser",
   "White-throated Sparrow",
   "Rock Pigeon",
-  "Bald Eagle",
-  "Belted Kingfisher",
-  "Common Loon",
-  "Eastern Bluebird",
-  "Purple Finch",
-  "Cooper's Hawk"
+  "Belted Kingfisher"
  ],
- "recentCount": 40,
+ "recentCount": 38,
  "errors": [],
  "engine": 2
 }
