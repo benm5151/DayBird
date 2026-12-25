@@ -40,7 +40,8 @@
       <option value="new">Brand new — plain words, fewer names</option><option value="some">I know the common birds</option><option value="keen">I keep a list</option>
     </select>
     <label>Place name shown on the brief</label><input id="placeLabel" placeholder="Lebanon, New Hampshire">
-    <label>Location</label><button class="ghost small" id="geo" type="button">Use my current location</button>
+    <label>Location</label><button class="ghost small" id="geo" type="button">Follow my location</button>
+    <p class="meta" id="geoNote" role="status" aria-live="polite"></p>
     <label>Latitude</label><input id="lat" type="number" step="0.0001">
     <label>Longitude</label><input id="lng" type="number" step="0.0001">
     <label>Radius (km, max 50)</label><input id="dist" type="number" min="1" max="50">
@@ -83,13 +84,22 @@ fields.forEach(f => document.getElementById(f).value = s[f] == null ? '' : s[f])
 document.getElementById('save').onclick = () => {
   const n = {};
   fields.forEach(f => { const v = document.getElementById(f).value; n[f] = ['lat','lng','dist','back','migration'].includes(f) ? +v : v.trim(); });
-  DB.saveSettings(n);
+  // Typing a different spot turns following off; anything else on this page leaves it as it was.
+  const was = DB.settings(), same = was.lat === n.lat && was.lng === n.lng;
+  DB.saveSettings({ ...n, follow: same && was.follow, placeAt: same ? was.placeAt : null });
+  geoNote();
   document.getElementById('msg').textContent = 'Saved. Go back to the Brief.';
 };
 document.getElementById('geo').onclick = () => {
-  if (!navigator.geolocation) return document.getElementById('msg').textContent = 'No geolocation on this device.';
-  navigator.geolocation.getCurrentPosition(p => { document.getElementById('lat').value = p.coords.latitude.toFixed(4); document.getElementById('lng').value = p.coords.longitude.toFixed(4); document.getElementById('msg').textContent = 'Location filled in — hit Save.'; }, e => document.getElementById('msg').textContent = e.message);
+  document.getElementById('geoNote').textContent = 'Asking your device for its location…';
+  DB.locate().then(p => { ['lat', 'lng'].forEach(f => document.getElementById(f).value = p[f]); document.getElementById('placeLabel').value = p.label; geoNote(); },
+    e => { document.getElementById('geoNote').textContent = e.message; });
 };
+function geoNote() {
+  const s = DB.settings(), n = DB.placeNote(s);
+  document.getElementById('geoNote').textContent = s.follow ? `Following this device: ${s.placeLabel} (${n}). If it can't be found, Daybird uses the last place it had.` : 'Off. Daybird stays on the place below.';
+}
+geoNote();
 document.getElementById('reset').onclick = () => {
   ['posts','likes','bookings','hostListings']   /* the last two are left over from the retired land passes */.forEach(k => localStorage.removeItem('daybird:' + k));
   document.getElementById('msg').textContent = 'Cleared.';

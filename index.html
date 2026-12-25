@@ -34,7 +34,6 @@
 .bird .who b{display:block;font-family:var(--serif);font-size:18px;line-height:1.2;font-weight:700}
 .bird .how{display:block;color:var(--muted);font-size:13px;margin-top:1px}
 .bird .trend{flex:none;color:var(--accent);font-weight:600;font-size:13px;letter-spacing:.02em;text-transform:lowercase}
-.linkish{background:none;border:0;padding:0;color:var(--brand);font:inherit;font-weight:600;cursor:pointer;text-decoration:underline;text-decoration-color:var(--accent)}
 .week .foot{margin-top:10px}
 /* notable nearby: the same round thumb, one context line */
 .notable-row{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
@@ -233,7 +232,10 @@ dialog.sheet::backdrop{background:rgba(31,42,55,.55)}
   $('sourceNote').textContent = b.note;
 
   // change the place without leaving the front door; everything on the page follows it, so reload
-  $('doorPlace').textContent = b.s.placeLabel || 'Your area';
+  // Following this device: check quietly for a new position, and reload only if they really moved. Until then, the last place.
+  const showDoorPlace = () => { const s = DB.settings(), n = DB.placeNote(s); $('doorPlace').textContent = (s.placeLabel || 'Your area') + (n ? ` (${n})` : ''); };
+  showDoorPlace();
+  DB.refreshPlace().then(moved => (moved ? location.reload() : showDoorPlace()));
   $('doorChange').onclick = () => { const p = $('doorPicker'); p.hidden = !p.hidden; $('doorChange').setAttribute('aria-expanded', String(!p.hidden)); if (!p.hidden) $('doorQ').focus(); };
   const moveTo = (p) => { DB.setPlace(p); location.reload(); };
   $('doorFind').onclick = async () => {
@@ -248,9 +250,8 @@ dialog.sheet::backdrop{background:rgba(31,42,55,.55)}
   };
   $('doorQ').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); $('doorFind').click(); } });
   $('doorGeo').onclick = () => {
-    if (!navigator.geolocation) return $('doorMsg').textContent = 'This device has no location access.';
     $('doorMsg').textContent = 'Asking your device for its location…';
-    navigator.geolocation.getCurrentPosition((p) => moveTo({ label: 'My location', lat: p.coords.latitude, lng: p.coords.longitude }), (e) => { $('doorMsg').textContent = e.message || 'Could not get your location.'; }, { timeout: 15000 });
+    DB.locate().then(() => location.reload(), (e) => { $('doorMsg').textContent = e.message; });
   };
 
   const c = b.call;

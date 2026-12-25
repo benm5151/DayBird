@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Your year in birds, wrapped | Daybird</title>
+<meta name="description" content="Your year of birding as a story you can tap through and share: top birds, new birds, biggest day and favorite places, from your own eBird list.">
+<link rel="canonical" href="https://day-bird.com/wrapped.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Daybird">
+<meta property="og:title" content="Your year in birds, wrapped | Daybird">
+<meta property="og:description" content="Top birds, new birds, your biggest day and favorite places, from your own eBird list.">
+<meta property="og:url" content="https://day-bird.com/wrapped.html">
+<meta property="og:image" content="https://day-bird.com/art/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1F2A37">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+.stage{display:grid;justify-items:center;gap:12px}
+.phone{position:relative;width:min(100%,400px,calc((100dvh - 300px) * .5625));min-width:220px;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#1F2A37;box-shadow:0 12px 40px rgba(31,42,55,.28)}
+.phone canvas{width:100%;height:100%;display:block}
+.bars{position:absolute;top:10px;left:12px;right:12px;display:flex;gap:4px;z-index:3;pointer-events:none}
+.bars i{flex:1;height:4px;border-radius:2px;background:rgba(128,128,128,.45);overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:#fff;box-shadow:0 0 0 1px rgba(31,42,55,.35)}
+.zone{position:absolute;top:0;bottom:0;border:0;border-radius:0;background:transparent;padding:0;z-index:2}
+.zone.back{left:0;width:33%}.zone.fwd{right:0;width:67%}
+.zone:focus-visible{outline:3px solid var(--accent);outline-offset:-4px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center}
+.acts select{width:auto}
+.under{max-width:460px;text-align:center}
+#msg:empty,#locNote:empty,#old:empty{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html"><img src="mark.svg" alt=""><span>Daybird<small>Wrapped</small></span></a>
+    <a class="btn ghost" href="settings.html">Settings</a>
+  </header>
+  <nav class="tabs">
+    <a href="index.html">Brief</a>
+    <a href="id.html">ID</a>
+    <a href="feed.html">Feed</a>
+    <a href="profile.html">Profile</a>
+    <a href="more.html">More</a>
+  </nav>
+
+  <div class="card hidden" id="empty">
+    <h1>Your year in birds</h1>
+    <p>Top birds, new birds, your biggest day and your favorite places, as a story to tap through and share. It is made from your own eBird list.</p>
+    <p class="meta">Download <b>MyEBirdData.csv</b> at <a href="https://ebird.org/downloadMyData" target="_blank" rel="noopener">ebird.org/downloadMyData</a>, then import it on your profile. It is read in your browser.</p>
+    <div class="acts" style="justify-content:flex-start"><a class="btn" href="profile.html">Import my list</a><button type="button" class="ghost" id="sample">See a sample</button></div>
+  </div>
+
+  <div class="stage hidden" id="stage">
+    <div class="phone" id="phone">
+      <div class="bars" id="bars" aria-hidden="true"></div>
+      <canvas id="slide" width="1080" height="1920" role="img" aria-label=""></canvas>
+      <button type="button" class="zone back" id="back" aria-label="Previous slide"></button>
+      <button type="button" class="zone fwd" id="fwd" aria-label="Next slide"></button>
+    </div>
+    <div class="acts">
+      <button type="button" class="ghost small" id="pause">Pause</button>
+      <label for="year" class="hidden" id="yearLabel">Year</label><select id="year" class="hidden" aria-label="Year"></select>
+      <button type="button" id="share">Share this slide</button>
+      <button type="button" class="ghost" id="shareAll">Share them all</button>
+    </div>
+    <p class="meta under" id="msg" role="status" aria-live="polite"></p>
+    <p class="meta under" id="old"></p>
+    <p class="meta under"><span id="locNote"></span> <button type="button" class="linkish" id="useLoc">Use my location</button></p>
+  </div>
+
+  <footer>Made from your own eBird export, in your browser. Nearby birds via eBird (Cornell Lab of Ornithology). <a href="about.html">About Daybird</a>.</footer>
+</div>
+
+<script src="data/art.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/cloud.js"></script>
+<script src="data/traits.js"></script>
+<script src="js/brief.js"></script>
+<script src="js/app.js"></script>
+<script src="js/footer.js"></script>
+<script src="js/canvas-kit.js"></script>
+<script src="js/wrapped.js"></script>
+<script>
+(async () => {
+  await DB.ready;
+  const $ = (id) => document.getElementById(id), WR = DAYBIRD_WRAPPED, K = DAYBIRD_KIT;
+  const HOLD = 6500, ENTER = 2200, calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const [mine, prof] = await Promise.all([DB.lifeList().catch(() => null), DB.profile().catch(() => ({}))]);
+  const drawn = await K.art();
+  const birds = {}; await Promise.all(DAYBIRD_ART.map(async (b) => { birds[b.name] = await K.loadSvg(`art/birds/${b.slug}.svg`).catch(() => null); }));
+  const art = { ...drawn, birds };
+
+  // What is around right now: the county list for where the reader is, or was last.
+  async function nearNow() {
+    const s = DB.settings(), region = await DB.regionFor(s.lat, s.lng), week = region ? await DB.loadExpected(region.code) : null;
+    const note = DB.placeNote(s);
+    $('locNote').textContent = week ? `Birds near ${s.placeLabel.replace(/^Near /, '')}${note ? ` (${note})` : ''}.` : `No bird counts near ${s.placeLabel.replace(/^Near /, '')} yet, so the "up next" slide is left out. Daybird counts the Upper Valley so far.`;
+    $('useLoc').hidden = s.follow;
+    return week ? { label: `${region.name}, on eBird checklists this week`, names: week.species.map(x => x.name) } : {};
+  }
+
+  let life = null, sample = false, year = '', f = null, list = [], at = 0, t0 = 0, held = 0, paused = calm, raf = 0;
+  const canvas = $('slide'), ctx = canvas.getContext('2d');
+  const paint = (t) => WR.draw(ctx, list[at], f, art, t);
+  const label = () => { const id = list[at]; const say = { intro: `${f.year} in birds`, species: `${f.species} species on ${f.checklists} checklists`, lifers: `${f.lifersCount} new birds: ${f.lifers.slice(-7).join(', ')}`,
+    top: 'Top birds: ' + f.top.map(x => x.name).join(', '), months: f.bestMonth && `Biggest month: ${f.bestMonth.name}, ${f.bestMonth.n} species`, bigday: f.bigDay && `Biggest day: ${f.bigDay.date}, ${f.bigDay.n} species`,
+    places: 'Top places: ' + f.places.map(x => x.name).join(', '), style: f.style && `${f.style.name}. ${f.style.why}`, next: f.next && 'Around you and not on your list: ' + f.next.names.join(', '), summary: `Summary of ${f.year}` }[id];
+    canvas.setAttribute('aria-label', `Slide ${at + 1} of ${list.length}. ${say}`); canvas.dataset.slide = id; };
+  function bars(p) { [...$('bars').children].forEach((el, i) => { el.firstChild.style.width = i < at ? '100%' : i === at ? `${Math.min(100, p * 100)}%` : '0'; }); }
+  function go(i) {
+    at = Math.max(0, Math.min(list.length - 1, i)); held = 0; t0 = performance.now(); label(); $('msg').textContent = '';
+    cancelAnimationFrame(raf); if (calm) { paint(1); bars(1); } else raf = requestAnimationFrame(tick);
+  }
+  let settled = false;
+  function tick(now) {
+    if (paused) { t0 = now - held; } else held = now - t0;
+    if (held < ENTER) { paint(held / ENTER); settled = false; } else if (!settled) { paint(1); settled = true; }
+    bars(held / HOLD);
+    if (held >= HOLD && at < list.length - 1) return go(at + 1);
+    if (held < HOLD && !paused) raf = requestAnimationFrame(tick);
+  }
+  function setPaused(p) { paused = p; $('pause').textContent = p ? 'Play' : 'Pause'; cancelAnimationFrame(raf); if (!p) { t0 = performance.now() - held; raf = requestAnimationFrame(tick); } else if (f) { paint(1); settled = true; } }
+  async function open(y) {
+    year = y;
+    f = WR.facts(life, year, { sample, name: sample ? '' : prof.name || '', near: await nearNow() });
+    list = WR.slides(f); $('bars').innerHTML = list.map(() => '<i><b></b></i>').join('');
+    $('old').innerHTML = f.full ? '' : 'This list was imported before Wrapped existed, so some slides are missing. <a href="profile.html">Import your eBird file again</a> to add top birds, places and your biggest day.';
+    go(0);
+  }
+  async function start(l, isSample) {
+    life = l; sample = isSample; $('empty').classList.add('hidden'); $('stage').classList.remove('hidden'); $('pause').hidden = calm;
+    const years = WR.yearsOf(life), y = WR.defaultYear(years);
+    $('year').innerHTML = years.map(v => `<option>${DB.esc(v)}</option>`).join(''); $('year').value = y; $('year').classList.toggle('hidden', years.length < 2);
+    await open(y);
+  }
+  $('year').onchange = () => open($('year').value);
+  $('fwd').onclick = () => (at < list.length - 1 ? go(at + 1) : null); $('back').onclick = () => go(at - 1);
+  $('pause').onclick = () => setPaused(!paused);
+  document.addEventListener('keydown', (e) => { if (!f || /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return; if (e.key === 'ArrowRight') $('fwd').click(); else if (e.key === 'ArrowLeft') $('back').click(); });
+  document.addEventListener('visibilitychange', () => { if (f && document.hidden && !paused) setPaused(true); });
+
+  // ---- share: the finished pictures, drawn off screen
+  async function files(ids) {
+    const c = document.createElement('canvas'); c.width = WR.W; c.height = WR.H; const out = [];
+    for (const id of ids) { WR.draw(c.getContext('2d'), id, f, art, 1); out.push(await K.toFile(c, `daybird-${f.year}-${String(list.indexOf(id) + 1).padStart(2, '0')}-${id}.png`)); }
+    return out;
+  }
+  async function share(ids, btn) {
+    btn.disabled = true; if (!calm) setPaused(true); $('msg').textContent = 'Drawing…';
+    try {
+      const fs = await files(ids), how = await K.shareFiles(fs, { title: `My ${f.year} in birds` });
+      if (how === 'unsupported') fs.forEach((x, i) => setTimeout(() => K.download(x, x.name), i * 250));
+      $('msg').textContent = { shared: 'Shared.', cancelled: '', unsupported: fs.length > 1 ? `Saved ${fs.length} pictures to your downloads.` : 'Saved to your downloads.' }[how];
+    } catch (e) { $('msg').textContent = "Couldn't make the picture: " + e.message; }
+    btn.disabled = false;
+  }
+  $('share').onclick = () => share([list[at]], $('share'));
+  $('shareAll').onclick = () => share(list, $('shareAll'));
+
+  // ---- location: live when they follow this device, else the last place it had
+  $('useLoc').onclick = async () => { $('msg').textContent = 'Asking your device for its location…'; try { await DB.locate(); const i = at; await open(year); go(Math.min(i, list.length - 1)); } catch (e) { $('msg').textContent = e.message; } };
+  $('sample').onclick = () => start(WR.SAMPLE, true);
+
+  if (mine && mine.total && WR.yearsOf(mine).length) await start(mine, false);
+  else $('empty').classList.remove('hidden');
+  // They moved since last time: refresh the nearby slide without restarting the story.
+  if (await DB.refreshPlace() && f) { f = WR.facts(life, year, { sample, name: sample ? '' : prof.name || '', near: await nearNow() }); const id = list[at]; list = WR.slides(f); $('bars').innerHTML = list.map(() => '<i><b></b></i>').join(''); at = Math.max(0, list.indexOf(id)); settled = false; if (paused) paint(1); }
+})();
+</script>
+</body>
+</html>

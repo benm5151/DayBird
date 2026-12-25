@@ -125,3 +125,4 @@ details.door-more[open]>summary::after{content:" ▴"}
   #loginEmail{width:160px !important}
   .door .share .btn,.door .share button{padding:9px 12px;font-size:15px}
 }
+.linkish{background:none;border:0;padding:0;color:var(--brand);font:inherit;font-weight:600;cursor:pointer;text-decoration:underline;text-decoration-color:var(--accent)}

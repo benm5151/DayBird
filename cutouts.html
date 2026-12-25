@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The bird cut-out library | Daybird</title>
+<meta name="description" content="Every Daybird bird cut-out in one place: twelve common birds, their labeled versions and the Daybird titmouse, to save or share with a clear background.">
+<link rel="canonical" href="https://day-bird.com/cutouts.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Daybird">
+<meta property="og:title" content="The bird cut-out library | Daybird">
+<meta property="og:description" content="Every Daybird bird cut-out in one place, to save or share with a clear background.">
+<meta property="og:url" content="https://day-bird.com/cutouts.html">
+<meta property="og:image" content="https://day-bird.com/art/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1F2A37">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+.controls input{flex:1;min-width:160px;width:auto}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.seg button{background:transparent;color:var(--muted);border:0;border-radius:0;padding:8px 12px;font-size:14px}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed=true]{background:var(--brand);color:var(--card)}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.cut{display:block;width:100%;padding:0;border:0;background:transparent;color:var(--ink);text-align:center;font:inherit}
+.cut .pic{position:relative;display:block;aspect-ratio:1;border-radius:14px;background:#F6F3EC;border:1px solid var(--line);padding:12px;transition:transform .15s}
+.cut:hover .pic{transform:translateY(-2px)}
+.cut:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:14px}
+.cut img{width:100%;height:100%;display:block;object-fit:contain}
+.cut b{display:block;font-family:var(--serif);font-size:16px;line-height:1.2;margin-top:7px}
+.cut small{color:var(--muted);font-size:12px;font-weight:400}
+.cut .got{position:absolute;top:8px;right:8px;background:#E8833A;color:#1F2A37;font-size:11px;font-weight:600;border-radius:999px;padding:1px 8px}
+@media (max-width:600px){.shelf{grid-template-columns:repeat(2,1fr)}}
+dialog.sheet{border:0;border-radius:18px;padding:0;width:min(460px,calc(100% - 32px));background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog.sheet::backdrop{background:rgba(31,42,55,.55)}
+.sheet .big{background:#F6F3EC;padding:20px;border-radius:18px 18px 0 0}.sheet .big img{display:block;width:100%;height:min(300px,42vh);object-fit:contain}
+.sheet .body{padding:16px 18px 18px}.sheet h2{margin:0 0 4px}
+.sheet .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="index.html"><img src="mark.svg" alt=""><span>Daybird<small>Cut-outs</small></span></a>
+    <a class="btn ghost" href="stickers.html">Stickers</a>
+  </header>
+  <nav class="tabs">
+    <a href="index.html">Brief</a>
+    <a href="id.html">ID</a>
+    <a href="feed.html">Feed</a>
+    <a href="profile.html">Profile</a>
+    <a href="more.html">More</a>
+  </nav>
+
+  <h1>The cut-out library</h1>
+  <p class="lead">Every bird drawn for Daybird. The orange marks the one thing to look for. Tap one to save it with a clear background.</p>
+
+  <div class="controls">
+    <div class="seg" role="group" aria-label="Show">
+      <button type="button" data-set="birds" aria-pressed="true">Birds</button><button type="button" data-set="labels" aria-pressed="false">Labeled</button><button type="button" data-set="daybird" aria-pressed="false">Titmouse</button>
+    </div>
+    <input id="q" type="search" placeholder="Find a bird" autocomplete="off" aria-label="Find a cut-out">
+  </div>
+  <p class="meta" id="count" role="status"></p>
+  <div class="shelf" id="shelf"></div>
+
+  <footer>Original Daybird drawings, not traced. They show shape and one mark, not every detail. <a href="lifelist.html">See your own birds with photos</a>.</footer>
+</div>
+<dialog class="sheet" id="sheet" aria-labelledby="sheetName"></dialog>
+
+<script src="data/art.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/cloud.js"></script>
+<script src="data/traits.js"></script>
+<script src="js/brief.js"></script>
+<script src="js/app.js"></script>
+<script src="js/footer.js"></script>
+<script src="js/canvas-kit.js"></script>
+<script>
+(async () => {
+  const $ = (id) => document.getElementById(id), esc = DB.esc, K = DAYBIRD_KIT;
+  const cap = (s) => s[0].toUpperCase() + s.slice(1);
+  // The library is whatever data/art.js lists, so a new drawing added there shows up here by itself.
+  const birds = DAYBIRD_ART.map(b => ({ id: b.slug, name: b.name, species: b.name, line: `Look for the ${b.mark}`, hint: b.hint, src: `art/birds/${b.slug}.svg` }));
+  const SETS = {
+    birds,
+    labels: DAYBIRD_ART.filter(b => b.callout).map(b => ({ id: b.slug + '-labeled', name: b.name, species: b.name, line: cap(b.mark), hint: b.hint, src: `art/callouts/${b.slug}.svg` })),
+    daybird: [['go', 'GO', 'Alert and ready'], ['maybe', 'MAYBE', 'Head cocked, unsure'], ['stay', 'STAY IN', 'Tucked in, eyes closed']].map(([s, n, l]) => ({ id: 'titmouse-' + s, name: n, line: l, hint: 'The Daybird titmouse, as it looks on a ' + n + ' morning.', src: `art/mascot-${s}.svg` }))
+      .concat({ id: 'daybird-mark', name: 'The mark', line: 'Tufted titmouse on its branch', hint: 'The Daybird logo.', src: 'mark.svg' }),
+  };
+  let set = 'birds', have = new Set();
+  const inSet = () => { const q = $('q').value.trim().toLowerCase(); return SETS[set].filter(c => !q || `${c.name} ${c.line}`.toLowerCase().includes(q)); };
+  function render() {
+    const items = inSet(), got = items.filter(c => c.species && have.has(c.species)).length;
+    $('count').textContent = items.length ? `${items.length} cut-out${items.length === 1 ? '' : 's'}${got ? `, ${got} on your life list` : ''}` : 'No cut-out by that name yet.';
+    $('shelf').innerHTML = items.map(c => `<button type="button" class="cut" data-id="${esc(c.id)}"><span class="pic"><img src="${esc(c.src)}" alt="" loading="lazy">${c.species && have.has(c.species) ? '<span class="got">Seen</span>' : ''}</span><b>${esc(c.name)}</b><small>${esc(c.line)}</small></button>`).join('');
+  }
+  document.querySelectorAll('[data-set]').forEach(b => b.onclick = () => { set = b.dataset.set; document.querySelectorAll('[data-set]').forEach(x => x.setAttribute('aria-pressed', String(x === b))); render(); });
+  $('q').oninput = render;
+  // 1024 px PNG, clear background: works as a sticker in Messages and drops onto any picture.
+  async function png(c) {
+    const img = await K.loadSvg(c.src), cv = document.createElement('canvas'); cv.width = cv.height = 1024;
+    cv.getContext('2d').drawImage(img, 0, 0, 1024, 1024);
+    return K.toFile(cv, `daybird-${c.id}.png`);
+  }
+  const sheet = $('sheet');
+  $('shelf').onclick = (e) => {
+    const btn = e.target.closest('.cut'); if (!btn) return;
+    const c = SETS[set].find(x => x.id === btn.dataset.id);
+    sheet.innerHTML = `<div class="big"><img src="${esc(c.src)}" alt="${esc(c.name)} cut-out"></div><div class="body"><h2 id="sheetName">${esc(c.name)}</h2><p class="meta">${esc(c.line)}</p><p>${esc(c.hint)}</p>
+      <div class="acts"><button type="button" id="save">Save or share</button>${c.species ? `<a class="btn ghost" href="bird.html?name=${encodeURIComponent(c.species)}">About this bird</a>` : ''}<button type="button" class="ghost" id="close">Close</button></div><p class="meta" id="saveMsg" role="status" aria-live="polite"></p></div>`;
+    $('close').onclick = () => sheet.close();
+    $('save').onclick = async () => {
+      try { const f = await png(c), how = await K.shareFiles([f], { title: c.name }); if (how === 'unsupported') K.download(f, `daybird-${c.id}.png`); $('saveMsg').textContent = { shared: 'Shared.', cancelled: '', unsupported: 'Saved to your downloads.' }[how]; }
+      catch (err) { $('saveMsg').textContent = "Couldn't make the picture: " + err.message; }
+    };
+    sheet.showModal();
+  };
+  sheet.onclick = (e) => { if (e.target === sheet) sheet.close(); };
+  render();
+  await DB.ready; const L = await DB.lifeList().catch(() => null);
+  if (L && L.allSpecies) { have = new Set(L.allSpecies); render(); }
+})();
+</script>
+</body>
+</html>
