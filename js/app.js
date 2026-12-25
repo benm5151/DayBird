@@ -1,7 +1,8 @@
-/* Daybird prototype — shared data layer.
-   Everything is client-side. Settings and bookings live in localStorage.
+/* Daybird — shared data layer.
+   Everything is client-side. Settings live in localStorage.
    Live data: eBird API v2 (needs your key, stored only in this browser) + Open-Meteo (no key).
-   Fallback: data/mock.json so the app works with no key and no network. */
+   Without a key: the sightings the morning Action saved in data/brief.json, only for places near the one it covers.
+   Nothing is ever made up: when there are no sightings or no forecast, the page says so. */
 
 const DB = (() => {
   const KEY = 'daybird:';
@@ -11,7 +12,7 @@ const DB = (() => {
   };
 
   const DEFAULTS = {
-    name: 'Ben',
+    name: '',
     lat: 43.6423, lng: -72.2518, dist: 25, back: 3,   // Lebanon, NH; km; days
     ebirdKey: '',
     ebirdName: '',           // your eBird display name, exactly as it appears on your checklists
@@ -66,29 +67,40 @@ const DB = (() => {
   }
 
   // ---------- public API ----------
+  // The daily Action (scripts/build_brief.mjs) saves sightings for one circle, 25 km around Lebanon, NH.
+  const SAVED = { lat: 43.6423, lng: -72.2518, km: 40, label: 'the Upper Valley', maxAgeDays: 4 };
+  const nearSaved = (s) => Math.hypot((s.lat - SAVED.lat) * 111, (s.lng - SAVED.lng) * 111 * Math.cos(SAVED.lat * Math.PI / 180)) <= SAVED.km;
+  const localDay = (d = new Date()) => new Intl.DateTimeFormat('en-CA').format(d);
+  async function savedBrief() {
+    try { const r = await fetch('data/brief.json', { cache: 'no-store' }); return r.ok ? await r.json() : null; } catch { return null; }
+  }
+  // source: 'live' (your own eBird key) | 'daily' (this morning's saved sightings) | 'none'. note: one plain line about
+  // where the sightings come from. errors: things that went wrong. wx is null when there is no forecast for today.
   async function loadBrief() {
     const s = settings();
-    let source = 'mock', sightings, wx, tomorrow = null, errors = [];
-    try { const w = await weather(s); wx = w.wx; tomorrow = w.tomorrow; } catch (e) { errors.push('weather: ' + e.message); }
+    let source = 'none', sightings = null, wx = null, tomorrow = null, note = '';
+    const errors = [];
+    try { const w = await weather(s); wx = w.wx; tomorrow = w.tomorrow; } catch (e) { console.warn('weather:', e); }
     if (s.ebirdKey) {
-      try { sightings = await liveSightings(s); source = 'live'; }
-      catch (e) { errors.push('eBird: ' + e.message + ' (CORS or key problem — see README)'); }
+      try { sightings = await liveSightings(s); source = 'live'; note = 'Live from eBird with your key.'; }
+      catch (e) { console.warn('eBird:', e); errors.push("eBird didn't answer with your key, so sightings here may be from this morning or missing."); }
     }
-    if (!sightings || !wx) {
-      // prefer the brief the GitHub Action committed this morning over the static sample
-      let live = null; try { const r = await fetch('data/brief.json', { cache: 'no-store' }); if (r.ok) live = await r.json(); } catch {}
-      if (live && live.wx && !wx) { wx = live.wx; tomorrow = live.tomorrow || null; errors = errors.filter(e => !e.startsWith('weather')); }
-      if (live && !sightings && (live.spots || []).length) {
-        sightings = { notable: live.notable || [], recent: [] };
-        sightings._spots = live.spots;
-        sightings._recent = live.recent || (live.lookFor || []).flatMap(g => g.species || []);
-        if (!s.ebirdKey) { errors.push(`Showing this morning's brief built at ${new Date(live.generated).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}. Add your eBird key in Settings for live data.`); source = 'daily'; }
+    const near = nearSaved(s);
+    if ((!sightings || !wx) && near) {
+      const saved = await savedBrief();
+      if (saved && !wx && saved.wx && saved.date === localDay()) { wx = saved.wx; tomorrow = saved.tomorrow || null; }
+      const age = saved && saved.generated ? (Date.now() - new Date(saved.generated)) / 864e5 : Infinity;
+      if (saved && !sightings && age <= SAVED.maxAgeDays && (saved.recent || []).length) {
+        sightings = { notable: saved.notable || [], recent: [], _spots: saved.spots || [], _recent: saved.recent };
+        source = 'daily';
+        note = `Sightings as of ${new Date(saved.generated).toLocaleString(undefined, { weekday: 'long', hour: 'numeric', minute: '2-digit' })}.`;
       }
-      const mock = window.DAYBIRD_MOCK;
-      sightings = sightings || mock.sightings;
-      wx = wx || mock.weather;
-      if (!s.ebirdKey && source !== 'daily') errors.push('No eBird key saved — showing sample sightings. Add your key in Settings.');
     }
+    if (!sightings) {
+      sightings = { notable: [], recent: [] };
+      note = near ? "Recent sightings aren't available right now." : `Sightings on this page cover ${SAVED.label} for now. The morning email includes them for any place eBird does.`;
+    }
+    if (!wx) errors.push("Can't reach the forecast right now, so there's no call yet. Try again in a few minutes.");
     // group hotspots by activity (eBird gives numSpeciesAllTime; recent list gives locations)
     const byLoc = {};
     (sightings.recent || []).forEach(o => { const k = o.locId || o.locName; byLoc[k] = byLoc[k] || { name: o.locName, locId: o.locId, lat: o.lat, lng: o.lng, species: 0 }; byLoc[k].species++; });
@@ -102,9 +114,9 @@ const DB = (() => {
     const today = new Date().toISOString().slice(0, 10);
     const hist = store.get('calls', []).filter(h => h.date >= new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10));
     const idx = hist.findIndex(h => h.date === today);
-    if (idx < 0) hist.unshift({ date: today, word: call.word, score: call.score, verdict: null });
+    if (idx < 0 && wx) hist.unshift({ date: today, word: call.word, score: call.score, verdict: null });
     store.set('calls', hist);
-    return { s, source, wx, spots, notable, call, brief, errors, history: hist, recent: recentNames, speciesCount: new Set((sightings.recent || []).map(o => o.comName)).size };
+    return { s, source, note, near, wx, tomorrow: tomorrow && { ...tomorrow, word: B.score({ wx: tomorrow, month: Number(String(tomorrow.date || localDay()).slice(5, 7)) }).word }, spots, notable, call, brief, errors, history: hist, recent: recentNames, speciesCount: new Set((sightings.recent || []).map(o => o.comName)).size };
   }
   function gradeCall(date, verdict) {
     const h = store.get('calls', []); const e = h.find(x => x.date === date); if (e) e.verdict = verdict; store.set('calls', h); return h;
@@ -150,33 +162,20 @@ const DB = (() => {
   }
   const saveBriefPlace = (p) => store.set('briefPlace', { label: p.label, lat: p.lat, lng: p.lng });
 
-  const online = () => CLOUD.ready && !!CLOUD.user();
+  // Moves the whole site to a place: the brief, the email card and the planner all read it.
+  function setPlace(p) {
+    saveSettings({ ...settings(), lat: +(+p.lat).toFixed(2), lng: +(+p.lng).toFixed(2), placeLabel: p.label });
+    saveBriefPlace(p);
+  }
 
-  async function loadPasses() {
-    const base = window.DAYBIRD_PASSES;
-    const cloud = online() ? await CLOUD.listListings().catch(() => []) : [];
-    const mine = store.get('hostListings', []);
-    return [...cloud, ...mine, ...base];
-  }
-  async function bookings() {
-    const local = store.get('bookings', []);
-    return online() ? [...await CLOUD.myBookings().catch(() => []), ...local] : local;
-  }
-  // waiverAt: when the guest ticked the waiver box (passes.html); kept on the booking either way.
-  async function book(pass, date, seats, waiverAt = null) {
-    if (online() && pass.cloud) return CLOUD.book(pass.id, date, seats, waiverAt);
-    const b = store.get('bookings', []);
-    b.unshift({ id: 'b' + Date.now(), passId: pass.id, title: pass.title, date, seats, price: pass.price, at: new Date().toISOString(), waiverAt });
-    store.set('bookings', b);
-  }
-  async function addListing(l) {
-    if (online()) return CLOUD.createListing(l);
-    const ls = store.get('hostListings', []); ls.unshift(l); store.set('hostListings', ls);
-  }
+  const online = () => CLOUD.ready && !!CLOUD.user();
 
   async function loadFeed(userId = null) {
     if (online()) return CLOUD.listPosts(userId);
     if (userId) return [];
+    // Signed out: the shared feed is public to read; anything typed here stays in this browser.
+    let shared = null; if (CLOUD.ready) shared = await CLOUD.listPosts().catch(() => null);
+    if (shared) return [...store.get('posts', []), ...shared];
     const seed = window.DAYBIRD_FEED;
     const mine = store.get('posts', []);
     const likes = store.get('likes', {});
@@ -192,10 +191,6 @@ const DB = (() => {
     if (online()) return CLOUD.deletePost(id);
     store.set('posts', store.get('posts', []).filter(p => p.id !== id));
   }
-  async function cancelBooking(b) {
-    if (b.cloud) return CLOUD.cancelBooking(b.id);
-    store.set('bookings', store.get('bookings', []).filter(x => x.id !== b.id));
-  }
   async function toggleLike(id, liked) {
     if (online()) return CLOUD.toggleLike(id, liked);
     const l = store.get('likes', {}); l[id] = !l[id]; store.set('likes', l); return l[id];
@@ -208,7 +203,8 @@ const DB = (() => {
       img.onload = () => {
         const k = Math.min(1, max / Math.max(img.width, img.height));
         const c = document.createElement('canvas'); c.width = img.width * k; c.height = img.height * k;
-        c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+        const ctx = c.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);   // JPEG has no transparency: white, not black, behind PNG drawings
+        ctx.drawImage(img, 0, 0, c.width, c.height);
         URL.revokeObjectURL(url); res(c.toDataURL('image/jpeg', 0.82));
       };
       img.onerror = rej; img.src = url;
@@ -265,6 +261,9 @@ const DB = (() => {
       byMonth: Array.from({ length: 12 }, (_, m) => species.filter(s => +s.first.slice(5, 7) === m + 1).length),
       allSpecies: species.map(s => s.name).sort(),
       months,
+      // First-seen date and place for every species, for lifelist.html (allSpecies holds names only and recentLifers
+      // only the last ten). Place names are clipped so a 500-species list stays around 30 KB.
+      firsts: Object.fromEntries(species.map(s => [s.name, { first: s.first, loc: String(s.loc || '').slice(0, 60).trim() }])),
     };
     store.set('life', life);
     if (online()) CLOUD.saveProfile({ life: withLearned(life) }).catch(() => {});
@@ -304,6 +303,7 @@ const DB = (() => {
         if (!have.has(name)) {
           have.add(name);
           newSpecies.push({ name, first: date, loc: l.loc?.name || cl.locId || '', sightings: 1 });
+          (L.firsts = L.firsts || {})[name] = { first: date, loc: String(l.loc?.name || cl.locId || '').slice(0, 60).trim() };   // for lifelist.html
           if (date) L.byMonth[+date.slice(5, 7) - 1]++;
           if (date.startsWith(String(new Date().getFullYear()))) L.thisYear++;
           if (date.length >= 7) { // keep the recap's month aggregates in step (lifer names and best day; species counts come from the CSV)
@@ -412,11 +412,75 @@ const DB = (() => {
     return streak(l);
   }
 
+  // ---------- own bird images (lifelist.html): your photo or drawing of a species, replacing the Wikimedia photo ----------
+  // Signed out: localStorage 'daybird:birdImages' = { species: { data, kind, caption } }, each image re-encoded small.
+  // Signed in: the file goes to the 'photos' bucket and a row to bird_images (migration 10); { species: { url, kind, caption } }.
+  // setBirdImage never throws: it returns { ok: true, image } or { ok: false, message } for the page to show.
+  const LOCAL_IMAGE_CAP = 3.5e6;   // characters of JSON, about 20 photos at 700 px
+  function shrinkDataURL(dataUrl, max = 700, quality = 0.8) {
+    return new Promise((res, rej) => {
+      const img = new Image();
+      img.onload = () => {
+        const k = Math.min(1, max / Math.max(img.width, img.height));
+        const c = document.createElement('canvas'); c.width = Math.max(1, Math.round(img.width * k)); c.height = Math.max(1, Math.round(img.height * k));
+        const ctx = c.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height); ctx.drawImage(img, 0, 0, c.width, c.height);
+        res(c.toDataURL('image/jpeg', quality));
+      };
+      img.onerror = () => rej(new Error('That file is not an image this browser can read.'));
+      img.src = dataUrl;
+    });
+  }
+  const localBirdImages = () => store.get('birdImages', {});
+  const cleanKind = (k) => (k === 'art' ? 'art' : 'photo');
+  async function birdImages() {
+    if (online()) return CLOUD.listBirdImages().catch(() => ({}));
+    return localBirdImages();
+  }
+  async function setBirdImage(species, { data, kind = 'photo', caption = '' } = {}) {
+    if (!species || !data) return { ok: false, message: 'Pick an image first.' };
+    const cap = String(caption || '').trim().slice(0, 120);
+    try {
+      if (online()) {
+        const url = await CLOUD.uploadPhoto(data, 'bird-' + String(species).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''));
+        await CLOUD.setBirdImage(species, { url, kind: cleanKind(kind), caption: cap });
+        const local = localBirdImages(); if (local[species]) { delete local[species]; store.set('birdImages', local); }   // now in the account
+        return { ok: true, image: { url, kind: cleanKind(kind), caption: cap } };
+      }
+      const small = await shrinkDataURL(data, 700, 0.8);
+      const all = localBirdImages();
+      const next = { ...all, [species]: { data: small, kind: cleanKind(kind), caption: cap } };
+      if (JSON.stringify(next).length > LOCAL_IMAGE_CAP) return { ok: false, message: 'This browser can hold about 20 photos. Sign in to keep more and have them follow you.' };
+      store.set('birdImages', next);
+      if (!store.get('birdImages', {})[species]) return { ok: false, message: 'This browser could not save the photo. Sign in to keep photos in your account instead.' };
+      return { ok: true, image: next[species] };
+    } catch (e) { return { ok: false, message: 'Could not save the image: ' + (e && e.message || e) }; }
+  }
+  async function removeBirdImage(species) {
+    const local = localBirdImages(); if (local[species]) { delete local[species]; store.set('birdImages', local); }
+    if (online()) await CLOUD.removeBirdImage(species).catch(() => {});
+  }
+
+  // ---------- "This week's birds" (index.html): the county list the GitHub Action builds daily ----------
+  // data/regions.json holds the Upper Valley county boxes; the engine's regionFor picks the one around a point (the
+  // engine's own copy of the boxes is the fallback when the file will not load). data/expected/{code}.json is the list.
+  let _regions = null;
+  function regions() {
+    return _regions || (_regions = fetch('data/regions.json').then(r => r.ok ? r.json() : null).then(j => (j && Array.isArray(j.regions) && j.regions.length) ? j.regions : B.REGIONS).catch(() => B.REGIONS));
+  }
+  async function regionFor(lat, lng) { return B.regionFor(lat, lng, await regions()); }
+  async function loadExpected(code) {
+    if (!/^[A-Z]{2}(-[A-Z0-9]+){1,2}$/.test(String(code || ''))) return null;
+    try { const r = await fetch(`data/expected/${code}.json`, { cache: 'no-store' }); if (!r.ok) return null; const j = await r.json(); return j && j.window && Array.isArray(j.species) ? j : null; }
+    catch { return null; }
+  }
+
   const ready = CLOUD.ready ? CLOUD.init() : Promise.resolve(null);
 
-  return { ready, online, settings, saveSettings, loadBrief, gradeCall, briefText, findPlaces, briefPlace, saveBriefPlace, loadPasses, bookings, book, cancelBooking, addListing, loadFeed, post, deletePost, toggleLike,
+  return { ready, online, settings, saveSettings, loadBrief, gradeCall, briefText, findPlaces, briefPlace, saveBriefPlace, setPlace, loadFeed, post, deletePost, toggleLike,
            fileToDataURL, importLifeList, syncFromEbird, lifeList, profile, saveProfile, esc, fmtDate, ago, dirName,
-           learned, saveLearned, loadLearned, mergeLearned, streak, streakOf, markOutside, markPaused };
+           savedBrief, nearSaved, learned, saveLearned, loadLearned, mergeLearned, streak, streakOf, markOutside, markPaused,
+           birdImages, localBirdImages, setBirdImage, removeBirdImage,
+           regions, regionFor, loadExpected };
 })();
 
 // nav highlight + sign-in widget
@@ -424,7 +488,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const here = location.pathname.split('/').pop() || 'index.html';
   const tabs = [...document.querySelectorAll('nav.tabs a')];
   tabs.forEach(a => { if (a.getAttribute('href') === here) a.classList.add('active'); });
-  // pages that live under the More hub (passes, host, settings, about, builders' pages) light up the More tab
+  // pages that live under the More hub (settings, about, and everything in data/pages.js) light up the More tab
   if (!tabs.some(a => a.classList.contains('active'))) { const m = tabs.find(a => a.getAttribute('href') === 'more.html'); if (m) m.classList.add('active'); }
 
   const head = document.querySelector('header.top'); if (!head) return;

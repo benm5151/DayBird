@@ -225,7 +225,7 @@ briefMode = '404';
 ctx = await browser.newContext({ viewport: { width: 390, height: 1400 }, acceptDownloads: true });
 pg = await page(390);
 await settled(pg);
-assert.match(await pg.textContent('#source'), /sample species list/);
+assert.match(await pg.textContent('#source'), /starter list/);
 assert.equal(await pg.$$eval('#f10cards .card', (c) => c.length), 10);
 assert.equal(await pg.$$eval('#bingoGrid .sq', (c) => c.length), 25);
 assert.ok(await pg.$$eval('#weekGroups .card', (c) => c.length) >= 3);
@@ -236,7 +236,7 @@ await pg.close();
 briefMode = 'json';
 
 // ---- every existing page still loads (app.js and profile.html changed)
-for (const f of ['index.html', 'id.html', 'passes.html', 'feed.html', 'profile.html', 'host.html', 'settings.html', 'about.html', 'unsubscribe.html', 'learn.html']) {
+for (const f of ['index.html', 'id.html', 'feed.html', 'profile.html', 'settings.html', 'about.html', 'unsubscribe.html', 'learn.html']) {
   pg = await page(390); await pg.goto(`${base}/${f}`); await pg.waitForTimeout(500); await pg.close();
 }
 

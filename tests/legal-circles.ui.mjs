@@ -1,4 +1,4 @@
-// Headless checks for the legal pages, footer.js, the settings delete flow, the waiver boxes on passes/host, and circles.html.
+// Headless checks for the legal pages, footer.js, the settings delete flow, that land passes are gone, and circles.html.
 // Every outside host is stubbed. The signed-in flows use a small fake of the Supabase SDK served in place of the CDN file.
 // Run from the repo root (Playwright from /opt/npm-tools on the build box, or `npm i playwright` anywhere):
 //   PLAYWRIGHT_DIR=/opt/npm-tools/node_modules/playwright DAYBIRD_SHOTS=/tmp node tests/legal-circles.ui.mjs
@@ -119,7 +119,7 @@ const footerCheck = async (pg, label) => {
 };
 
 // ---- 1. every page loads without a pageerror, and footer.js did its job on each
-const pages = (await readdir(ROOT)).filter(f => f.endsWith('.html')).sort();
+const pages = (await readdir(ROOT)).filter(f => f.endsWith('.html') && f !== '404.html').sort();
 console.log('pages:', pages.join(' '));
 for (const f of pages) {
   const pg = await page();
@@ -130,26 +130,24 @@ for (const f of pages) {
 }
 assert.deepEqual(errors, [], 'no page errors on any page');
 
-// ---- 2. the legal templates render with their banner
-for (const [f, banner] of [['privacy.html', /TEMPLATE — review before publishing/], ['terms.html', /TEMPLATE — review before publishing/], ['waiver.html', /TEMPLATE — attorney review before any paid pass/]]) {
+// ---- 2. the legal pages are finished: no template banner, nothing left to fill in, no sideways scroll
+for (const f of ['privacy.html', 'terms.html']) {
   for (const width of [390, 1100]) {
     const pg = await page({ width });
     await pg.goto(`${base}/${f}`);
-    assert.match(await pg.textContent('#templateBanner'), banner, f);
-    assert.ok((await pg.$$eval('.placeholder', p => p.length)) > 0, `${f}: has placeholders to fill in`);
-    const scrollW = await pg.evaluate(() => document.documentElement.scrollWidth);
-    assert.ok(scrollW <= width + 1, `${f}: no horizontal scroll at ${width}`);
-    await pg.screenshot({ path: `${OUT}/legal-${f.replace('.html', '')}-${width}.png`, fullPage: width === 390 ? false : true });
+    assert.equal(await pg.$$eval('#templateBanner, .placeholder', (x) => x.length), 0, `${f}: no template marks`);
+    assert.ok(!/\[[A-Z_]{4,}\]|TEMPLATE/.test(await pg.textContent('.legal')), `${f}: no placeholders`);
+    assert.ok((await pg.$$eval('[data-contact] a', (a) => a.map((x) => x.getAttribute('href')))).every(Boolean), `${f}: a way to get in touch`);
+    assert.ok((await pg.evaluate(() => document.documentElement.scrollWidth)) <= width + 1, `${f}: no horizontal scroll at ${width}`);
+    await pg.screenshot({ path: `${OUT}/legal-${f.replace('.html', '')}-${width}.png`, fullPage: width !== 390 });
     await pg.close();
   }
 }
 let pg = await page();
 await pg.goto(`${base}/privacy.html`);
-for (const word of ['Supabase', 'Resend', 'eBird', 'Open-Meteo', 'Anthropic', 'does not sell', 'Delete my account', 'local storage', '13 and older', 'not safety advice', '[MAILING_ADDRESS]']) assert.ok((await pg.textContent('.legal')).includes(word), `privacy mentions ${word}`);
+for (const word of ['Supabase', 'Resend', 'eBird', 'Open-Meteo', 'Anthropic', 'does not sell', 'Delete my account', 'local storage', '13 and older', 'not safety advice', 'opens', 'Wikimedia']) assert.ok((await pg.textContent('.legal')).includes(word), `privacy mentions ${word}`);
 await pg.goto(`${base}/terms.html`);
-for (const word of ['Not safety advice', 'non-commercial', 'New Hampshire', 'at least 13', 'guest waiver']) assert.ok((await pg.textContent('.legal')).includes(word), `terms mentions ${word}`);
-await pg.goto(`${base}/waiver.html`);
-for (const word of ['risks of walking on private land', 'Nobody promises birds', "follow the host's rules", 'leave no trace', '13 or older', 'Host agreement']) assert.ok((await pg.textContent('.legal')).includes(word), `waiver mentions ${word}`);
+for (const word of ['Not safety advice', 'non-commercial', 'New Hampshire', 'at least 13', 'does not arrange access to private land']) assert.ok((await pg.textContent('.legal')).includes(word), `terms mentions ${word}`);
 await pg.close();
 
 // ---- 3. footer.js survives a page rewriting its footer (feed.html does that after sign-in)
@@ -160,44 +158,12 @@ await pg.evaluate(() => { document.getElementById('foot').textContent = 'Shared 
 await pg.waitForFunction(() => document.querySelectorAll('footer .legal-links').length === 1 && document.querySelectorAll('footer .legal-safety').length === 1);
 await pg.close();
 
-// ---- 4. passes: booking is blocked until the waiver box is ticked (offline, sample listing)
-pg = await page({ width: 1100 });
-await pg.goto(`${base}/passes.html`);
-await pg.waitForSelector('#list button[data-id]');
-const firstId = await pg.$eval('#list button[data-id]', b => b.dataset.id);
-assert.ok(await pg.isDisabled(`button[data-id="${firstId}"]`), 'Book disabled before the waiver');
-await pg.evaluate((id) => document.querySelector(`button[data-id="${id}"]`).click(), firstId); // a forced click on a disabled button
-await pg.waitForTimeout(200);
-assert.equal(await pg.evaluate(() => JSON.parse(localStorage.getItem('daybird:bookings') || '[]').length), 0, 'nothing booked without the waiver');
-assert.equal(await pg.$$eval('#mine .row', r => r.length), 0);
-await pg.check(`#w-${firstId}`);
-assert.ok(await pg.isEnabled(`button[data-id="${firstId}"]`), 'Book enabled after ticking');
-await pg.uncheck(`#w-${firstId}`);
-assert.ok(await pg.isDisabled(`button[data-id="${firstId}"]`), 'unticking disables again');
-await pg.check(`#w-${firstId}`);
-await pg.click(`button[data-id="${firstId}"]`);
-await pg.waitForSelector('#mine .row');
-const booked = await pg.evaluate(() => JSON.parse(localStorage.getItem('daybird:bookings')));
-assert.equal(booked.length, 1);
-assert.match(booked[0].waiverAt, /^\d{4}-\d{2}-\d{2}T/, 'waiver time stored with the booking');
-assert.match(await pg.textContent('#list'), /guest waiver \(template\)/);
-await pg.screenshot({ path: `${OUT}/passes-waiver-1100.png`, fullPage: false });
-await pg.close();
-
-// ---- 5. host: publish is blocked until the host agreement is ticked; the time is stored
-pg = await page();
-await pg.goto(`${base}/host.html`);
-assert.ok(await pg.isDisabled('#save'));
-assert.match(await pg.textContent('#storeNotice'), /^What we store when you publish:/);
-await pg.fill('#title', 'Back Pasture Pond');
-await pg.check('#hostWaiver');
-assert.ok(await pg.isEnabled('#save'));
-await pg.click('#save');
-await pg.waitForURL(/passes\.html/);
-const listing = await pg.evaluate(() => JSON.parse(localStorage.getItem('daybird:hostListings'))[0]);
-assert.equal(listing.title, 'Back Pasture Pond');
-assert.match(listing.hostWaiverAcceptedAt, /^\d{4}-/);
-await pg.close();
+// ---- 4. land passes are gone: no page, no link, no word of them anywhere on the site
+for (const f of ['passes.html', 'host.html', 'waiver.html', 'data/passes.js']) assert.equal((await fetch(`${base}/${f}`)).status, 404, `${f} is gone`);
+for (const f of [...pages, 'js/app.js', 'js/cloud.js', 'js/notice.js', 'data/pages.js', 'data/feed.js']) {
+  const src = await readFile(join(ROOT, f), 'utf8');
+  assert.ok(!/passes\.html|host\.html|waiver|land pass(?!es \*\/)|landowner|loadPasses|listListings/i.test(src), `${f} still mentions land passes`);
+}
 
 // ---- 6. profile: the "what we store" line sits by the save button
 pg = await page();
@@ -218,7 +184,7 @@ pg = await page({ online: true });
 await pg.goto(`${base}/settings.html`);
 await pg.waitForSelector('#deleteForm:not(.hidden)');
 assert.match(await pg.textContent('#deleteIntro'), /Signed in as ben@example\.com/);
-assert.match(await pg.textContent('#deleteForm'), /hosts are not notified/);
+assert.match(await pg.textContent('#deleteForm'), /cannot be undone/);
 assert.ok(await pg.isDisabled('#deleteBtn'));
 await pg.fill('#deleteConfirm', 'delete');
 assert.ok(await pg.isDisabled('#deleteBtn'), 'lowercase does not count');

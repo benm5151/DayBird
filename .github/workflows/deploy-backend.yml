@@ -1,0 +1,57 @@
+# Puts the edge functions (and, when asked, database changes) live in Supabase, so nothing has to be pasted by hand.
+# Needs one repository secret: SUPABASE_ACCESS_TOKEN (supabase.com → Account → Access Tokens).
+# Actions tab → Deploy backend → Run workflow. It never runs by itself.
+name: Deploy backend
+on:
+  workflow_dispatch:
+    inputs:
+      functions:
+        description: "Functions to deploy, space separated, or all"
+        default: "all"
+      migrations:
+        description: "Migration numbers to run first, space separated (for example: 7 8 9 10 11 12), or none"
+        default: "none"
+permissions:
+  contents: read
+concurrency:
+  group: deploy-backend
+env:
+  PROJECT: permtdnqrkipvjvbbyjb
+  SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the token is set
+        run: test -n "$SUPABASE_ACCESS_TOKEN" || { echo "::error::Add the SUPABASE_ACCESS_TOKEN repository secret first."; exit 1; }
+      - name: Run migrations
+        env:
+          LIST: ${{ inputs.migrations }}
+          DAILY_SECRET: ${{ secrets.DAILY_SECRET }}
+        run: |
+          sql() { jq -Rs '{query: .}' | curl --silent --show-error --fail-with-body -X POST "https://api.supabase.com/v1/projects/$PROJECT/database/query" \
+            -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H "content-type: application/json" --data @- > /tmp/out.json || { echo "::error::$1 failed"; jq -r '.message // .' /tmp/out.json; exit 1; }; }
+          [ "$LIST" = none ] && exit 0
+          for n in $LIST; do
+            case "$n" in *[!0-9]*|'') echo "::error::'$n' is not a migration number"; exit 1;; esac
+            if [ "$n" = 12 ]; then   # the clock needs the project address and the shared secret, kept in Supabase Vault
+              test -n "$DAILY_SECRET" || { echo "::error::The DAILY_SECRET repository secret is missing."; exit 1; }
+              q=$(printf %s "$DAILY_SECRET" | sed "s/'/''/g")
+              printf "delete from vault.secrets where name in ('daybird_url','daybird_daily_secret'); select 1 from vault.create_secret('https://%s.supabase.co','daybird_url'); select 1 from vault.create_secret('%s','daybird_daily_secret');" "$PROJECT" "$q" | sql "vault values"
+            fi
+            sql "migration-$n" < "migration-$n.sql"
+            echo "migration-$n: done"
+          done
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - name: Deploy functions
+        env:
+          LIST: ${{ inputs.functions }}
+        run: |
+          [ "$LIST" = all ] && LIST=$(ls supabase/functions)
+          for f in $LIST; do
+            case "$f" in *[!a-z-]*) echo "::error::'$f' is not a function name"; exit 1;; esac
+            supabase functions deploy "$f" --project-ref "$PROJECT"
+          done

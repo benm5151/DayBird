@@ -3,11 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Daybird — What was that?</title>
+<title>What bird did I see? | Daybird</title>
+<meta name="description" content="Describe a bird or add a photo and get a short list of likely matches for your area.">
+<link rel="canonical" href="https://day-bird.com/id.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Daybird">
+<meta property="og:title" content="What bird did I see? | Daybird">
+<meta property="og:description" content="Describe a bird or add a photo and get a short list of likely matches for your area.">
+<meta property="og:url" content="https://day-bird.com/id.html">
+<meta property="og:image" content="https://day-bird.com/art/share.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="css/style.css">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1F2A37">
 <link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
 <style>
 .opts{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
 .opts button{background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:6px 11px;border-radius:999px;font-weight:500;font-size:13px}
@@ -71,7 +81,6 @@
 </div>
 
 <script src="data/mock.js"></script>
-<script src="data/passes.js"></script>
 <script src="data/feed.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="js/config.js"></script>
@@ -95,7 +104,7 @@
 
   // ---- where & when ----
   const s = DB.settings();
-  const ctx = JSON.parse(sessionStorage.getItem('daybird:idctx') || 'null') || { place: 'Lebanon, NH', lat: s.lat, lng: s.lng, when: localDate(), tod: 'morning' };
+  const ctx = JSON.parse(sessionStorage.getItem('daybird:idctx') || 'null') || { place: s.placeLabel || 'Lebanon, NH', lat: s.lat, lng: s.lng, when: localDate(), tod: 'morning' };
   function localDate() { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }
   $('place').value = ctx.place; $('when').value = ctx.when; $('tod').value = ctx.tod;
   const saveCtx = () => sessionStorage.setItem('daybird:idctx', JSON.stringify(ctx));
@@ -138,12 +147,17 @@
         source = 'live';
       }
     } catch (e) { source = 'error'; }
-    if (source !== 'live') (window.DAYBIRD_MOCK.sightings.recent || []).forEach(o => freq[o.comName] = (freq[o.comName] || 0) + 1);
+    if (source !== 'live') {
+      // no key: the species the morning brief saved, when this place is near the one it covers
+      const saved = DB.nearSaved(ctx) ? await DB.savedBrief() : null;
+      if (saved && (saved.recent || []).length) { saved.recent.forEach(n => freq[n] = 1); source = 'saved'; }
+    }
     const n = Object.keys(freq).length;
-    $('pool').className = 'banner ' + (source === 'live' ? 'ok' : '');
+    $('pool').className = 'banner ok';
     $('pool').textContent = source === 'live'
       ? `${n} species reported within ${dist} km of ${ctx.place} in the last ${back} days${daysAgo > 30 ? ' (eBird only serves 30 days, so this is the current season, not ' + ctx.when + ')' : ''}. Those get a head start.`
-      : 'No eBird key (or offline): ranking on sample sightings only. Add your key in Settings for the real local pool.';
+      : source === 'saved' ? `${n} species reported around the Upper Valley in the last few days get a head start.`
+      : 'Ranking on field marks alone for this place. Add an eBird key in Settings to give birds reported nearby a head start.';
   }
   await loadPool();
 

@@ -1,10 +1,18 @@
 name: Build morning brief
 on:
   schedule:
-    - cron: "40 9 * * *"    # 09:40 UTC = 5:40 AM EDT (4:40 AM EST)
+    # GitHub starts scheduled jobs late, for this repository usually five to ten hours late, so ask several times
+    # overnight. The first run of the Eastern day builds; the rest see today's brief and stop.
+    - cron: "17 4 * * *"
+    - cron: "17 6 * * *"
+    - cron: "17 8 * * *"
+    - cron: "17 10 * * *"
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write     # to start the Pages deploy: a push made with the workflow's own token does not trigger it
+concurrency:
+  group: morning-brief
 jobs:
   brief:
     runs-on: ubuntu-latest
@@ -13,20 +21,39 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - name: Already built today?
+        id: today
+        run: |
+          built=$(node -p "try { new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date(JSON.parse(require('fs').readFileSync('data/brief.json')).generated)) } catch { '' }")
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$built" = "$(TZ=America/New_York date +%F)" ]; then echo "done=yes" >> "$GITHUB_OUTPUT"; echo "Today's brief is already built."; fi
       - name: Build brief
+        if: steps.today.outputs.done != 'yes'
         env:
           EBIRD_KEY: ${{ secrets.EBIRD_KEY }}
         run: node scripts/build_brief.mjs
-      - name: Commit
+      # "This week's birds": the species on the most checklists in each Upper Valley county over the last ten days
+      # (data/regions.json → data/expected/*.json). Reads only checklists it has not cached, so a run is a few hundred
+      # eBird calls at most. Prints one line and exits 0 without the key; never fails the brief commit.
+      - name: Build expected list
+        if: steps.today.outputs.done != 'yes'
+        env:
+          EBIRD_KEY: ${{ secrets.EBIRD_KEY }}
+        run: node scripts/build_expected.mjs
+      - name: Commit and publish
+        if: steps.today.outputs.done != 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "daybird-bot"
           git config user.email "bot@daybird.local"
-          git add data/brief.json data/brief.txt
+          git add data/brief.json data/brief.txt data/expected
           git diff --cached --quiet || git commit -m "Morning brief $(date -u +%F)"
           # Another run (or a merge) may have pushed since checkout; replay our one commit on top rather than fail.
           git pull --rebase --autostash origin main
           git push
-      # Emails the brief to every confirmed subscriber (supabase/functions/send-daily). Needs two repository secrets:
+          gh workflow run pages.yml --ref main
+      # Backup for the morning email. The on-time send comes from the database clock (migration-12.sql); send-daily
+      # refuses calls outside 5 to 9 AM Eastern and sends once a day, so this can only help. Emails the brief to every confirmed subscriber (supabase/functions/send-daily). Needs two repository secrets:
       # SUPABASE_URL (the project URL, e.g. https://xxxx.supabase.co) and DAILY_SECRET (the same value as the
       # DAILY_SECRET edge-function secret). Skips quietly when they are not set, so the brief build above still runs.
       - name: Email subscribers

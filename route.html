@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Daybird — Hotspots along your route</title>
+<meta name="robots" content="noindex">
+<title>Hotspots along your route | Daybird</title>
 <link rel="stylesheet" href="css/style.css">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1F2A37">
 <link rel="icon" href="icon.svg">
-<link rel="apple-touch-icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
 <style>
 svg#map{display:block;width:100%;height:auto;background:var(--bg);border:1px solid var(--line);border-radius:10px;margin:8px 0}
 #map .route{fill:none;stroke:var(--brand);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
@@ -35,10 +36,9 @@ svg#map{display:block;width:100%;height:auto;background:var(--bg);border:1px sol
   <nav class="tabs">
     <a href="index.html">Brief</a>
     <a href="id.html">ID</a>
-    <a href="passes.html">Passes</a>
     <a href="feed.html">Feed</a>
     <a href="profile.html">Profile</a>
-    <a href="host.html">Host land</a>
+    <a href="more.html">More</a>
   </nav>
 
   <div id="banner"></div>
@@ -98,7 +98,6 @@ svg#map{display:block;width:100%;height:auto;background:var(--bg);border:1px sol
 </div>
 
 <script src="data/mock.js"></script>
-<script src="data/passes.js"></script>
 <script src="data/feed.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="js/config.js"></script>
