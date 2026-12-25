@@ -1,0 +1,1624 @@
+{
+ "S419430572": {
+  "d": "2026-12-24",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S419156238": {
+  "d": "2026-12-23",
+  "loc": "L28380248",
+  "name": "US, NH, Sunapee - Sunapee Middle High School",
+  "complete": false,
+  "sp": [
+   "pilwoo",
+   "amecro",
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S419156239": {
+  "d": "2026-12-23",
+  "loc": "L28380248",
+  "name": "US, NH, Sunapee - Sunapee Middle High School",
+  "complete": false,
+  "sp": [
+   "pilwoo",
+   "amecro",
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S419144603": {
+  "d": "2026-12-23",
+  "loc": "L80853801",
+  "name": "03743, Claremont US-NH (43.2681,-72.4140)",
+  "complete": false,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S418951032": {
+  "d": "2026-12-22",
+  "loc": "L2715773",
+  "name": "Connecticut River--North End of River Rd., Plainfield",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "baleag",
+   "rethaw",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "ruckin",
+   "gockin",
+   "whbnut",
+   "carwre",
+   "easblu",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418452048": {
+  "d": "2026-12-20",
+  "loc": "L1431559",
+  "name": "Connecticut River--Ferry Road Boat Launch, Claremont",
+  "complete": false,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "commer",
+   "dowwoo",
+   "pilwoo",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "slcjun"
+  ]
+ },
+ "S418480066": {
+  "d": "2026-12-20",
+  "loc": "L1431559",
+  "name": "Connecticut River--Ferry Road Boat Launch, Claremont",
+  "complete": false,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "commer",
+   "dowwoo",
+   "pilwoo",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "slcjun"
+  ]
+ },
+ "S418683881": {
+  "d": "2026-12-20",
+  "loc": "L80783087",
+  "name": "Cornish-Windsor Covered Bridge Signs",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "amecro",
+   "comrav"
+  ]
+ },
+ "S418176215": {
+  "d": "2026-12-19",
+  "loc": "L13495440",
+  "name": "20 Ridgewood Rd, Sunapee, NH",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "moudov",
+   "comloo",
+   "dowwoo",
+   "bkcchi",
+   "whbnut",
+   "daejun"
+  ]
+ },
+ "S418177664": {
+  "d": "2026-12-19",
+  "loc": "L13495440",
+  "name": "20 Ridgewood Rd, Sunapee, NH",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "moudov",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "daejun"
+  ]
+ },
+ "S418074252": {
+  "d": "2026-12-19",
+  "loc": "L13387366",
+  "name": "Dewey Beach, Sunapee",
+  "complete": false,
+  "sp": [
+   "comloo",
+   "amecro"
+  ]
+ },
+ "S418071028": {
+  "d": "2026-12-19",
+  "loc": "L1585854",
+  "name": "Sanel Napa, Newport",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "amegfi",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S418066244": {
+  "d": "2026-12-19",
+  "loc": "L2324482",
+  "name": "Trask Brook Rd., Newport/Sunapee",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "reshaw",
+   "amecro",
+   "comrav"
+  ]
+ },
+ "S418061171": {
+  "d": "2026-12-19",
+  "loc": "L3339876",
+  "name": "School Street, Sunapee",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "cedwax",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S418053996": {
+  "d": "2026-12-19",
+  "loc": "L2368259",
+  "name": "Sunapee Harbor Loop. Lake Avenue, Burkehaven Hill Road. Sunapee",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "wiltur",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "slcjun"
+  ]
+ },
+ "S418041709": {
+  "d": "2026-12-19",
+  "loc": "L3047763",
+  "name": "Lake Sunapee Yacht Club (private), Sunapee",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut"
+  ]
+ },
+ "S418037135": {
+  "d": "2026-12-19",
+  "loc": "L2352273",
+  "name": "George's Mills Harbor",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "x00004",
+   "hoomer",
+   "commer",
+   "comloo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S418032381": {
+  "d": "2026-12-19",
+  "loc": "L2367439",
+  "name": "Otter Pond, New London/Sunapee",
+  "complete": true,
+  "sp": [
+   "comgol",
+   "hoomer",
+   "amecro"
+  ]
+ },
+ "S418063804": {
+  "d": "2026-12-19",
+  "loc": "L13495440",
+  "name": "20 Ridgewood Rd, Sunapee, NH",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "moudov",
+   "comloo",
+   "baleag",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "carwre",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418021757": {
+  "d": "2026-12-19",
+  "loc": "L80687251",
+  "name": "Bellow Falls Rd, Charlestown US-NH 43.18683, -72.43881",
+  "complete": false,
+  "sp": [
+   "rethaw"
+  ]
+ },
+ "S418304248": {
+  "d": "2026-12-19",
+  "loc": "L80687251",
+  "name": "Bellow Falls Rd, Charlestown US-NH 43.18683, -72.43881",
+  "complete": false,
+  "sp": [
+   "rethaw"
+  ]
+ },
+ "S418017895": {
+  "d": "2026-12-19",
+  "loc": "L80686707",
+  "name": "1938–1954 Claremont Rd, Charlestown US-NH (43.2853,-72.3965)",
+  "complete": false,
+  "sp": [
+   "coohaw"
+  ]
+ },
+ "S418304258": {
+  "d": "2026-12-19",
+  "loc": "L80686707",
+  "name": "1938–1954 Claremont Rd, Charlestown US-NH (43.2853,-72.3965)",
+  "complete": false,
+  "sp": [
+   "coohaw"
+  ]
+ },
+ "S417885089": {
+  "d": "2026-12-18",
+  "loc": "L38558107",
+  "name": "Route 12, Bellow Falls Rd, Charlestown US-NH",
+  "complete": true,
+  "sp": [
+   "wooduc",
+   "ambduc",
+   "hoomer",
+   "baleag",
+   "pilwoo",
+   "bkcchi"
+  ]
+ },
+ "S417882685": {
+  "d": "2026-12-18",
+  "loc": "L109527",
+  "name": "Connecticut River opposite Herricks Cove, Charlestown",
+  "complete": true,
+  "sp": [
+   "belkin1",
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S417880890": {
+  "d": "2026-12-18",
+  "loc": "L80666502",
+  "name": "1006–1090 Bellow Falls Rd, Charlestown US-NH 43.20400, -72.43264",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc"
+  ]
+ },
+ "S417874881": {
+  "d": "2026-12-18",
+  "loc": "L1431559",
+  "name": "Connecticut River--Ferry Road Boat Launch, Claremont",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "commer",
+   "dowwoo",
+   "norfli",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "easblu",
+   "cedwax",
+   "houfin",
+   "amegfi",
+   "foxspa",
+   "daejun",
+   "whtspa",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S417858820": {
+  "d": "2026-12-18",
+  "loc": "L28380248",
+  "name": "US, NH, Sunapee - Sunapee Middle High School",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "purfin",
+   "daejun"
+  ]
+ },
+ "S417834464": {
+  "d": "2026-12-18",
+  "loc": "L9305396",
+  "name": "8 Westside Ave, Claremont US-NH (43.3792,-72.3539)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "easblu",
+   "amerob",
+   "houspa",
+   "houfin",
+   "amegfi",
+   "amtspa",
+   "slcjun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S417670306": {
+  "d": "2026-12-17",
+  "loc": "L28380248",
+  "name": "US, NH, Sunapee - Sunapee Middle High School",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "bkcchi",
+   "tuftit",
+   "rebnut",
+   "amegfi"
+  ]
+ },
+ "S417374155": {
+  "d": "2026-12-15",
+  "loc": "L28380248",
+  "name": "US, NH, Sunapee - Sunapee Middle High School",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S417148256": {
+  "d": "2026-12-14",
+  "loc": "L28380248",
+  "name": "US, NH, Sunapee - Sunapee Middle High School",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "bkcchi",
+   "tuftit",
+   "rebnut",
+   "norcar"
+  ]
+ },
+ "S416965973": {
+  "d": "2026-12-13",
+  "loc": "L2396918",
+  "name": "Little Lake Sunapee, Springfield",
+  "complete": false,
+  "sp": [
+   "cangoo"
+  ]
+ },
+ "S416985104": {
+  "d": "2026-12-13",
+  "loc": "L17457362",
+  "name": "Hall's Farm, Unity NH",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "rethaw",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "carwre",
+   "eursta",
+   "easblu",
+   "amegfi"
+  ]
+ },
+ "S416737550": {
+  "d": "2026-12-12",
+  "loc": "L13083642",
+  "name": "French's Ledges/Plainfield Elementary School Trails",
+  "complete": false,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S416711858": {
+  "d": "2026-12-12",
+  "loc": "L35942602",
+  "name": "354 Cash Street Croydon Nh",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun"
+  ]
+ },
+ "S416494080": {
+  "d": "2026-12-11",
+  "loc": "L31153919",
+  "name": "2516–2534 Bellow Falls Rd, Charlestown US-NH",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc"
+  ]
+ },
+ "S416503731": {
+  "d": "2026-12-11",
+  "loc": "L31153919",
+  "name": "2516–2534 Bellow Falls Rd, Charlestown US-NH",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc"
+  ]
+ },
+ "S416534600": {
+  "d": "2026-12-11",
+  "loc": "L1431559",
+  "name": "Connecticut River--Ferry Road Boat Launch, Claremont",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "belkin1",
+   "rebwoo",
+   "haiwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "easblu",
+   "cedwax",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S416492211": {
+  "d": "2026-12-11",
+  "loc": "L109527",
+  "name": "Connecticut River opposite Herricks Cove, Charlestown",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "amegfi"
+  ]
+ },
+ "S416503737": {
+  "d": "2026-12-11",
+  "loc": "L109527",
+  "name": "Connecticut River opposite Herricks Cove, Charlestown",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "amegfi"
+  ]
+ },
+ "S416533690": {
+  "d": "2026-12-11",
+  "loc": "L17431592",
+  "name": "Conservation easement, Rt. 12A, Claremont NH",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "belkin1",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "eursta",
+   "easblu",
+   "amegfi",
+   "daejun",
+   "sonspa",
+   "palwar",
+   "norcar"
+  ]
+ },
+ "S416489730": {
+  "d": "2026-12-11",
+  "loc": "L18197678",
+  "name": "Great Meadow--Trail South from Boat Launch, Charlestown",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "gresca",
+   "hoomer",
+   "rethaw",
+   "belkin1",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "horlar",
+   "whbnut",
+   "brncre",
+   "eursta",
+   "cedwax",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S416503743": {
+  "d": "2026-12-11",
+  "loc": "L18197678",
+  "name": "Great Meadow--Trail South from Boat Launch, Charlestown",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "gresca",
+   "hoomer",
+   "rethaw",
+   "belkin1",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "horlar",
+   "whbnut",
+   "brncre",
+   "eursta",
+   "cedwax",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S416468391": {
+  "d": "2026-12-11",
+  "loc": "L22275047",
+  "name": "Conserved land across from Canam. River Rd, Claremont US-NH",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "easblu",
+   "amegfi",
+   "amtspa",
+   "savspa",
+   "sonspa"
+  ]
+ },
+ "S416474403": {
+  "d": "2026-12-11",
+  "loc": "L22275047",
+  "name": "Conserved land across from Canam. River Rd, Claremont US-NH",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "easblu",
+   "amegfi",
+   "amtspa",
+   "savspa",
+   "sonspa"
+  ]
+ },
+ "S416466458": {
+  "d": "2026-12-11",
+  "loc": "L1431559",
+  "name": "Connecticut River--Ferry Road Boat Launch, Claremont",
+  "complete": true,
+  "sp": [
+   "belkin1",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "easblu",
+   "houfin",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S416474411": {
+  "d": "2026-12-11",
+  "loc": "L1431559",
+  "name": "Connecticut River--Ferry Road Boat Launch, Claremont",
+  "complete": true,
+  "sp": [
+   "belkin1",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "easblu",
+   "houfin",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S416461392": {
+  "d": "2026-12-11",
+  "loc": "L41787960",
+  "name": "Mouth of the Sugar River, Claremont US-NH 43.40236, -72.39915",
+  "complete": true,
+  "sp": [
+   "belkin1"
+  ]
+ },
+ "S416474419": {
+  "d": "2026-12-11",
+  "loc": "L41787960",
+  "name": "Mouth of the Sugar River, Claremont US-NH 43.40236, -72.39915",
+  "complete": true,
+  "sp": [
+   "belkin1"
+  ]
+ },
+ "S416458259": {
+  "d": "2026-12-11",
+  "loc": "L28380248",
+  "name": "US, NH, Sunapee - Sunapee Middle High School",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S416443237": {
+  "d": "2026-12-11",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "pilwoo"
+  ]
+ },
+ "S416456992": {
+  "d": "2026-12-11",
+  "loc": "L2715773",
+  "name": "Connecticut River--North End of River Rd., Plainfield",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "commer",
+   "wiltur",
+   "rocpig1",
+   "baleag",
+   "belkin1",
+   "rebwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "brncre",
+   "easblu",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "whtspa",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S416474426": {
+  "d": "2026-12-11",
+  "loc": "L2715773",
+  "name": "Connecticut River--North End of River Rd., Plainfield",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "commer",
+   "wiltur",
+   "rocpig1",
+   "baleag",
+   "belkin1",
+   "rebwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "brncre",
+   "easblu",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "whtspa",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S416438704": {
+  "d": "2026-12-11",
+  "loc": "L21589021",
+  "name": "Connecticut River Cartop Boat Access Cornish NH US-NH 43.47894, -72.38165",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "commer",
+   "rethaw",
+   "dowwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "brncre",
+   "amerob",
+   "amegfi",
+   "amtspa",
+   "daejun"
+  ]
+ },
+ "S416474432": {
+  "d": "2026-12-11",
+  "loc": "L21589021",
+  "name": "Connecticut River Cartop Boat Access Cornish NH US-NH 43.47894, -72.38165",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "commer",
+   "rethaw",
+   "dowwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "brncre",
+   "amerob",
+   "amegfi",
+   "amtspa",
+   "daejun"
+  ]
+ },
+ "S416323494": {
+  "d": "2026-12-10",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S416178197": {
+  "d": "2026-12-09",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": true,
+  "sp": [
+   "pilwoo",
+   "bkcchi"
+  ]
+ },
+ "S416085623": {
+  "d": "2026-12-09",
+  "loc": "L80425349",
+  "name": "1285 NH-11, Georges Mills US-NH 43.43181, -72.06462",
+  "complete": false,
+  "sp": [
+   "rinduc"
+  ]
+ },
+ "S415890621": {
+  "d": "2026-12-08",
+  "loc": "L68891683",
+  "name": "44 Hell Hollow Road, Plainfield, New Hampshire, US (43.52, -72.325)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo1",
+   "haiwoo2",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut2"
+  ]
+ },
+ "S416106939": {
+  "d": "2026-12-08",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "bkcchi"
+  ]
+ },
+ "S415834209": {
+  "d": "2026-12-07",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "bkcchi"
+  ]
+ },
+ "S415570940": {
+  "d": "2026-12-06",
+  "loc": "L1431559",
+  "name": "Connecticut River--Ferry Road Boat Launch, Claremont",
+  "complete": true,
+  "sp": [
+   "commer",
+   "haiwoo",
+   "pilwoo",
+   "comrav"
+  ]
+ },
+ "S415937630": {
+  "d": "2026-12-06",
+  "loc": "L1431559",
+  "name": "Connecticut River--Ferry Road Boat Launch, Claremont",
+  "complete": true,
+  "sp": [
+   "commer",
+   "haiwoo",
+   "pilwoo",
+   "comrav"
+  ]
+ },
+ "S415538242": {
+  "d": "2026-12-06",
+  "loc": "L12544134",
+  "name": "Trail to Leavitt Pond, Grantham",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S415640180": {
+  "d": "2026-12-05",
+  "loc": "L36340105",
+  "name": "249 Route 10 North, Grantham, New Hampshire, US (43.504, -72.133)",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S415169527": {
+  "d": "2026-12-05",
+  "loc": "L80307075",
+  "name": "149 Route 10 N, Grantham US-NH 43.50152, -72.13141",
+  "complete": false,
+  "sp": [
+   "tuftit"
+  ]
+ },
+ "S415168634": {
+  "d": "2026-12-05",
+  "loc": "L80307075",
+  "name": "149 Route 10 N, Grantham US-NH 43.50152, -72.13141",
+  "complete": false,
+  "sp": [
+   "bkcchi"
+  ]
+ },
+ "S415167877": {
+  "d": "2026-12-05",
+  "loc": "L80307075",
+  "name": "149 Route 10 N, Grantham US-NH 43.50152, -72.13141",
+  "complete": false,
+  "sp": [
+   "dowwoo"
+  ]
+ },
+ "S415047340": {
+  "d": "2026-12-04",
+  "loc": "L17431592",
+  "name": "Conservation easement, Rt. 12A, Claremont NH",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "amegfi",
+   "amtspa"
+  ]
+ },
+ "S414992473": {
+  "d": "2026-12-04",
+  "loc": "L36340105",
+  "name": "249 Route 10 North, Grantham, New Hampshire, US (43.504, -72.133)",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S415046874": {
+  "d": "2026-12-04",
+  "loc": "L9701021",
+  "name": "Morningside Farms, Charlestown",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "moudov",
+   "rethaw",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "easblu",
+   "houspa"
+  ]
+ },
+ "S415046098": {
+  "d": "2026-12-04",
+  "loc": "L18012768",
+  "name": "Oxbow wetland and Beaver Brook",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "amerob",
+   "amegfi",
+   "daejun",
+   "rewbla",
+   "norcar"
+  ]
+ },
+ "S415045254": {
+  "d": "2026-12-04",
+  "loc": "L17481625",
+  "name": "residence, Quaker City Rd, Unity NH",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amerob",
+   "amegfi",
+   "norcar"
+  ]
+ },
+ "S414753918": {
+  "d": "2026-12-03",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "bkcchi"
+  ]
+ },
+ "S414647828": {
+  "d": "2026-12-02",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S414444748": {
+  "d": "2026-12-01",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S414309229": {
+  "d": "2026-11-30",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "daejun"
+  ]
+ },
+ "S414153341": {
+  "d": "2026-11-29",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S414068044": {
+  "d": "2026-11-29",
+  "loc": "L35942602",
+  "name": "354 Cash Street Croydon Nh",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S414028359": {
+  "d": "2026-11-29",
+  "loc": "L2411252",
+  "name": "Otter Pond, Sunapee side",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "rinduc",
+   "comgol",
+   "hoomer",
+   "commer",
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S414014783": {
+  "d": "2026-11-29",
+  "loc": "L18102798",
+  "name": "Mountain View Cemetery, Claremont",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "carwre",
+   "easblu",
+   "slcjun",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S414050788": {
+  "d": "2026-11-29",
+  "loc": "L18102798",
+  "name": "Mountain View Cemetery, Claremont",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "carwre",
+   "easblu",
+   "slcjun",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S413996849": {
+  "d": "2026-11-29",
+  "loc": "L1069425",
+  "name": "Charlestown WTP",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "gresca",
+   "hoomer",
+   "rethaw",
+   "blujay",
+   "amecro",
+   "horlar"
+  ]
+ },
+ "S413974839": {
+  "d": "2026-11-29",
+  "loc": "L7253668",
+  "name": "Wetherby Rd., Charlestown",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rethaw",
+   "rebwoo",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "brncre",
+   "eursta",
+   "easblu",
+   "amerob",
+   "houfin",
+   "amegfi",
+   "amtspa",
+   "slcjun",
+   "whtspa",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S413782776": {
+  "d": "2026-11-28",
+  "loc": "L109527",
+  "name": "Connecticut River opposite Herricks Cove, Charlestown",
+  "complete": true,
+  "sp": [
+   "blksco2",
+   "hoomer",
+   "rethaw",
+   "amtspa"
+  ]
+ },
+ "S413799648": {
+  "d": "2026-11-28",
+  "loc": "L109527",
+  "name": "Connecticut River opposite Herricks Cove, Charlestown",
+  "complete": true,
+  "sp": [
+   "blksco2",
+   "hoomer",
+   "rethaw",
+   "amtspa"
+  ]
+ },
+ "S413767205": {
+  "d": "2026-11-28",
+  "loc": "L4464364",
+  "name": "Crescent Lake, Acworth/Unity",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "comrav"
+  ]
+ },
+ "S413799653": {
+  "d": "2026-11-28",
+  "loc": "L4464364",
+  "name": "Crescent Lake, Acworth/Unity",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "comrav"
+  ]
+ },
+ "S413770419": {
+  "d": "2026-11-28",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S413745939": {
+  "d": "2026-11-28",
+  "loc": "L37896094",
+  "name": "Rand Pond, Bonny Acres Dr, Goshen US-NH",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "commer",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre"
+  ]
+ },
+ "S413799657": {
+  "d": "2026-11-28",
+  "loc": "L37896094",
+  "name": "Rand Pond, Bonny Acres Dr, Goshen US-NH",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "commer",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre"
+  ]
+ },
+ "S413734641": {
+  "d": "2026-11-28",
+  "loc": "L37914566",
+  "name": "Perkins Pond Boat Access Facility, Sunapee US-NH",
+  "complete": true,
+  "sp": [
+   "buffle",
+   "comgol",
+   "hoomer",
+   "commer",
+   "blujay",
+   "bkcchi",
+   "amegfi"
+  ]
+ },
+ "S413799666": {
+  "d": "2026-11-28",
+  "loc": "L37914566",
+  "name": "Perkins Pond Boat Access Facility, Sunapee US-NH",
+  "complete": true,
+  "sp": [
+   "buffle",
+   "comgol",
+   "hoomer",
+   "commer",
+   "blujay",
+   "bkcchi",
+   "amegfi"
+  ]
+ },
+ "S413719773": {
+  "d": "2026-11-28",
+  "loc": "L37440746",
+  "name": "Palazzi Pond, Stoney Brook Rd, Grantham US-NH",
+  "complete": true,
+  "sp": [
+   "comgol",
+   "hoomer",
+   "amecro"
+  ]
+ },
+ "S413799687": {
+  "d": "2026-11-28",
+  "loc": "L37440746",
+  "name": "Palazzi Pond, Stoney Brook Rd, Grantham US-NH",
+  "complete": true,
+  "sp": [
+   "comgol",
+   "hoomer",
+   "amecro"
+  ]
+ },
+ "S413719863": {
+  "d": "2026-11-28",
+  "loc": "L3602040",
+  "name": "McDaniels Marsh WMA, Springfield",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "hoomer",
+   "blujay",
+   "bkcchi",
+   "whbnut",
+   "rebnut"
+  ]
+ },
+ "S413799678": {
+  "d": "2026-11-28",
+  "loc": "L3602040",
+  "name": "McDaniels Marsh WMA, Springfield",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "hoomer",
+   "blujay",
+   "bkcchi",
+   "whbnut",
+   "rebnut"
+  ]
+ },
+ "S413719931": {
+  "d": "2026-11-28",
+  "loc": "L12253807",
+  "name": "Kolelemook Lake, Springfield",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "comloo",
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S413799669": {
+  "d": "2026-11-28",
+  "loc": "L12253807",
+  "name": "Kolelemook Lake, Springfield",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "comloo",
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S413699802": {
+  "d": "2026-11-28",
+  "loc": "L2367439",
+  "name": "Otter Pond, New London/Sunapee",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "rinduc",
+   "hoomer",
+   "amecro"
+  ]
+ },
+ "S413799694": {
+  "d": "2026-11-28",
+  "loc": "L2367439",
+  "name": "Otter Pond, New London/Sunapee",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "rinduc",
+   "hoomer",
+   "amecro"
+  ]
+ },
+ "S413695604": {
+  "d": "2026-11-28",
+  "loc": "L901456",
+  "name": "Lake Sunapee",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "comloo",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "amerob",
+   "cedwax",
+   "slcjun"
+  ]
+ },
+ "S413799699": {
+  "d": "2026-11-28",
+  "loc": "L901456",
+  "name": "Lake Sunapee",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "comloo",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "amerob",
+   "cedwax",
+   "slcjun"
+  ]
+ },
+ "S413678777": {
+  "d": "2026-11-28",
+  "loc": "L37912886",
+  "name": "Rail Trail off Paradise Road, Newport US-NH",
+  "complete": true,
+  "sp": [
+   "buffle",
+   "hoomer",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S413799705": {
+  "d": "2026-11-28",
+  "loc": "L37912886",
+  "name": "Rail Trail off Paradise Road, Newport US-NH",
+  "complete": true,
+  "sp": [
+   "buffle",
+   "hoomer",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S413464062": {
+  "d": "2026-11-27",
+  "loc": "L18197678",
+  "name": "Great Meadow--Trail South from Boat Launch, Charlestown",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "gresca",
+   "dowwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "horlar",
+   "carwre",
+   "amegfi",
+   "amtspa",
+   "slcjun",
+   "whtspa"
+  ]
+ },
+ "S413502734": {
+  "d": "2026-11-27",
+  "loc": "L18197678",
+  "name": "Great Meadow--Trail South from Boat Launch, Charlestown",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "gresca",
+   "dowwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "horlar",
+   "carwre",
+   "amegfi",
+   "amtspa",
+   "slcjun",
+   "whtspa"
+  ]
+ },
+ "S413442989": {
+  "d": "2026-11-27",
+  "loc": "L1431559",
+  "name": "Connecticut River--Ferry Road Boat Launch, Claremont",
+  "complete": true,
+  "sp": [
+   "comgol",
+   "hoomer",
+   "commer",
+   "belkin1",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "carwre",
+   "pinsis",
+   "amegfi"
+  ]
+ },
+ "S413502724": {
+  "d": "2026-11-27",
+  "loc": "L1431559",
+  "name": "Connecticut River--Ferry Road Boat Launch, Claremont",
+  "complete": true,
+  "sp": [
+   "comgol",
+   "hoomer",
+   "commer",
+   "belkin1",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "carwre",
+   "pinsis",
+   "amegfi"
+  ]
+ }
+}

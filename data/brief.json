@@ -1,33 +1,32 @@
 {
- "generated": "2026-12-24T16:49:39.548Z",
- "date": "2026-12-24",
+ "generated": "2026-12-25T15:08:06.616Z",
+ "date": "2026-12-25",
  "word": "STAY IN",
  "grade": "stay",
- "score": 5,
+ "score": 25,
  "headline": "Coffee first.",
  "why": [
-  "windy",
   "rain likely"
  ],
- "whyLine": "Blowing 18 mph and rain is likely at sunrise, 54°. Coffee first; watch the feeder and try tomorrow.",
- "wear": "54° at sunrise: a light jacket, rain shell, binoculars optional.",
- "firstSong": "6:40 AM",
- "leaveBy": "7:05 AM",
+ "whyLine": "A 9 mph breeze and rain is likely at sunrise, 38°. Coffee first; watch the feeder and try tomorrow.",
+ "wear": "38° at sunrise, 59° later: warm jacket and a hat, rain shell, a thermos, binoculars optional.",
+ "firstSong": "6:41 AM",
+ "leaveBy": "7:06 AM",
  "lookFor": [
   {
    "key": "feeder birds",
    "count": 12,
    "species": [
-    "Mourning Dove",
+    "Cedar Waxwing",
     "Black-capped Chickadee",
     "Tufted Titmouse",
     "White-breasted Nuthatch",
-    "Rock Pigeon",
-    "Blue Jay",
-    "Northern Mockingbird",
-    "Cedar Waxwing",
-    "Northern Cardinal",
     "Carolina Wren",
+    "Northern Cardinal",
+    "Blue Jay",
+    "Mourning Dove",
+    "Rock Pigeon",
+    "Northern Mockingbird",
     "Brown Creeper",
     "Red-breasted Nuthatch"
    ],
@@ -38,13 +37,13 @@
    "key": "waterfowl",
    "count": 7,
    "species": [
-    "Hooded Merganser",
-    "Canada Goose",
-    "Gadwall",
     "Mallard",
+    "American Black Duck",
+    "Canada Goose",
+    "Hooded Merganser",
+    "Gadwall",
     "Common Goldeneye",
-    "Common Merganser",
-    "American Black Duck"
+    "Common Merganser"
    ],
    "label": "waterfowl",
    "tip": "Scan the water from one spot for a few minutes. Ducks come in groups; count the different kinds."
@@ -68,61 +67,72 @@
   "rating": "poor",
   "why": [
    "overcast",
-   "little warm-up",
+   "a 21° warm-up",
    "a light breeze"
   ],
-  "line": "Poor soaring day for hawks: overcast, little warm-up, a light breeze."
+  "line": "Poor soaring day for hawks: overcast, a 21° warm-up, a light breeze."
  },
- "tomorrow": null,
+ "tomorrow": {
+  "score": 60,
+  "grade": "maybe",
+  "word": "MAYBE",
+  "headline": "Worth a look.",
+  "why": [
+   "dry"
+  ],
+  "temp": 32,
+  "wind": 10,
+  "rain": 1
+ },
  "wx": {
-  "temp": 54,
-  "wind": 18,
-  "windDir": 131,
-  "rain": 83,
+  "temp": 38,
+  "wind": 9,
+  "windDir": 310,
+  "rain": 84,
   "cloud": 100,
   "cloudMid": 100,
-  "windMid": 20,
-  "high": 60,
-  "low": 44,
-  "sunrise": "07:20",
-  "sunset": "16:16",
-  "date": "2026-12-24"
+  "windMid": 13,
+  "high": 59,
+  "low": 32,
+  "sunrise": "07:21",
+  "sunset": "16:17",
+  "date": "2026-12-25"
  },
  "spots": [
   {
-   "name": "Wilder Dam--boat ramp",
-   "locId": "L687022",
-   "lat": 43.6744694,
-   "lng": -72.3030036,
-   "species": 9
-  },
-  {
-   "name": "Elm St, Norwich",
-   "locId": "L801017",
-   "lat": 43.7121032,
-   "lng": -72.3112661,
+   "name": "White River Junction (village)",
+   "locId": "L165371",
+   "lat": 43.6463706,
+   "lng": -72.3266215,
    "species": 8
-  },
-  {
-   "name": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
-   "locId": "L47800014",
-   "lat": 43.517208,
-   "lng": -72.401711,
-   "species": 7
   },
   {
    "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
    "locId": "L752029",
    "lat": 43.4844036,
    "lng": -72.393348,
-   "species": 7
+   "species": 5
   },
   {
-   "name": "Connecticut River--North End of River Rd., Plainfield",
-   "locId": "L2715773",
-   "lat": 43.5812841,
-   "lng": -72.3641539,
+   "name": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
+   "locId": "L47800014",
+   "lat": 43.517208,
+   "lng": -72.401711,
    "species": 3
+  },
+  {
+   "name": "Wilder Dam--boat ramp",
+   "locId": "L687022",
+   "lat": 43.6744694,
+   "lng": -72.3030036,
+   "species": 3
+  },
+  {
+   "name": "117 Wentworth Way, White River Junction US-VT 43.64532, -72.32504",
+   "locId": "L39642583",
+   "lat": 43.645317,
+   "lng": -72.325039,
+   "species": 2
   }
  ],
  "notable": [
@@ -148,50 +158,48 @@
   }
  ],
  "recent": [
-  "Mourning Dove",
+  "Cedar Waxwing",
+  "American Crow",
   "Black-capped Chickadee",
   "Tufted Titmouse",
   "White-breasted Nuthatch",
-  "American Goldfinch",
+  "American Robin",
   "Dark-eyed Junco",
-  "White-throated Sparrow",
-  "Red-tailed Hawk",
-  "Hairy Woodpecker",
-  "European Starling",
+  "Carolina Wren",
   "Bald Eagle",
+  "White-throated Sparrow",
+  "Northern Cardinal",
+  "Mallard",
+  "American Black Duck",
+  "Blue Jay",
+  "Canada Goose",
+  "Red-bellied Woodpecker",
+  "House Finch",
+  "Downy Woodpecker",
+  "American Goldfinch",
+  "Hairy Woodpecker",
+  "Mourning Dove",
+  "Red-tailed Hawk",
+  "European Starling",
+  "Common Raven",
   "Hooded Merganser",
   "Eastern Bluebird",
-  "Canada Goose",
   "Rock Pigeon",
-  "Blue Jay",
-  "American Crow",
   "Northern Mockingbird",
-  "American Robin",
   "House Sparrow",
-  "House Finch",
   "Gadwall",
-  "Mallard",
   "Common Goldeneye",
   "Common Merganser",
-  "Common Raven",
   "American Tree Sparrow",
   "Song Sparrow",
   "Pileated Woodpecker",
-  "Cedar Waxwing",
   "American Herring Gull",
-  "Red-bellied Woodpecker",
-  "Northern Cardinal",
-  "Downy Woodpecker",
-  "American Black Duck",
   "Golden-crowned Kinglet",
-  "Carolina Wren",
   "Pine Siskin",
   "Brown Creeper",
-  "Red-breasted Nuthatch",
-  "Belted Kingfisher",
-  "Cooper's Hawk"
+  "Red-breasted Nuthatch"
  ],
- "recentCount": 42,
+ "recentCount": 40,
  "errors": [],
  "engine": 2
 }

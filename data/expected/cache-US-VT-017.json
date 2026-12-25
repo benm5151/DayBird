@@ -1,0 +1,67 @@
+{
+ "S419367576": {
+  "d": "2026-12-24",
+  "loc": "L752023",
+  "name": "Lake Morey - Fairlee (547 acres)",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "hoomer",
+   "rebmer",
+   "comloo",
+   "pilwoo",
+   "blujay",
+   "amecro"
+  ]
+ },
+ "S418980383": {
+  "d": "2026-12-22",
+  "loc": "L80826705",
+  "name": "7201–7527 VT-12A, Roxbury US-VT (44.0000,-72.7529)",
+  "complete": false,
+  "sp": [
+   "wiltur"
+  ]
+ },
+ "S417546495": {
+  "d": "2026-12-12",
+  "loc": "L80621158",
+  "name": "1235 Vermont 113, Thetford, Vermont, US (43.813, -72.204)",
+  "complete": false,
+  "sp": [
+   "rethaw"
+  ]
+ },
+ "S415023042": {
+  "d": "2026-12-04",
+  "loc": "L21704652",
+  "name": "Hulbert Outdoor Ctr., 2968 Lake Morey Rd, Fairlee US-VT (43.9344,-72.1400)",
+  "complete": true,
+  "sp": [
+   "gresca",
+   "rethaw",
+   "dowwoo",
+   "comrav",
+   "whbnut",
+   "amerob",
+   "cedwax",
+   "amtspa",
+   "daejun",
+   "whtspa"
+  ]
+ },
+ "S413796585": {
+  "d": "2026-11-28",
+  "loc": "L752011",
+  "name": "Lake Fairlee - Thetford (457 acres)",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "amecro",
+   "amerob"
+  ]
+ }
+}

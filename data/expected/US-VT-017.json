@@ -1,0 +1,90 @@
+{
+ "generated": "2026-12-25T15:08:06.796Z",
+ "region": {
+  "code": "US-VT-017",
+  "name": "Orange County"
+ },
+ "window": {
+  "from": "2026-12-16",
+  "to": "2026-12-25",
+  "lists": 2,
+  "locations": 2,
+  "basis": "all",
+  "tz": "UTC"
+ },
+ "prev": null,
+ "species": [
+  {
+   "code": "amecro",
+   "name": "American Crow",
+   "share": 0.5,
+   "prevShare": null,
+   "trend": null,
+   "lists": 1
+  },
+  {
+   "code": "blujay",
+   "name": "Blue Jay",
+   "share": 0.5,
+   "prevShare": null,
+   "trend": null,
+   "lists": 1
+  },
+  {
+   "code": "cangoo",
+   "name": "Canada Goose",
+   "share": 0.5,
+   "prevShare": null,
+   "trend": null,
+   "lists": 1
+  },
+  {
+   "code": "comloo",
+   "name": "Common Loon",
+   "share": 0.5,
+   "prevShare": null,
+   "trend": null,
+   "lists": 1
+  },
+  {
+   "code": "hoomer",
+   "name": "Hooded Merganser",
+   "share": 0.5,
+   "prevShare": null,
+   "trend": null,
+   "lists": 1
+  },
+  {
+   "code": "mallar3",
+   "name": "Mallard",
+   "share": 0.5,
+   "prevShare": null,
+   "trend": null,
+   "lists": 1
+  },
+  {
+   "code": "pilwoo",
+   "name": "Pileated Woodpecker",
+   "share": 0.5,
+   "prevShare": null,
+   "trend": null,
+   "lists": 1
+  },
+  {
+   "code": "rebmer",
+   "name": "Red-breasted Merganser",
+   "share": 0.5,
+   "prevShare": null,
+   "trend": null,
+   "lists": 1
+  },
+  {
+   "code": "wiltur",
+   "name": "Wild Turkey",
+   "share": 0.5,
+   "prevShare": null,
+   "trend": null,
+   "lists": 1
+  }
+ ]
+}

@@ -1,0 +1,2897 @@
+{
+ "S419561878": {
+  "d": "2026-12-25",
+  "loc": "L21066114",
+  "name": "Cafe Dunsinane",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419554131": {
+  "d": "2026-12-25",
+  "loc": "L13882048",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22442, -71.82507",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut",
+   "amegfi"
+  ]
+ },
+ "S419539543": {
+  "d": "2026-12-25",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419403188": {
+  "d": "2026-12-24",
+  "loc": "L75139470",
+  "name": "West Lebanon—Rock Ridge (private)",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "carwre",
+   "amerob",
+   "cedwax",
+   "slcjun",
+   "bird1"
+  ]
+ },
+ "S419453363": {
+  "d": "2026-12-24",
+  "loc": "L73593980",
+  "name": "Lebanon High School",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S419380610": {
+  "d": "2026-12-24",
+  "loc": "L2369340",
+  "name": "Icehouse Road, Mascoma Lake, Lebanon",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "amecro"
+  ]
+ },
+ "S419380807": {
+  "d": "2026-12-24",
+  "loc": "L249182",
+  "name": "Mascoma Lake--Main St. Causeway, Enfield",
+  "complete": true,
+  "sp": [
+   "mallar3"
+  ]
+ },
+ "S419370621": {
+  "d": "2026-12-24",
+  "loc": "L2369340",
+  "name": "Icehouse Road, Mascoma Lake, Lebanon",
+  "complete": false,
+  "sp": [
+   "cangoo",
+   "mallar3"
+  ]
+ },
+ "S419354140": {
+  "d": "2026-12-24",
+  "loc": "L13901157",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22442, -71.82507",
+  "complete": true,
+  "sp": [
+   "whbnut",
+   "amegfi"
+  ]
+ },
+ "S419351628": {
+  "d": "2026-12-24",
+  "loc": "L25632606",
+  "name": "Backyard, 2 Aldrich Ave, West Lebanon",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419395047": {
+  "d": "2026-12-24",
+  "loc": "L40010435",
+  "name": "Recycling Center",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "easblu",
+   "daejun",
+   "sparro1",
+   "norcar"
+  ]
+ },
+ "S419311197": {
+  "d": "2026-12-24",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419441292": {
+  "d": "2026-12-24",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419318418": {
+  "d": "2026-12-23",
+  "loc": "L73593980",
+  "name": "Lebanon High School",
+  "complete": false,
+  "sp": [
+   "amecro",
+   "comrav"
+  ]
+ },
+ "S419152201": {
+  "d": "2026-12-23",
+  "loc": "L7303638",
+  "name": "Post Pond, Lyme US-NH (43.8300,-72.1458)",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "bkcchi",
+   "easblu",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S419350750": {
+  "d": "2026-12-23",
+  "loc": "L11876172",
+  "name": "Upper Baker Pond, Orford",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "norcar"
+  ]
+ },
+ "S419126861": {
+  "d": "2026-12-23",
+  "loc": "L40125340",
+  "name": "Littleton Patriot's Dr",
+  "complete": true,
+  "sp": [
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "herthr",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S419118997": {
+  "d": "2026-12-23",
+  "loc": "L13901157",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22442, -71.82507",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "whbnut",
+   "amegfi"
+  ]
+ },
+ "S419089354": {
+  "d": "2026-12-23",
+  "loc": "L80845931",
+  "name": "US-3, Franconia US-NH 44.24493, -71.64428",
+  "complete": false,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S419080319": {
+  "d": "2026-12-23",
+  "loc": "L46314565",
+  "name": "8 Mountain Sun Way, Waterville Valley US-NH 43.94762, -71.50803",
+  "complete": false,
+  "sp": [
+   "amegfi"
+  ]
+ },
+ "S419217020": {
+  "d": "2026-12-23",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun"
+  ]
+ },
+ "S419083028": {
+  "d": "2026-12-23",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amerob",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419083027": {
+  "d": "2026-12-23",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amerob",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419176112": {
+  "d": "2026-12-23",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "whbnut",
+   "rebnut"
+  ]
+ },
+ "S418957893": {
+  "d": "2026-12-22",
+  "loc": "L38792579",
+  "name": "21 Lincoln Road, Holderness, New Hampshire, US (43.755, -71.65)",
+  "complete": true,
+  "sp": [
+   "brdowl",
+   "dowwoo",
+   "haiwoo",
+   "bkcchi",
+   "tuftit",
+   "rebnut"
+  ]
+ },
+ "S418924249": {
+  "d": "2026-12-22",
+  "loc": "L18571723",
+  "name": "Gina 3 Powers St, Lebanon",
+  "complete": true,
+  "sp": [
+   "whbnut",
+   "houfin",
+   "pinsis",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418930239": {
+  "d": "2026-12-22",
+  "loc": "L12192307",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22440, -71.82503",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418950991": {
+  "d": "2026-12-22",
+  "loc": "L871930",
+  "name": "Quincy Bog, Rumney",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "easblu"
+  ]
+ },
+ "S418921031": {
+  "d": "2026-12-22",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "daejun"
+  ]
+ },
+ "S418883049": {
+  "d": "2026-12-22",
+  "loc": "L78684623",
+  "name": "10 King Rd, Etna NH Home",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "bkcchi",
+   "rebnut"
+  ]
+ },
+ "S418875205": {
+  "d": "2026-12-22",
+  "loc": "L788865",
+  "name": "Mink Brook Wetlands Area, Hanover",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "whbnut",
+   "carwre"
+  ]
+ },
+ "S418903778": {
+  "d": "2026-12-22",
+  "loc": "L40010435",
+  "name": "Recycling Center",
+  "complete": true,
+  "sp": [
+   "wiltur",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418834820": {
+  "d": "2026-12-22",
+  "loc": "L27284877",
+  "name": "8 Mountain Sun Way, Waterville Valley US-NH 43.94762, -71.50802",
+  "complete": false,
+  "sp": [
+   "comrav",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418921366": {
+  "d": "2026-12-22",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "daejun"
+  ]
+ },
+ "S418829735": {
+  "d": "2026-12-22",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418829734": {
+  "d": "2026-12-22",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419011306": {
+  "d": "2026-12-22",
+  "loc": "L13392758",
+  "name": "Post Pond, Lyme",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "pilwoo",
+   "blujay",
+   "bkcchi"
+  ]
+ },
+ "S418954631": {
+  "d": "2026-12-22",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "whbnut"
+  ]
+ },
+ "S418733037": {
+  "d": "2026-12-21",
+  "loc": "L80789898",
+  "name": "I-89 S, Lebanon US-NH 43.64355, -72.27036",
+  "complete": false,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S418705520": {
+  "d": "2026-12-21",
+  "loc": "L21066114",
+  "name": "Cafe Dunsinane",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "daejun"
+  ]
+ },
+ "S418649527": {
+  "d": "2026-12-21",
+  "loc": "L608200",
+  "name": "Moore Reservoir, Littleton",
+  "complete": true,
+  "sp": [
+   "comloo"
+  ]
+ },
+ "S418664404": {
+  "d": "2026-12-21",
+  "loc": "L78684623",
+  "name": "10 King Rd, Etna NH Home",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre"
+  ]
+ },
+ "S418638573": {
+  "d": "2026-12-21",
+  "loc": "L21066114",
+  "name": "Cafe Dunsinane",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "bkcchi",
+   "tuftit",
+   "amegfi"
+  ]
+ },
+ "S418750151": {
+  "d": "2026-12-21",
+  "loc": "L4198215",
+  "name": "River Rd./Grant Brook to Hewes Brook",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S418614221": {
+  "d": "2026-12-21",
+  "loc": "L27284877",
+  "name": "8 Mountain Sun Way, Waterville Valley US-NH 43.94762, -71.50802",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "amegfi"
+  ]
+ },
+ "S418614459": {
+  "d": "2026-12-21",
+  "loc": "L13882048",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22442, -71.82507",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418611598": {
+  "d": "2026-12-21",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418611597": {
+  "d": "2026-12-21",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418749407": {
+  "d": "2026-12-21",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "amerob",
+   "daejun"
+  ]
+ },
+ "S418714829": {
+  "d": "2026-12-21",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "dowwoo",
+   "pilwoo",
+   "bkcchi",
+   "gockin",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amegfi"
+  ]
+ },
+ "S418465357": {
+  "d": "2026-12-20",
+  "loc": "L80753324",
+  "name": "456–498 Rum Hill Rd, Bath US-NH (44.1506,-71.9982)",
+  "complete": false,
+  "sp": [
+   "commer"
+  ]
+ },
+ "S418472324": {
+  "d": "2026-12-20",
+  "loc": "L80754476",
+  "name": "50–98 River Rd, Lisbon US-NH (44.2370,-71.8786)",
+  "complete": false,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S418515520": {
+  "d": "2026-12-20",
+  "loc": "L62985995",
+  "name": "Home1",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "moudov",
+   "haiwoo",
+   "blujay",
+   "eursta",
+   "amerob",
+   "daejun"
+  ]
+ },
+ "S418534549": {
+  "d": "2026-12-20",
+  "loc": "L21447010",
+  "name": "Dells Pond, Littleton US-NH (44.3127,-71.7973)",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "bkcchi",
+   "rebnut",
+   "brncre"
+  ]
+ },
+ "S418469322": {
+  "d": "2026-12-20",
+  "loc": "L21066114",
+  "name": "Cafe Dunsinane",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun"
+  ]
+ },
+ "S418436652": {
+  "d": "2026-12-20",
+  "loc": "L64947935",
+  "name": "687 US-302, Lisbon US-NH 44.22579, -71.89327",
+  "complete": false,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S418534316": {
+  "d": "2026-12-20",
+  "loc": "L80763566",
+  "name": "Partridge Lake, Littleton US-NH 44.30848, -71.88012",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "baleag",
+   "amecro",
+   "amerob",
+   "daejun"
+  ]
+ },
+ "S418533881": {
+  "d": "2026-12-20",
+  "loc": "L80763396",
+  "name": "Partridge Lake, Littleton US-NH 44.30848, -71.88012",
+  "complete": true,
+  "sp": [
+   "ambduc",
+   "bkcchi",
+   "rebnut"
+  ]
+ },
+ "S418533772": {
+  "d": "2026-12-20",
+  "loc": "L608200",
+  "name": "Moore Reservoir, Littleton",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "rebnut"
+  ]
+ },
+ "S418412027": {
+  "d": "2026-12-20",
+  "loc": "L80745004",
+  "name": "Mad River Coffeehouse, 270–298 Six Flags Rd, Campton US-NH (43.8502,-71.6401)",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S418533639": {
+  "d": "2026-12-20",
+  "loc": "L608200",
+  "name": "Moore Reservoir, Littleton",
+  "complete": true,
+  "sp": [
+   "comloo",
+   "amecro",
+   "comrav"
+  ]
+ },
+ "S418383229": {
+  "d": "2026-12-20",
+  "loc": "L46314565",
+  "name": "8 Mountain Sun Way, Waterville Valley US-NH 43.94762, -71.50803",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "pinsis",
+   "amegfi"
+  ]
+ },
+ "S418424962": {
+  "d": "2026-12-20",
+  "loc": "L33305540",
+  "name": "Rail Trail",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418377999": {
+  "d": "2026-12-20",
+  "loc": "L80740346",
+  "name": "Dunkin, Plymouth",
+  "complete": false,
+  "sp": [
+   "evegro"
+  ]
+ },
+ "S418369903": {
+  "d": "2026-12-20",
+  "loc": "L21328524",
+  "name": "Hanover Center Reservoir, Etna, New Hampshire, US",
+  "complete": false,
+  "sp": [
+   "rebwoo",
+   "blujay"
+  ]
+ },
+ "S418369308": {
+  "d": "2026-12-20",
+  "loc": "L25632606",
+  "name": "Backyard, 2 Aldrich Ave, West Lebanon",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "houfin",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418387992": {
+  "d": "2026-12-20",
+  "loc": "L12058970",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22441, -71.82504",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "whbnut",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418534842": {
+  "d": "2026-12-20",
+  "loc": "L278186",
+  "name": "Trudeau Rd., Bethlehem",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "gockin",
+   "rebnut"
+  ]
+ },
+ "S419161550": {
+  "d": "2026-12-20",
+  "loc": "L278186",
+  "name": "Trudeau Rd., Bethlehem",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "gockin",
+   "rebnut"
+  ]
+ },
+ "S418472284": {
+  "d": "2026-12-20",
+  "loc": "L80765640",
+  "name": "Ammonoosuc Rail Trail, Route 117 to Cottage Street",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rethaw",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "eursta",
+   "amerob",
+   "evegro",
+   "houfin",
+   "redcro",
+   "pinsis",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418327378": {
+  "d": "2026-12-20",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "easblu",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418327377": {
+  "d": "2026-12-20",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "easblu",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418320751": {
+  "d": "2026-12-20",
+  "loc": "L80732409",
+  "name": "335–399 Lisbon Rd, Bath US-NH 44.18436, -71.94276",
+  "complete": false,
+  "sp": [
+   "wiltur"
+  ]
+ },
+ "S418320070": {
+  "d": "2026-12-20",
+  "loc": "L80732317",
+  "name": "222–356 Lisbon Rd, Bath US-NH 44.17059, -71.95269",
+  "complete": false,
+  "sp": [
+   "wiltur"
+  ]
+ },
+ "S418320225": {
+  "d": "2026-12-20",
+  "loc": "L80732339",
+  "name": "217–305 Lisbon Rd, Bath US-NH 44.17107, -71.95731",
+  "complete": false,
+  "sp": [
+   "brdowl"
+  ]
+ },
+ "S418534624": {
+  "d": "2026-12-20",
+  "loc": "L278186",
+  "name": "Trudeau Rd., Bethlehem",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "comrav",
+   "whwcro"
+  ]
+ },
+ "S418333168": {
+  "d": "2026-12-20",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun"
+  ]
+ },
+ "S418714984": {
+  "d": "2026-12-20",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "commer",
+   "bkcchi",
+   "borchi2",
+   "whbnut",
+   "rebnut"
+  ]
+ },
+ "S418200844": {
+  "d": "2026-12-19",
+  "loc": "L7671965",
+  "name": "Lower Baker Pond, Orford/Wentworth",
+  "complete": false,
+  "sp": [
+   "ambduc",
+   "hoomer",
+   "commer",
+   "blujay"
+  ]
+ },
+ "S418444501": {
+  "d": "2026-12-19",
+  "loc": "L42564692",
+  "name": "12 Pleasant Street, Lyme, New Hampshire, US (43.813, -72.154)",
+  "complete": false,
+  "sp": [
+   "rethaw"
+  ]
+ },
+ "S418203647": {
+  "d": "2026-12-19",
+  "loc": "L969994",
+  "name": "Chaffee Wildlife Sanctuary, Lyme",
+  "complete": false,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S418173515": {
+  "d": "2026-12-19",
+  "loc": "L969994",
+  "name": "Chaffee Wildlife Sanctuary, Lyme",
+  "complete": false,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S418182232": {
+  "d": "2026-12-19",
+  "loc": "L25632606",
+  "name": "Backyard, 2 Aldrich Ave, West Lebanon",
+  "complete": true,
+  "sp": [
+   "brwhaw",
+   "dowwoo",
+   "amecro",
+   "bkcchi",
+   "carwre",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418185416": {
+  "d": "2026-12-19",
+  "loc": "L22024306",
+  "name": "Kinder Memorial Forest, North Haverhill",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "comrav"
+  ]
+ },
+ "S418204484": {
+  "d": "2026-12-19",
+  "loc": "L608200",
+  "name": "Moore Reservoir, Littleton",
+  "complete": false,
+  "sp": [
+   "comloo"
+  ]
+ },
+ "S418153987": {
+  "d": "2026-12-19",
+  "loc": "L608200",
+  "name": "Moore Reservoir, Littleton",
+  "complete": false,
+  "sp": [
+   "comloo"
+  ]
+ },
+ "S418223084": {
+  "d": "2026-12-19",
+  "loc": "L608200",
+  "name": "Moore Reservoir, Littleton",
+  "complete": false,
+  "sp": [
+   "comloo"
+  ]
+ },
+ "S418155627": {
+  "d": "2026-12-19",
+  "loc": "L78684623",
+  "name": "10 King Rd, Etna NH Home",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "bkcchi",
+   "rebnut"
+  ]
+ },
+ "S418204434": {
+  "d": "2026-12-19",
+  "loc": "L80705538",
+  "name": "Old Waterford Road Boat Launch, Littleton, New Hampshire, US (44.34, -71.838)",
+  "complete": true,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S418146554": {
+  "d": "2026-12-19",
+  "loc": "L80705538",
+  "name": "Old Waterford Road Boat Launch, Littleton, New Hampshire, US (44.34, -71.838)",
+  "complete": true,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S418223176": {
+  "d": "2026-12-19",
+  "loc": "L80705538",
+  "name": "Old Waterford Road Boat Launch, Littleton, New Hampshire, US (44.34, -71.838)",
+  "complete": true,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S418533127": {
+  "d": "2026-12-19",
+  "loc": "L80763286",
+  "name": "Homeland Cemetery area, Pleasant St., Bristol",
+  "complete": true,
+  "sp": [
+   "normoc",
+   "easblu",
+   "houspa"
+  ]
+ },
+ "S418204409": {
+  "d": "2026-12-19",
+  "loc": "L608200",
+  "name": "Moore Reservoir, Littleton",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "amecro"
+  ]
+ },
+ "S418141978": {
+  "d": "2026-12-19",
+  "loc": "L608200",
+  "name": "Moore Reservoir, Littleton",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "amecro"
+  ]
+ },
+ "S418223208": {
+  "d": "2026-12-19",
+  "loc": "L608200",
+  "name": "Moore Reservoir, Littleton",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "amecro"
+  ]
+ },
+ "S418204310": {
+  "d": "2026-12-19",
+  "loc": "L11619482",
+  "name": "Waterford Bridge Picnic Area and Boat Launch, Littleton",
+  "complete": true,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S418139160": {
+  "d": "2026-12-19",
+  "loc": "L11619482",
+  "name": "Waterford Bridge Picnic Area and Boat Launch, Littleton",
+  "complete": true,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S418223233": {
+  "d": "2026-12-19",
+  "loc": "L11619482",
+  "name": "Waterford Bridge Picnic Area and Boat Launch, Littleton",
+  "complete": true,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S418532816": {
+  "d": "2026-12-19",
+  "loc": "L56154158",
+  "name": "Robie Road, Bristol",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut"
+  ]
+ },
+ "S418532774": {
+  "d": "2026-12-19",
+  "loc": "L80763225",
+  "name": "Berry Farms Rd, Alexandria",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "blujay",
+   "bkcchi",
+   "tuftit"
+  ]
+ },
+ "S418124913": {
+  "d": "2026-12-19",
+  "loc": "L78684623",
+  "name": "10 King Rd, Etna NH Home",
+  "complete": false,
+  "sp": [
+   "haiwoo"
+  ]
+ },
+ "S418204142": {
+  "d": "2026-12-19",
+  "loc": "L2983074",
+  "name": "Sandhill Crane Field, Rt. 135, Monroe",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "baleag",
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S418127691": {
+  "d": "2026-12-19",
+  "loc": "L2983074",
+  "name": "Sandhill Crane Field, Rt. 135, Monroe",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "baleag",
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S418223317": {
+  "d": "2026-12-19",
+  "loc": "L2983074",
+  "name": "Sandhill Crane Field, Rt. 135, Monroe",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "baleag",
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S418238071": {
+  "d": "2026-12-19",
+  "loc": "L80719991",
+  "name": "Ripley Falls Trail and Arethusa, Lincoln US-NH 44.15221, -71.38958",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "gockin",
+   "whbnut"
+  ]
+ },
+ "S418103391": {
+  "d": "2026-12-19",
+  "loc": "L1257753",
+  "name": "Mascoma Lake, Enfield",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "comgol",
+   "rocpig1",
+   "moudov",
+   "comloo",
+   "dowwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "rebnut"
+  ]
+ },
+ "S418532519": {
+  "d": "2026-12-19",
+  "loc": "L38749209",
+  "name": "Smith River Rd.—south section, Hill",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S418532397": {
+  "d": "2026-12-19",
+  "loc": "L38746975",
+  "name": "Smith River Road, Bristol",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "houfin",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418237334": {
+  "d": "2026-12-19",
+  "loc": "L80719888",
+  "name": "Crawford Notch State Park, Lincoln US-NH 44.14694, -71.39183",
+  "complete": true,
+  "sp": [
+   "gockin"
+  ]
+ },
+ "S418532361": {
+  "d": "2026-12-19",
+  "loc": "L38745974",
+  "name": "New Chester Mountain Road, Bristol",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "cedwax",
+   "houfin",
+   "daejun"
+  ]
+ },
+ "S418059334": {
+  "d": "2026-12-19",
+  "loc": "L12192307",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22440, -71.82503",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "whbnut",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418532327": {
+  "d": "2026-12-19",
+  "loc": "L80763157",
+  "name": "Chestnut St., Bristol",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "easblu",
+   "amerob",
+   "cedwax",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418056573": {
+  "d": "2026-12-19",
+  "loc": "L78684623",
+  "name": "10 King Rd, Etna NH Home",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "rebnut"
+  ]
+ },
+ "S418052335": {
+  "d": "2026-12-19",
+  "loc": "L57391101",
+  "name": "49 Trescott Road, Hanover, New Hampshire, US (43.709, -72.236)",
+  "complete": false,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S418168986": {
+  "d": "2026-12-19",
+  "loc": "L5263319",
+  "name": "Chippewa Trail, Black Mt., Benton/Haverhill",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "comrav",
+   "bkcchi"
+  ]
+ },
+ "S418173973": {
+  "d": "2026-12-19",
+  "loc": "L5263319",
+  "name": "Chippewa Trail, Black Mt., Benton/Haverhill",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "comrav",
+   "bkcchi"
+  ]
+ },
+ "S418532218": {
+  "d": "2026-12-19",
+  "loc": "L38745388",
+  "name": "Prospect Street, Bristol",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "whbnut",
+   "norcar"
+  ]
+ },
+ "S418077372": {
+  "d": "2026-12-19",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "amegfi"
+  ]
+ },
+ "S418065325": {
+  "d": "2026-12-19",
+  "loc": "L80692861",
+  "name": "141 Iron Foundry Rd",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "gockin",
+   "rebnut",
+   "brncre",
+   "amegfi"
+  ]
+ },
+ "S418034675": {
+  "d": "2026-12-19",
+  "loc": "L13882048",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22442, -71.82507",
+  "complete": true,
+  "sp": [
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418532090": {
+  "d": "2026-12-19",
+  "loc": "L11339300",
+  "name": "downtown Bristol, NH",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "baleag",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "eursta",
+   "normoc",
+   "easblu",
+   "amerob",
+   "cedwax",
+   "houspa",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S418082551": {
+  "d": "2026-12-19",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "daejun"
+  ]
+ },
+ "S418021596": {
+  "d": "2026-12-19",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418021595": {
+  "d": "2026-12-19",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S418204353": {
+  "d": "2026-12-19",
+  "loc": "L38616081",
+  "name": "57 Thorpe Rd, Lyman US-NH 44.25780, -71.93627",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "haiwoo",
+   "blujay",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "evegro",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418715134": {
+  "d": "2026-12-19",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut"
+  ]
+ },
+ "S417859073": {
+  "d": "2026-12-18",
+  "loc": "L80663541",
+  "name": "462–478 Orford Rd, Lyme US-NH 43.86658, -72.15535",
+  "complete": false,
+  "sp": [
+   "easblu"
+  ]
+ },
+ "S418007991": {
+  "d": "2026-12-18",
+  "loc": "L779633",
+  "name": "Bedell Bridge State Historic Site, Haverhill",
+  "complete": true,
+  "sp": [
+   "wiltur",
+   "moudov",
+   "coohaw",
+   "baleag",
+   "rebwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "brncre",
+   "amerob",
+   "cedwax",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417837267": {
+  "d": "2026-12-18",
+  "loc": "L21878279",
+  "name": "Lackie Farm (Upper Valley Land Trust)",
+  "complete": false,
+  "sp": [
+   "wiltur"
+  ]
+ },
+ "S417839893": {
+  "d": "2026-12-18",
+  "loc": "L4243625",
+  "name": "9 Quail Drive, Etna",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "carwre",
+   "pinsis",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418076313": {
+  "d": "2026-12-18",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "tuftit",
+   "amegfi"
+  ]
+ },
+ "S417838710": {
+  "d": "2026-12-18",
+  "loc": "L11980043",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22441, -71.82504",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "bkcchi",
+   "whbnut",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S418075601": {
+  "d": "2026-12-18",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": false,
+  "sp": [
+   "amegfi"
+  ]
+ },
+ "S417815533": {
+  "d": "2026-12-18",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417815532": {
+  "d": "2026-12-18",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417934269": {
+  "d": "2026-12-18",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "daejun"
+  ]
+ },
+ "S418715230": {
+  "d": "2026-12-18",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417857041": {
+  "d": "2026-12-17",
+  "loc": "L1607322",
+  "name": "Kancamagus Pass Overlook, Livermore",
+  "complete": true,
+  "sp": [
+   "pingro"
+  ]
+ },
+ "S417698145": {
+  "d": "2026-12-17",
+  "loc": "L4243625",
+  "name": "9 Quail Drive, Etna",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amegfi",
+   "amtspa",
+   "daejun"
+  ]
+ },
+ "S417829401": {
+  "d": "2026-12-17",
+  "loc": "L17226755",
+  "name": "Field behind Stella’s, Lyme, NH",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rethaw",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "whbnut",
+   "carwre",
+   "easblu",
+   "amerob",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S417713776": {
+  "d": "2026-12-17",
+  "loc": "L17226755",
+  "name": "Field behind Stella’s, Lyme, NH",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rethaw",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "whbnut",
+   "carwre",
+   "easblu",
+   "amerob",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S417827877": {
+  "d": "2026-12-17",
+  "loc": "L16789757",
+  "name": "44 Britton Ln, Lyme",
+  "complete": false,
+  "sp": [
+   "cedwax"
+  ]
+ },
+ "S417697778": {
+  "d": "2026-12-17",
+  "loc": "L4243625",
+  "name": "9 Quail Drive, Etna",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "carwre",
+   "amegfi"
+  ]
+ },
+ "S418075134": {
+  "d": "2026-12-17",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "moudov",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S417646326": {
+  "d": "2026-12-17",
+  "loc": "L13540926",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22442, -71.82505",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "bkcchi",
+   "whbnut",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S417639039": {
+  "d": "2026-12-17",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417639037": {
+  "d": "2026-12-17",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417750512": {
+  "d": "2026-12-17",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417732471": {
+  "d": "2026-12-17",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "evegro"
+  ]
+ },
+ "S417558891": {
+  "d": "2026-12-16",
+  "loc": "L4243625",
+  "name": "9 Quail Drive, Etna",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S417538705": {
+  "d": "2026-12-16",
+  "loc": "L78684623",
+  "name": "10 King Rd, Etna NH Home",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "bkcchi",
+   "tuftit",
+   "rebnut"
+  ]
+ },
+ "S418073890": {
+  "d": "2026-12-16",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "amegfi"
+  ]
+ },
+ "S417471958": {
+  "d": "2026-12-16",
+  "loc": "L13901157",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22442, -71.82507",
+  "complete": true,
+  "sp": [
+   "haiwoo2",
+   "blujay",
+   "bkcchi",
+   "amegfi"
+  ]
+ },
+ "S417469092": {
+  "d": "2026-12-16",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amerob",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417469091": {
+  "d": "2026-12-16",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amerob",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417567681": {
+  "d": "2026-12-16",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417531146": {
+  "d": "2026-12-16",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "pilwoo",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "evegro",
+   "sonspa"
+  ]
+ },
+ "S417333181": {
+  "d": "2026-12-15",
+  "loc": "L55620203",
+  "name": "8 Mountain Sun Way, Waterville Valley US-NH 43.94762, -71.50807",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "rebnut",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S417308823": {
+  "d": "2026-12-15",
+  "loc": "L80589504",
+  "name": "I-89 N, Lebanon US-NH 43.63466, -72.29454",
+  "complete": false,
+  "sp": [
+   "baleag",
+   "amecro"
+  ]
+ },
+ "S417381723": {
+  "d": "2026-12-15",
+  "loc": "L3503720",
+  "name": "Squam Lakes Natural Science Center, Holderness",
+  "complete": false,
+  "sp": [
+   "carwre"
+  ]
+ },
+ "S418072901": {
+  "d": "2026-12-15",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut2",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S417307066": {
+  "d": "2026-12-15",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit"
+  ]
+ },
+ "S417307682": {
+  "d": "2026-12-15",
+  "loc": "L13882048",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22442, -71.82507",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "haiwoo2",
+   "blujay",
+   "bkcchi",
+   "whbnut2",
+   "amegfi"
+  ]
+ },
+ "S417291961": {
+  "d": "2026-12-15",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417291960": {
+  "d": "2026-12-15",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417531293": {
+  "d": "2026-12-15",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amegfi"
+  ]
+ },
+ "S417213851": {
+  "d": "2026-12-14",
+  "loc": "L167093",
+  "name": "Wilder Dam Reservoir, Lebanon",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "commer",
+   "rocpig1",
+   "rethaw",
+   "rebwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "normoc"
+  ]
+ },
+ "S417167380": {
+  "d": "2026-12-14",
+  "loc": "L80570143",
+  "name": "Auto selected 43.76796, -72.20518",
+  "complete": false,
+  "sp": [
+   "brdowl"
+  ]
+ },
+ "S417242845": {
+  "d": "2026-12-14",
+  "loc": "L4198215",
+  "name": "River Rd./Grant Brook to Hewes Brook",
+  "complete": true,
+  "sp": [
+   "brdowl",
+   "blujay"
+  ]
+ },
+ "S417161827": {
+  "d": "2026-12-14",
+  "loc": "L1470625",
+  "name": "Grant Brook, Lyme",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "comrav"
+  ]
+ },
+ "S417143281": {
+  "d": "2026-12-14",
+  "loc": "L13286286",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22444, -71.82505",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "bkcchi",
+   "whbnut2",
+   "amegfi"
+  ]
+ },
+ "S418069640": {
+  "d": "2026-12-14",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "haiwoo2",
+   "bkcchi",
+   "tuftit",
+   "amegfi"
+  ]
+ },
+ "S418068791": {
+  "d": "2026-12-14",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "bkcchi",
+   "tuftit",
+   "amegfi"
+  ]
+ },
+ "S417126486": {
+  "d": "2026-12-14",
+  "loc": "L25197919",
+  "name": "Rail Trail - Downtown Woodsville",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "carwre",
+   "amerob",
+   "houspa",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417122795": {
+  "d": "2026-12-14",
+  "loc": "L40125340",
+  "name": "Littleton Patriot's Dr",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "amerob"
+  ]
+ },
+ "S417115053": {
+  "d": "2026-12-14",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417115052": {
+  "d": "2026-12-14",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417243159": {
+  "d": "2026-12-14",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S417176932": {
+  "d": "2026-12-14",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "bkcchi"
+  ]
+ },
+ "S417000668": {
+  "d": "2026-12-13",
+  "loc": "L80547288",
+  "name": "Summer Street, Hanover, New Hampshire, US (43.7, -72.282)",
+  "complete": false,
+  "sp": [
+   "reshaw"
+  ]
+ },
+ "S417044023": {
+  "d": "2026-12-13",
+  "loc": "L80547288",
+  "name": "Summer Street, Hanover, New Hampshire, US (43.7, -72.282)",
+  "complete": false,
+  "sp": [
+   "reshaw"
+  ]
+ },
+ "S418067670": {
+  "d": "2026-12-13",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "haiwoo2",
+   "whbnut2",
+   "purfin1"
+  ]
+ },
+ "S417546442": {
+  "d": "2026-12-13",
+  "loc": "L17226755",
+  "name": "Field behind Stella’s, Lyme, NH",
+  "complete": true,
+  "sp": [
+   "comrav",
+   "cedwax",
+   "norcar"
+  ]
+ },
+ "S417066197": {
+  "d": "2026-12-13",
+  "loc": "L80557170",
+  "name": "Ammonoosuc Rail Trail, Lisbon, Sugar Hill Rd to KOA",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "amegfi",
+   "norcar"
+  ]
+ },
+ "S416929151": {
+  "d": "2026-12-13",
+  "loc": "L26784239",
+  "name": "Woodsville, NH",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "amecro",
+   "houspa",
+   "houfin"
+  ]
+ },
+ "S416952769": {
+  "d": "2026-12-13",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "bkcchi",
+   "whbnut2",
+   "purfin1",
+   "amegfi"
+  ]
+ },
+ "S416949584": {
+  "d": "2026-12-13",
+  "loc": "L21810807",
+  "name": "Water St",
+  "complete": true,
+  "sp": [
+   "dove1",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "easblu",
+   "houfin",
+   "amegfi",
+   "norcar"
+  ]
+ },
+ "S416914291": {
+  "d": "2026-12-13",
+  "loc": "L12811535",
+  "name": "Crystal Lake, Enfield",
+  "complete": true,
+  "sp": [
+   "mallar2",
+   "ambduc",
+   "hoomer",
+   "blujay",
+   "amecro"
+  ]
+ },
+ "S416982166": {
+  "d": "2026-12-13",
+  "loc": "L779633",
+  "name": "Bedell Bridge State Historic Site, Haverhill",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "moudov",
+   "hawk",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "brncre",
+   "amerob",
+   "cedwax",
+   "amegfi"
+  ]
+ },
+ "S416986766": {
+  "d": "2026-12-13",
+  "loc": "L779633",
+  "name": "Bedell Bridge State Historic Site, Haverhill",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "moudov",
+   "hawk",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "brncre",
+   "amerob",
+   "cedwax",
+   "amegfi"
+  ]
+ },
+ "S416914361": {
+  "d": "2026-12-13",
+  "loc": "L25632606",
+  "name": "Backyard, 2 Aldrich Ave, West Lebanon",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "houfin",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S416924540": {
+  "d": "2026-12-13",
+  "loc": "L38525677",
+  "name": "Mascoma Lake, East End, Enfield, NH",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "comgol",
+   "commer",
+   "rebwoo",
+   "blujay",
+   "bkcchi",
+   "easblu",
+   "cedwax"
+  ]
+ },
+ "S416901137": {
+  "d": "2026-12-13",
+  "loc": "L4373706",
+  "name": "Lake Tarleton boat ramp",
+  "complete": false,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S416879959": {
+  "d": "2026-12-13",
+  "loc": "L28700095",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22445, -71.82504",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "haiwoo2",
+   "blujay",
+   "bkcchi",
+   "whbnut2",
+   "amegfi"
+  ]
+ },
+ "S416883343": {
+  "d": "2026-12-13",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "easblu",
+   "amerob",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S416883342": {
+  "d": "2026-12-13",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "easblu",
+   "amerob",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S416873642": {
+  "d": "2026-12-13",
+  "loc": "L8893127",
+  "name": "Warren NH, Mt. Meadow Rd, feeders",
+  "complete": false,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S416890743": {
+  "d": "2026-12-13",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun"
+  ]
+ },
+ "S417177153": {
+  "d": "2026-12-13",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "rufgro",
+   "yebsap",
+   "haiwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "redpol1",
+   "amegfi"
+  ]
+ },
+ "S416758192": {
+  "d": "2026-12-12",
+  "loc": "L80515412",
+  "name": "214–420 Monroe Rd, Bath US-NH 44.17398, -72.04694",
+  "complete": false,
+  "sp": [
+   "brdowl"
+  ]
+ }
+}

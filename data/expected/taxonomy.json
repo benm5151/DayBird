@@ -1,0 +1,354 @@
+{
+ "cangoo": {
+  "name": "Canada Goose",
+  "category": "species"
+ },
+ "mallar3": {
+  "name": "Mallard",
+  "category": "species"
+ },
+ "mallar2": {
+  "name": "Mallard (Domestic type)",
+  "category": "domestic",
+  "reportAs": "mallar3"
+ },
+ "ambduc": {
+  "name": "American Black Duck",
+  "category": "species"
+ },
+ "comgol": {
+  "name": "Common Goldeneye",
+  "category": "species"
+ },
+ "hoomer": {
+  "name": "Hooded Merganser",
+  "category": "species"
+ },
+ "commer": {
+  "name": "Common Merganser",
+  "category": "species"
+ },
+ "wiltur": {
+  "name": "Wild Turkey",
+  "category": "species"
+ },
+ "rufgro": {
+  "name": "Ruffed Grouse",
+  "category": "species"
+ },
+ "rocpig1": {
+  "name": "Rock Pigeon (Feral Pigeon)",
+  "category": "domestic",
+  "reportAs": "rocpig"
+ },
+ "moudov": {
+  "name": "Mourning Dove",
+  "category": "species"
+ },
+ "dove1": {
+  "name": "pigeon/dove sp.",
+  "category": "spuh"
+ },
+ "comloo": {
+  "name": "Common Loon",
+  "category": "species"
+ },
+ "coohaw": {
+  "name": "Cooper's Hawk",
+  "category": "species"
+ },
+ "baleag": {
+  "name": "Bald Eagle",
+  "category": "species"
+ },
+ "brwhaw": {
+  "name": "Broad-winged Hawk",
+  "category": "species"
+ },
+ "reshaw": {
+  "name": "Red-shouldered Hawk",
+  "category": "species"
+ },
+ "rethaw": {
+  "name": "Red-tailed Hawk",
+  "category": "species"
+ },
+ "hawk": {
+  "name": "hawk sp.",
+  "category": "spuh"
+ },
+ "brdowl": {
+  "name": "Barred Owl",
+  "category": "species"
+ },
+ "yebsap": {
+  "name": "Yellow-bellied Sapsucker",
+  "category": "species"
+ },
+ "rebwoo": {
+  "name": "Red-bellied Woodpecker",
+  "category": "species"
+ },
+ "dowwoo": {
+  "name": "Downy Woodpecker",
+  "category": "species"
+ },
+ "dowwoo1": {
+  "name": "Downy Woodpecker (Eastern)",
+  "category": "issf",
+  "reportAs": "dowwoo"
+ },
+ "haiwoo": {
+  "name": "Hairy Woodpecker",
+  "category": "species"
+ },
+ "haiwoo2": {
+  "name": "Hairy Woodpecker (Eastern)",
+  "category": "issf",
+  "reportAs": "haiwoo"
+ },
+ "pilwoo": {
+  "name": "Pileated Woodpecker",
+  "category": "species"
+ },
+ "blujay": {
+  "name": "Blue Jay",
+  "category": "species"
+ },
+ "amecro": {
+  "name": "American Crow",
+  "category": "species"
+ },
+ "comrav": {
+  "name": "Common Raven",
+  "category": "species"
+ },
+ "bkcchi": {
+  "name": "Black-capped Chickadee",
+  "category": "species"
+ },
+ "borchi2": {
+  "name": "Boreal Chickadee",
+  "category": "species"
+ },
+ "tuftit": {
+  "name": "Tufted Titmouse",
+  "category": "species"
+ },
+ "gockin": {
+  "name": "Golden-crowned Kinglet",
+  "category": "species"
+ },
+ "whbnut": {
+  "name": "White-breasted Nuthatch",
+  "category": "species"
+ },
+ "whbnut2": {
+  "name": "White-breasted Nuthatch (Eastern)",
+  "category": "issf",
+  "reportAs": "whbnut"
+ },
+ "rebnut": {
+  "name": "Red-breasted Nuthatch",
+  "category": "species"
+ },
+ "brncre": {
+  "name": "Brown Creeper",
+  "category": "species"
+ },
+ "carwre": {
+  "name": "Carolina Wren",
+  "category": "species"
+ },
+ "eursta": {
+  "name": "European Starling",
+  "category": "species"
+ },
+ "normoc": {
+  "name": "Northern Mockingbird",
+  "category": "species"
+ },
+ "easblu": {
+  "name": "Eastern Bluebird",
+  "category": "species"
+ },
+ "herthr": {
+  "name": "Hermit Thrush",
+  "category": "species"
+ },
+ "amerob": {
+  "name": "American Robin",
+  "category": "species"
+ },
+ "cedwax": {
+  "name": "Cedar Waxwing",
+  "category": "species"
+ },
+ "houspa": {
+  "name": "House Sparrow",
+  "category": "species"
+ },
+ "evegro": {
+  "name": "Evening Grosbeak",
+  "category": "species"
+ },
+ "pingro": {
+  "name": "Pine Grosbeak",
+  "category": "species"
+ },
+ "houfin": {
+  "name": "House Finch",
+  "category": "species"
+ },
+ "purfin1": {
+  "name": "Purple Finch (Eastern)",
+  "category": "issf",
+  "reportAs": "purfin"
+ },
+ "redpol1": {
+  "name": "Redpoll",
+  "category": "species"
+ },
+ "redcro": {
+  "name": "Red Crossbill",
+  "category": "species"
+ },
+ "whwcro": {
+  "name": "White-winged Crossbill",
+  "category": "species"
+ },
+ "pinsis": {
+  "name": "Pine Siskin",
+  "category": "species"
+ },
+ "amegfi": {
+  "name": "American Goldfinch",
+  "category": "species"
+ },
+ "amtspa": {
+  "name": "American Tree Sparrow",
+  "category": "species"
+ },
+ "daejun": {
+  "name": "Dark-eyed Junco",
+  "category": "species"
+ },
+ "slcjun": {
+  "name": "Dark-eyed Junco (Slate-colored)",
+  "category": "issf",
+  "reportAs": "daejun"
+ },
+ "sonspa": {
+  "name": "Song Sparrow",
+  "category": "species"
+ },
+ "sparro1": {
+  "name": "new world sparrow sp.",
+  "category": "spuh"
+ },
+ "norcar": {
+  "name": "Northern Cardinal",
+  "category": "species"
+ },
+ "bird1": {
+  "name": "bird sp.",
+  "category": "spuh"
+ },
+ "rocpig": {
+  "name": "Rock Pigeon",
+  "category": "species"
+ },
+ "purfin": {
+  "name": "Purple Finch",
+  "category": "species"
+ },
+ "wooduc": {
+  "name": "Wood Duck",
+  "category": "species"
+ },
+ "x00004": {
+  "name": "Mallard x American Black Duck (hybrid)",
+  "category": "hybrid"
+ },
+ "rinduc": {
+  "name": "Ring-necked Duck",
+  "category": "species"
+ },
+ "gresca": {
+  "name": "Greater Scaup",
+  "category": "species"
+ },
+ "blksco2": {
+  "name": "Black Scoter",
+  "category": "species"
+ },
+ "buffle": {
+  "name": "Bufflehead",
+  "category": "species"
+ },
+ "belkin1": {
+  "name": "Belted Kingfisher",
+  "category": "species"
+ },
+ "norfli": {
+  "name": "Northern Flicker",
+  "category": "species"
+ },
+ "horlar": {
+  "name": "Horned Lark",
+  "category": "species"
+ },
+ "ruckin": {
+  "name": "Ruby-crowned Kinglet",
+  "category": "species"
+ },
+ "foxspa": {
+  "name": "Fox Sparrow",
+  "category": "species"
+ },
+ "whtspa": {
+  "name": "White-throated Sparrow",
+  "category": "species"
+ },
+ "savspa": {
+  "name": "Savannah Sparrow",
+  "category": "species"
+ },
+ "rewbla": {
+  "name": "Red-winged Blackbird",
+  "category": "species"
+ },
+ "palwar": {
+  "name": "Palm Warbler",
+  "category": "species"
+ },
+ "gadwal": {
+  "name": "Gadwall",
+  "category": "species"
+ },
+ "gnwtea": {
+  "name": "Green-winged Teal",
+  "category": "species"
+ },
+ "rebmer": {
+  "name": "Red-breasted Merganser",
+  "category": "species"
+ },
+ "duck1": {
+  "name": "duck sp.",
+  "category": "spuh"
+ },
+ "amhgul1": {
+  "name": "American Herring Gull",
+  "category": "species"
+ },
+ "erthaw1": {
+  "name": "Red-tailed Hawk (Eastern)",
+  "category": "issf",
+  "reportAs": "rethaw"
+ },
+ "chispa": {
+  "name": "Chipping Sparrow",
+  "category": "species"
+ }
+}
