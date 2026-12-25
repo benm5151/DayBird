@@ -38,6 +38,19 @@
       }
     }
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ensure); else ensure();
+  // Privacy and Terms: the one place to write to, from js/config.js.
+  function contact() {
+    const cfg = globalThis.DAYBIRD_CONFIG || {};
+    for (const el of document.querySelectorAll('[data-contact]')) {
+      el.textContent = '';
+      const a = document.createElement('a');
+      if (cfg.contactEmail) { a.href = 'mailto:' + cfg.contactEmail; a.textContent = cfg.contactEmail; }
+      else { a.href = 'https://github.com/benm5151/DayBird/issues'; a.textContent = 'open an issue on the project page'; a.rel = 'noopener'; }
+      el.append(a, cfg.contactEmail ? '.' : ' (it is public, so leave out anything private).');
+      if (cfg.contactMail) el.append(' Mail: ' + cfg.contactMail);
+    }
+  }
+  const start = () => { ensure(); contact(); };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
   globalThis.DAYBIRD_FOOTER = { ensure, SAFETY };
 })();

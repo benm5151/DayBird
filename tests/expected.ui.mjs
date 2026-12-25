@@ -205,9 +205,16 @@ await pg.close();
 // ---------------------------------------------------------------- 4. fallbacks: outside the counties; inside but not built yet
 pg = await page(390, { settings: { lat: 42.36, lng: -71.06, placeLabel: 'Boston, Massachusetts' } });
 await pg.goto(`${base}/index.html`);
+await pg.waitForFunction(() => document.getElementById('weekcard').hidden);   // no Upper Valley birds under a Boston heading
+assert.match(await pg.textContent('#sourceNote'), /cover the Upper Valley for now/);
+assert.equal((await rows(pg)).length, 0);
+await pg.close();
+expectedMode = 'none';
+pg = await page(390);
+await pg.goto(`${base}/index.html`);
 await weekLoaded(pg);
 assert.equal(await pg.textContent('#weekTitle'), 'Reported near you lately');
-assert.equal(await pg.textContent('#weekLine'), 'Daybird counts checklists for the Upper Valley so far.');
+assert.equal(await pg.textContent('#weekLine'), "Daybird hasn't counted this week's checklists for Grafton County yet.");
 r = await rows(pg);
 assert.deepEqual(r.map((x) => x.name), BRIEF.recent, "the brief's recent names, in order");
 assert.ok(r.every((x) => x.how === '' && x.trend === ''), 'no shares, no trend words');
@@ -219,13 +226,6 @@ assert.equal(await pg.$$eval('#birdSheet .status', (s) => s.length), 0, 'no stat
 await pg.keyboard.press('Escape');
 await pg.evaluate(() => document.getElementById('weekcard').scrollIntoView());
 await pg.screenshot({ path: `${OUT}/week-fallback-390.png` });
-await pg.close();
-expectedMode = 'none';
-pg = await page(390);
-await pg.goto(`${base}/index.html`);
-await weekLoaded(pg);
-assert.equal(await pg.textContent('#weekTitle'), 'Reported near you lately');
-assert.equal(await pg.textContent('#weekLine'), "Daybird hasn't counted this week's checklists for Grafton County yet.");
 await pg.close();
 expectedMode = 'ok';
 

@@ -3,12 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Daybird — Morning Brief</title>
+<title>Daybird: should you go birding this morning?</title>
+<meta name="description" content="One word every morning, GO, MAYBE or STAY IN, plus what to wear, where to look and which birds are around this week. Free.">
+<link rel="canonical" href="https://day-bird.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Daybird">
+<meta property="og:title" content="Daybird: should you go birding this morning?">
+<meta property="og:description" content="One word every morning, GO, MAYBE or STAY IN, plus what to wear, where to look and which birds are around this week. Free.">
+<meta property="og:url" content="https://day-bird.com/">
+<meta property="og:image" content="https://day-bird.com/art/share.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="css/style.css">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1F2A37">
 <link rel="icon" href="icon.svg">
-<link rel="apple-touch-icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
 <style>
 /* This week's birds: a list of birds (round photo, name, how many checklists), not a table */
 .week .tagline{margin:0 0 4px}
@@ -48,12 +57,20 @@ dialog.sheet::backdrop{background:rgba(31,42,55,.55)}
 .sheet .credit{font-size:12px;color:var(--muted);margin:0}
 .sheet .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;align-items:center}
 @media (max-width:600px){dialog.sheet{margin:auto 0 0;width:100%;max-width:none;border-radius:18px 18px 0 0}}
+.door .where{margin:0;font-size:14px}
+.door .linkish{color:inherit;background:none;border:0;padding:4px 2px;font-weight:600}
+.door-picker{max-width:460px;margin:8px auto 4px;text-align:left}
+.door .next{margin:8px 0 0;font-weight:600;font-size:15px}
+.source-note{margin:0 2px 14px}
+.join{display:flex;gap:14px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.join>div{flex:1 1 280px}
+.join .tagline{margin:0}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="index.html"><img src="mark.svg" alt=""><span>Daybird<small>Upper Valley morning brief</small></span></a>
+    <a class="brand" href="index.html"><img src="mark.svg" alt=""><span>Daybird<small>Your morning birding brief</small></span></a>
     <a class="btn ghost" href="settings.html">Settings</a>
   </header>
   <nav class="tabs">
@@ -67,20 +84,33 @@ dialog.sheet::backdrop{background:rgba(31,42,55,.55)}
   <!-- the front door: one screen that answers "should I go?" -->
   <section class="door sky-maybe" id="door">
     <p class="meta" id="date"></p>
+    <p class="where"><span id="doorPlace"></span> · <button type="button" class="linkish" id="doorChange" aria-expanded="false" aria-controls="doorPicker">change place</button></p>
+    <div class="door-picker" id="doorPicker" hidden>
+      <div class="inline">
+        <input id="doorQ" placeholder="Town, e.g. Hanover, NH" autocomplete="off" aria-label="Town">
+        <button type="button" class="small" id="doorFind">Find</button>
+        <button type="button" class="ghost small" id="doorGeo">Use my location</button>
+      </div>
+      <div class="picks" id="doorPicks"></div>
+      <p class="meta" id="doorMsg" role="status" aria-live="polite"></p>
+    </div>
     <img class="mascot" id="mascot" src="art/mascot-maybe.svg" alt="" width="132" height="132">
     <div class="big" id="callword">…</div>
     <h1 id="headline">Loading the morning…</h1>
     <p class="lead" id="sub"></p>
     <p class="leave" id="leaveLine"></p>
     <p id="wear" class="meta"></p>
+    <p id="nextLine" class="next"></p>
     <div class="share">
-      <button type="button" id="shareBtn">Share this morning</button>
+      <a class="btn" id="joinTop" href="signup.html">Get this by email</a>
+      <button type="button" class="ghost" id="shareBtn">Share</button>
       <a class="btn ghost" id="youIn" href="sms:?&amp;body=">You in?</a>
     </div>
     <p class="meta" id="shareMsg" role="status" aria-live="polite"></p>
   </section>
 
   <div id="banner"></div>
+  <p class="meta source-note" id="sourceNote"></p>
 
   <!-- This week's birds: the species on the most eBird checklists in your county over the last ten days (data/expected, built daily) -->
   <section class="card week" id="weekcard" aria-labelledby="weekTitle">
@@ -89,6 +119,10 @@ dialog.sheet::backdrop{background:rgba(31,42,55,.55)}
     <ol class="birds" id="weekList"></ol>
     <p class="meta" id="weekMore" hidden><button type="button" class="linkish" id="weekMoreBtn">Show 15 more</button></p>
     <p class="tagline foot" id="weekFoot">Tap a bird for the picture and the numbers. Checklists via eBird; photos from Wikimedia Commons, credited on each.</p>
+  </section>
+  <section class="card join" id="joincard">
+    <div><h3>Get the call before you're out of bed</h3><p class="tagline">One short email each morning: go or stay in, what to wear, what to look for. Free, for any town.</p></div>
+    <a class="btn" href="signup.html">Get the morning email</a>
   </section>
   <dialog class="sheet" id="birdSheet" aria-labelledby="birdSheetName"></dialog>
 
@@ -165,11 +199,10 @@ dialog.sheet::backdrop{background:rgba(31,42,55,.55)}
   </div>
   </details>
 
-  <footer>Sightings via eBird (Cornell Lab of Ornithology). Weather via Open-Meteo. Migration rating is entered by hand from <a id="bcLink" href="#" target="_blank" rel="noopener">BirdCast</a>. <a href="about.html">About Daybird</a>. Prototype — not for commercial use without eBird permission.</footer>
+  <footer>Sightings via eBird (Cornell Lab of Ornithology). Weather via Open-Meteo. Migration rating is entered by hand from <a id="bcLink" href="#" target="_blank" rel="noopener">BirdCast</a>. <a href="about.html">About Daybird</a>. Free, and not affiliated with the Cornell Lab.</footer>
 </div>
 
 <script src="data/mock.js"></script>
-<script src="data/passes.js"></script>
 <script src="data/feed.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
 <script src="js/config.js"></script>
@@ -196,20 +229,42 @@ dialog.sheet::backdrop{background:rgba(31,42,55,.55)}
   $('dist').textContent = b.s.dist;
   $('bcLink').href = b.s.birdcastUrl;
 
-  $('banner').innerHTML = b.errors.map(e => `<div class="banner">${DB.esc(e)}</div>`).join('') +
-    (b.source === 'live' ? `<div class="banner ok">Live eBird data for your area.</div>` : '');
+  $('banner').innerHTML = b.errors.map(e => `<div class="banner">${DB.esc(e)}</div>`).join('');
+  $('sourceNote').textContent = b.note;
+
+  // change the place without leaving the front door; everything on the page follows it, so reload
+  $('doorPlace').textContent = b.s.placeLabel || 'Your area';
+  $('doorChange').onclick = () => { const p = $('doorPicker'); p.hidden = !p.hidden; $('doorChange').setAttribute('aria-expanded', String(!p.hidden)); if (!p.hidden) $('doorQ').focus(); };
+  const moveTo = (p) => { DB.setPlace(p); location.reload(); };
+  $('doorFind').onclick = async () => {
+    const q = $('doorQ').value.trim(); if (!q) return;
+    $('doorPicks').innerHTML = ''; $('doorMsg').textContent = 'Looking…';
+    try {
+      const r = await DB.findPlaces(q);
+      $('doorMsg').textContent = r.length ? 'Pick one:' : 'No match. Try the town with its state, like "Hanover, NH".';
+      $('doorPicks').innerHTML = r.map((p, i) => `<button type="button" data-i="${i}">${DB.esc(p.label)}</button>`).join('');
+      $('doorPicks').onclick = (e) => { const btn = e.target.closest('button[data-i]'); if (btn) moveTo(r[+btn.dataset.i]); };
+    } catch { $('doorMsg').textContent = "Couldn't search for places just now."; }
+  };
+  $('doorQ').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); $('doorFind').click(); } });
+  $('doorGeo').onclick = () => {
+    if (!navigator.geolocation) return $('doorMsg').textContent = 'This device has no location access.';
+    $('doorMsg').textContent = 'Asking your device for its location…';
+    navigator.geolocation.getCurrentPosition((p) => moveTo({ label: 'My location', lat: p.coords.latitude, lng: p.coords.longitude }), (e) => { $('doorMsg').textContent = e.message || 'Could not get your location.'; }, { timeout: 15000 });
+  };
 
   const c = b.call;
-  $('callword').textContent = c.word; $('callword').className = 'big ' + c.grade;
-  $('headline').textContent = { go: 'Get out there.', maybe: 'Worth a look.', stay: 'Coffee first.' }[c.grade];
-  $('sub').textContent = b.brief.whyLine;
+  $('callword').textContent = b.wx ? c.word : 'No call yet'; $('callword').className = 'big ' + (b.wx ? c.grade : 'none');
+  $('headline').textContent = b.wx ? { go: 'Get out there.', maybe: 'Worth a look.', stay: 'Coffee first.' }[c.grade] : 'Waiting on the forecast.';
+  $('sub').textContent = b.wx ? b.brief.whyLine : '';
+  $('shareBtn').disabled = !b.wx; $('youIn').hidden = !b.wx;
   // front door: sky and mascot follow the grade
   $('door').className = 'door sky-' + c.grade;
   $('mascot').src = `art/mascot-${c.grade}.svg`;
   $('mascot').alt = { go: 'Daybird titmouse, alert and ready', maybe: 'Daybird titmouse, head cocked, unsure', stay: 'Daybird titmouse, tucked in with eyes closed' }[c.grade];
   $('leaveLine').textContent = b.brief.firstSong ? `Leave by ${b.brief.leaveBy} · first song ${b.brief.firstSong}` : '';
   $('why').innerHTML = `<span class="pill ${c.grade}">${c.word} · score ${c.score}</span> <span class="pill info">migration ${b.s.migration ? b.s.migration + '/5' : 'not set'}</span>`;
-  $('wx').innerHTML = `
+  if (b.wx) $('wx').innerHTML = `
     <div><b>${b.wx.temp}°</b><span>6–9am</span></div>
     <div><b>${b.wx.wind} mph ${DB.dirName(b.wx.windDir)}</b><span>wind</span></div>
     <div><b>${b.wx.rain}%</b><span>rain</span></div>
@@ -219,8 +274,10 @@ dialog.sheet::backdrop{background:rgba(31,42,55,.55)}
   const R = b.brief;
   $('wear').innerHTML = R.wear ? `<b>Wear:</b> ${DB.esc(R.wear)}` : '';
   $('times').innerHTML = R.firstSong ? `First song around <b>${DB.esc(R.firstSong)}</b> · leave by <b>${DB.esc(R.leaveBy)}</b> to catch sunrise · best window ${DB.esc(R.bestWindow)}` : '';
-  $('lookfor').innerHTML = R.groupsLine ? `<p><b>${DB.esc(R.groupsLine)}</b></p>` + R.lookFor.map(g => g.tip ? `<div class="row"><span class="l">${DB.esc(g.label)}</span><span class="r">${DB.esc(g.tip)}</span></div>` : '').join('') : '<p class="meta">Add your eBird key in Settings to see which kinds of birds are around.</p>';
+  $('lookfor').innerHTML = R.groupsLine ? `<p><b>${DB.esc(R.groupsLine)}</b></p>` + R.lookFor.map(g => g.tip ? `<div class="row"><span class="l">${DB.esc(g.label)}</span><span class="r">${DB.esc(g.tip)}</span></div>` : '').join('') : `<p class="meta">${DB.esc(b.note)}</p>`;
   $('modetips').innerHTML = R.modeTips.length ? `<p style="margin:12px 0 4px"><b>${DB.esc(DAYBIRD_BRIEF.modeTitle(R.mode))}</b></p>` + R.modeTips.map(t => `<p class="meta" style="margin:0 0 6px">${DB.esc(t)}</p>`).join('') : '';
+  // once the morning is over, what matters is tomorrow
+  $('nextLine').textContent = b.tomorrow && new Date().getHours() >= 9 ? `Tomorrow morning: ${b.tomorrow.word}, ${b.tomorrow.temp}°, wind ${b.tomorrow.wind} mph.` : '';
   $('soaring').textContent = R.soaring ? R.soaring.line : '';
   $('tomorrow').textContent = R.tomorrow ? `Tomorrow looks like ${R.tomorrow.word} (${R.tomorrow.temp}°, wind ${R.tomorrow.wind} mph, rain ${R.tomorrow.rain}%).` : '';
   if (R.stayIn) {
@@ -229,7 +286,7 @@ dialog.sheet::backdrop{background:rgba(31,42,55,.55)}
     $('stayin').addEventListener('click', e => { const o = e.target.dataset.opt; if (!o) return; $('quizMsg').textContent = o === q.answer ? `Right: ${q.answer}.` : `Not that one. It's the ${q.answer}.`; });
   }
 
-  $('spots').innerHTML = b.spots.map(s => `<div class="row"><span class="l">${s.locId ? `<a href="https://ebird.org/hotspot/${s.locId}" target="_blank" rel="noopener">${DB.esc(s.name)}</a>` : DB.esc(s.name)}</span><span class="r">${s.species} species</span></div>`).join('') || '<p class="meta">No recent reports.</p>';
+  $('spots').innerHTML = b.spots.map(s => `<div class="row"><span class="l">${s.locId ? `<a href="https://ebird.org/hotspot/${s.locId}" target="_blank" rel="noopener">${DB.esc(s.name)}</a>` : DB.esc(s.name)}</span><span class="r">${s.species} species</span></div>`).join('') || `<p class="meta">${b.source === 'none' ? DB.esc(b.note) : 'No recent reports.'}</p>`;
   // ---- this week's birds (data/expected/{code}.json for the county around the set location) + notable nearby ----
   // A round photo thumb per bird, lazy-loaded from Wikimedia by js/photos.js; the name on paper until (or unless) it arrives.
   const P = globalThis.DAYBIRD_PHOTOS;
@@ -259,7 +316,7 @@ dialog.sheet::backdrop{background:rgba(31,42,55,.55)}
     const nm = `${o.subId && DAYBIRD_BRIEF.safeId(o.subId) ? `<a href="https://ebird.org/checklist/${o.subId}" target="_blank" rel="noopener">${DB.esc(o.comName)}</a>` : DB.esc(o.comName)}${o.howMany ? ' ×' + DB.esc(o.howMany) : ''}`;
     const ctx = expected ? (expectedNames.has(o.comName) ? 'Uncommon here, but around' : `Not usually here in ${monthName}`) : '';
     return `<div class="notable-row">${thumbHtml(o.comName)}<span class="who"><b>${nm}</b>${ctx ? `<span class="ctx">${ctx}</span>` : ''}<span class="where">${DB.esc(o.locName)}${o.obsDt ? ` · ${DB.esc(o.obsDt)}` : ''}</span></span></div>`;
-  }).join('') || '<p class="meta">Nothing notable in range.</p>';
+  }).join('') || `<p class="meta">${b.source === 'none' ? DB.esc(b.note) : 'Nothing notable in range.'}</p>`;
   fillThumbs($('notable'));
 
   // the week card: 15 rows, "Show 15 more" to 30; outside the counties (or before the first build) the brief's recent names instead
@@ -273,12 +330,14 @@ dialog.sheet::backdrop{background:rgba(31,42,55,.55)}
   } else {
     rows = [...new Set(b.recent || [])].map(name => ({ name }));
     $('weekTitle').textContent = 'Reported near you lately';
-    $('weekLine').textContent = region ? `Daybird hasn't counted this week's checklists for ${region.name} yet.` : 'Daybird counts checklists for the Upper Valley so far.';
+    $('weekLine').textContent = rows.length ? (region ? `Daybird hasn't counted this week's checklists for ${region.name} yet.` : 'Daybird counts checklists for the Upper Valley so far.') : b.note;
   }
+  $('weekcard').hidden = !rows.length;   // the note under the front door already says why
   function renderWeek() {
     const list = rows.slice(0, shown);
+    $('weekFoot').hidden = !list.length;
     $('weekList').innerHTML = list.map(s => `<li><button type="button" class="bird" data-name="${DB.esc(s.name)}">${thumbHtml(s.name)}<span class="who"><b>${DB.esc(s.name)}</b>${withShares ? `<span class="how">${DB.esc(SB.shareWords(s.share))}</span>` : ''}</span>${withShares && s.trend && s.trend !== 'steady' ? `<span class="trend">${DB.esc(s.trend)}</span>` : ''}</button></li>`).join('')
-      || '<li><p class="meta" style="margin:6px 0">No bird reports to show yet.</p></li>';
+      || '';
     fillThumbs($('weekList'));
     const left = Math.min(15, Math.max(0, Math.min(rows.length, 30) - shown));
     $('weekMore').hidden = left <= 0;

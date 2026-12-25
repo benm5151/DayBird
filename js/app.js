@@ -1,7 +1,8 @@
-/* Daybird prototype — shared data layer.
-   Everything is client-side. Settings and bookings live in localStorage.
+/* Daybird — shared data layer.
+   Everything is client-side. Settings live in localStorage.
    Live data: eBird API v2 (needs your key, stored only in this browser) + Open-Meteo (no key).
-   Fallback: data/mock.json so the app works with no key and no network. */
+   Without a key: the sightings the morning Action saved in data/brief.json, only for places near the one it covers.
+   Nothing is ever made up: when there are no sightings or no forecast, the page says so. */
 
 const DB = (() => {
   const KEY = 'daybird:';
@@ -11,7 +12,7 @@ const DB = (() => {
   };
 
   const DEFAULTS = {
-    name: 'Ben',
+    name: '',
     lat: 43.6423, lng: -72.2518, dist: 25, back: 3,   // Lebanon, NH; km; days
     ebirdKey: '',
     ebirdName: '',           // your eBird display name, exactly as it appears on your checklists
@@ -66,29 +67,40 @@ const DB = (() => {
   }
 
   // ---------- public API ----------
+  // The daily Action (scripts/build_brief.mjs) saves sightings for one circle, 25 km around Lebanon, NH.
+  const SAVED = { lat: 43.6423, lng: -72.2518, km: 40, label: 'the Upper Valley', maxAgeDays: 4 };
+  const nearSaved = (s) => Math.hypot((s.lat - SAVED.lat) * 111, (s.lng - SAVED.lng) * 111 * Math.cos(SAVED.lat * Math.PI / 180)) <= SAVED.km;
+  const localDay = (d = new Date()) => new Intl.DateTimeFormat('en-CA').format(d);
+  async function savedBrief() {
+    try { const r = await fetch('data/brief.json', { cache: 'no-store' }); return r.ok ? await r.json() : null; } catch { return null; }
+  }
+  // source: 'live' (your own eBird key) | 'daily' (this morning's saved sightings) | 'none'. note: one plain line about
+  // where the sightings come from. errors: things that went wrong. wx is null when there is no forecast for today.
   async function loadBrief() {
     const s = settings();
-    let source = 'mock', sightings, wx, tomorrow = null, errors = [];
-    try { const w = await weather(s); wx = w.wx; tomorrow = w.tomorrow; } catch (e) { errors.push('weather: ' + e.message); }
+    let source = 'none', sightings = null, wx = null, tomorrow = null, note = '';
+    const errors = [];
+    try { const w = await weather(s); wx = w.wx; tomorrow = w.tomorrow; } catch (e) { console.warn('weather:', e); }
     if (s.ebirdKey) {
-      try { sightings = await liveSightings(s); source = 'live'; }
-      catch (e) { errors.push('eBird: ' + e.message + ' (CORS or key problem — see README)'); }
+      try { sightings = await liveSightings(s); source = 'live'; note = 'Live from eBird with your key.'; }
+      catch (e) { console.warn('eBird:', e); errors.push("eBird didn't answer with your key, so sightings here may be from this morning or missing."); }
     }
-    if (!sightings || !wx) {
-      // prefer the brief the GitHub Action committed this morning over the static sample
-      let live = null; try { const r = await fetch('data/brief.json', { cache: 'no-store' }); if (r.ok) live = await r.json(); } catch {}
-      if (live && live.wx && !wx) { wx = live.wx; tomorrow = live.tomorrow || null; errors = errors.filter(e => !e.startsWith('weather')); }
-      if (live && !sightings && (live.spots || []).length) {
-        sightings = { notable: live.notable || [], recent: [] };
-        sightings._spots = live.spots;
-        sightings._recent = live.recent || (live.lookFor || []).flatMap(g => g.species || []);
-        if (!s.ebirdKey) { errors.push(`Showing this morning's brief built at ${new Date(live.generated).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}. Add your eBird key in Settings for live data.`); source = 'daily'; }
+    const near = nearSaved(s);
+    if ((!sightings || !wx) && near) {
+      const saved = await savedBrief();
+      if (saved && !wx && saved.wx && saved.date === localDay()) { wx = saved.wx; tomorrow = saved.tomorrow || null; }
+      const age = saved && saved.generated ? (Date.now() - new Date(saved.generated)) / 864e5 : Infinity;
+      if (saved && !sightings && age <= SAVED.maxAgeDays && (saved.recent || []).length) {
+        sightings = { notable: saved.notable || [], recent: [], _spots: saved.spots || [], _recent: saved.recent };
+        source = 'daily';
+        note = `Sightings as of ${new Date(saved.generated).toLocaleString(undefined, { weekday: 'long', hour: 'numeric', minute: '2-digit' })}.`;
       }
-      const mock = window.DAYBIRD_MOCK;
-      sightings = sightings || mock.sightings;
-      wx = wx || mock.weather;
-      if (!s.ebirdKey && source !== 'daily') errors.push('No eBird key saved — showing sample sightings. Add your key in Settings.');
     }
+    if (!sightings) {
+      sightings = { notable: [], recent: [] };
+      note = near ? "Recent sightings aren't available right now." : `Sightings on this page cover ${SAVED.label} for now. The morning email includes them for any place eBird does.`;
+    }
+    if (!wx) errors.push("Can't reach the forecast right now, so there's no call yet. Try again in a few minutes.");
     // group hotspots by activity (eBird gives numSpeciesAllTime; recent list gives locations)
     const byLoc = {};
     (sightings.recent || []).forEach(o => { const k = o.locId || o.locName; byLoc[k] = byLoc[k] || { name: o.locName, locId: o.locId, lat: o.lat, lng: o.lng, species: 0 }; byLoc[k].species++; });
@@ -102,9 +114,9 @@ const DB = (() => {
     const today = new Date().toISOString().slice(0, 10);
     const hist = store.get('calls', []).filter(h => h.date >= new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10));
     const idx = hist.findIndex(h => h.date === today);
-    if (idx < 0) hist.unshift({ date: today, word: call.word, score: call.score, verdict: null });
+    if (idx < 0 && wx) hist.unshift({ date: today, word: call.word, score: call.score, verdict: null });
     store.set('calls', hist);
-    return { s, source, wx, spots, notable, call, brief, errors, history: hist, recent: recentNames, speciesCount: new Set((sightings.recent || []).map(o => o.comName)).size };
+    return { s, source, note, near, wx, tomorrow: tomorrow && { ...tomorrow, word: B.score({ wx: tomorrow, month: Number(String(tomorrow.date || localDay()).slice(5, 7)) }).word }, spots, notable, call, brief, errors, history: hist, recent: recentNames, speciesCount: new Set((sightings.recent || []).map(o => o.comName)).size };
   }
   function gradeCall(date, verdict) {
     const h = store.get('calls', []); const e = h.find(x => x.date === date); if (e) e.verdict = verdict; store.set('calls', h); return h;
@@ -150,33 +162,20 @@ const DB = (() => {
   }
   const saveBriefPlace = (p) => store.set('briefPlace', { label: p.label, lat: p.lat, lng: p.lng });
 
-  const online = () => CLOUD.ready && !!CLOUD.user();
+  // Moves the whole site to a place: the brief, the email card and the planner all read it.
+  function setPlace(p) {
+    saveSettings({ ...settings(), lat: +(+p.lat).toFixed(2), lng: +(+p.lng).toFixed(2), placeLabel: p.label });
+    saveBriefPlace(p);
+  }
 
-  async function loadPasses() {
-    const base = window.DAYBIRD_PASSES;
-    const cloud = online() ? await CLOUD.listListings().catch(() => []) : [];
-    const mine = store.get('hostListings', []);
-    return [...cloud, ...mine, ...base];
-  }
-  async function bookings() {
-    const local = store.get('bookings', []);
-    return online() ? [...await CLOUD.myBookings().catch(() => []), ...local] : local;
-  }
-  // waiverAt: when the guest ticked the waiver box (passes.html); kept on the booking either way.
-  async function book(pass, date, seats, waiverAt = null) {
-    if (online() && pass.cloud) return CLOUD.book(pass.id, date, seats, waiverAt);
-    const b = store.get('bookings', []);
-    b.unshift({ id: 'b' + Date.now(), passId: pass.id, title: pass.title, date, seats, price: pass.price, at: new Date().toISOString(), waiverAt });
-    store.set('bookings', b);
-  }
-  async function addListing(l) {
-    if (online()) return CLOUD.createListing(l);
-    const ls = store.get('hostListings', []); ls.unshift(l); store.set('hostListings', ls);
-  }
+  const online = () => CLOUD.ready && !!CLOUD.user();
 
   async function loadFeed(userId = null) {
     if (online()) return CLOUD.listPosts(userId);
     if (userId) return [];
+    // Signed out: the shared feed is public to read; anything typed here stays in this browser.
+    let shared = null; if (CLOUD.ready) shared = await CLOUD.listPosts().catch(() => null);
+    if (shared) return [...store.get('posts', []), ...shared];
     const seed = window.DAYBIRD_FEED;
     const mine = store.get('posts', []);
     const likes = store.get('likes', {});
@@ -191,10 +190,6 @@ const DB = (() => {
   async function deletePost(id) {
     if (online()) return CLOUD.deletePost(id);
     store.set('posts', store.get('posts', []).filter(p => p.id !== id));
-  }
-  async function cancelBooking(b) {
-    if (b.cloud) return CLOUD.cancelBooking(b.id);
-    store.set('bookings', store.get('bookings', []).filter(x => x.id !== b.id));
   }
   async function toggleLike(id, liked) {
     if (online()) return CLOUD.toggleLike(id, liked);
@@ -481,9 +476,9 @@ const DB = (() => {
 
   const ready = CLOUD.ready ? CLOUD.init() : Promise.resolve(null);
 
-  return { ready, online, settings, saveSettings, loadBrief, gradeCall, briefText, findPlaces, briefPlace, saveBriefPlace, loadPasses, bookings, book, cancelBooking, addListing, loadFeed, post, deletePost, toggleLike,
+  return { ready, online, settings, saveSettings, loadBrief, gradeCall, briefText, findPlaces, briefPlace, saveBriefPlace, setPlace, loadFeed, post, deletePost, toggleLike,
            fileToDataURL, importLifeList, syncFromEbird, lifeList, profile, saveProfile, esc, fmtDate, ago, dirName,
-           learned, saveLearned, loadLearned, mergeLearned, streak, streakOf, markOutside, markPaused,
+           savedBrief, nearSaved, learned, saveLearned, loadLearned, mergeLearned, streak, streakOf, markOutside, markPaused,
            birdImages, localBirdImages, setBirdImage, removeBirdImage,
            regions, regionFor, loadExpected };
 })();
@@ -493,7 +488,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const here = location.pathname.split('/').pop() || 'index.html';
   const tabs = [...document.querySelectorAll('nav.tabs a')];
   tabs.forEach(a => { if (a.getAttribute('href') === here) a.classList.add('active'); });
-  // pages that live under the More hub (passes, host, settings, about, builders' pages) light up the More tab
+  // pages that live under the More hub (settings, about, and everything in data/pages.js) light up the More tab
   if (!tabs.some(a => a.classList.contains('active'))) { const m = tabs.find(a => a.getAttribute('href') === 'more.html'); if (m) m.classList.add('active'); }
 
   const head = document.querySelector('header.top'); if (!head) return;

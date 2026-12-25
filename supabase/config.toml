@@ -1,0 +1,12 @@
+# Read by the Supabase CLI in .github/workflows/deploy-backend.yml.
+# verify_jwt = false only where the caller has no sign-in; each of those checks its own signed token or secret.
+project_id = "permtdnqrkipvjvbbyjb"
+
+[functions.subscribe]
+verify_jwt = false
+[functions.unsubscribe]
+verify_jwt = false
+[functions.track]
+verify_jwt = false
+[functions.send-daily]
+verify_jwt = false

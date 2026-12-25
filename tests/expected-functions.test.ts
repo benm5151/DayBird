@@ -9,6 +9,7 @@ const ENV: Record<string, string> = {
   SUPABASE_URL: "https://proj.supabase.co", SUPABASE_ANON_KEY: "anon-key", SUPABASE_SERVICE_ROLE_KEY: "service-key",
   EBIRD_KEY: "ebird-key", RESEND_API_KEY: "resend-key", UNSUB_SECRET: "test-secret", DAILY_SECRET: "daily-secret",
   FROM_EMAIL: "Daybird <brief@example.com>", MAILING_ADDRESS: "1 Main St, Lebanon, NH 03766", SITE_URL: "https://day-bird.com", BATCH_PAUSE_MS: "0",
+  DAILY_FROM_HOUR: "0", DAILY_UNTIL_HOUR: "24",   // the tests run at any hour; the window has its own test
 };
 for (const [k, v] of Object.entries(ENV)) Deno.env.set(k, v);
 
@@ -216,4 +217,15 @@ Deno.test("engine: regionFor picks the county, the inlined copies are current", 
     const f = await Deno.readTextFile(new URL(`../supabase/functions/${fn}/index.ts`, import.meta.url));
     assert.ok(f.includes(src.trimEnd()), `${fn} carries the current engine`);
   }
+});
+
+Deno.test("send-daily: a call outside the morning window sends nothing and leaves the day unlocked", async () => {
+  assert.ok(!daily.inWindow(4, 5, 9)); assert.ok(daily.inWindow(5, 5, 9)); assert.ok(daily.inWindow(8, 5, 9)); assert.ok(!daily.inWindow(9, 5, 9)); assert.ok(!daily.inWindow(12, 5, 9));
+  reset(); seed([{}]);
+  Deno.env.set("DAILY_FROM_HOUR", "0"); Deno.env.set("DAILY_UNTIL_HOUR", "0");
+  try {
+    const body = await (await run()).json();
+    assert.equal(body.outsideWindow, true); assert.equal(body.sent, 0); assert.equal(mails().length, 0); assert.equal(S.db.daily_runs.length, 0);
+  } finally { Deno.env.set("DAILY_UNTIL_HOUR", "24"); }
+  assert.equal((await (await run()).json()).sent, 1, "the on-time call still sends");
 });

@@ -81,49 +81,6 @@ const CLOUD = (() => {
     else await sb.from('likes').insert({ post_id: postId, user_id: _user.id });
   }
 
-  // ---- marketplace ----
-  async function listListings() {
-    const { data, error } = await sb.from('listings').select('*,profiles(name)').order('created_at', { ascending: false });
-    if (error) throw error;
-    return data.map(l => ({ id: l.id, title: l.title, area: l.area, habitat: l.habitat, targets: l.targets, price: l.price, seats: l.seats,
-      window: l.window, trigger: l.trigger, host: l.host_notes, dates: l.dates, sample: false, hostName: l.profiles?.name, mine: l.host_id === _user?.id, cloud: true }));
-  }
-  async function createListing(l) {
-    const row = { host_id: _user.id, title: l.title, area: l.area, habitat: l.habitat, targets: l.targets,
-      price: l.price, seats: l.seats, window: l.window, trigger: l.trigger, host_notes: l.host, dates: l.dates };
-    if (l.hostWaiverAcceptedAt) row.host_waiver_accepted_at = l.hostWaiverAcceptedAt;   // host ticked the host agreement (migration 9)
-    const { data, error } = await sb.from('listings').insert(row).select('id').single();
-    if (error) throw error;
-    if (l.location || l.directions) {
-      const { error: e2 } = await sb.from('listing_private').upsert({ listing_id: data.id, host_id: _user.id, location: l.location || '', directions: l.directions || '' });
-      if (e2) throw e2;
-    }
-    return data.id;
-  }
-  async function deleteListing(id) { const { error } = await sb.from('listings').delete().eq('id', id); if (error) throw error; }
-  // Only returns rows RLS lets this user see: hosts see their own, bookers see what they booked.
-  async function privateLocations() {
-    const { data } = await sb.from('listing_private').select('listing_id,location,directions');
-    return Object.fromEntries((data || []).map(r => [r.listing_id, r]));
-  }
-  async function hostBookings() {
-    const { data } = await sb.from('bookings').select('id,date,seats,created_at,listing_id,listings!inner(title,host_id),profiles(name)')
-      .eq('listings.host_id', _user.id).order('date');
-    return (data || []).map(b => ({ id: b.id, listingId: b.listing_id, title: b.listings?.title, who: b.profiles?.name || 'Birder', date: b.date, seats: b.seats }));
-  }
-  async function cancelBooking(id) { const { error } = await sb.from('bookings').delete().eq('id', id); if (error) throw error; }
-  async function myBookings() {
-    const { data } = await sb.from('bookings').select('id,date,seats,created_at,listing_id,listings(title,price)').eq('user_id', _user.id).order('created_at', { ascending: false });
-    return (data || []).map(b => ({ id: b.id, listingId: b.listing_id, title: b.listings?.title, price: b.listings?.price || 0, date: b.date, seats: b.seats, at: b.created_at, cloud: true }));
-  }
-  // waiverAcceptedAt: ISO time the guest ticked the waiver box (passes.html). Stored on the booking (migration 9).
-  async function book(listingId, date, seats, waiverAcceptedAt = null) {
-    const row = { user_id: _user.id, listing_id: listingId, date, seats };
-    if (waiverAcceptedAt) row.waiver_accepted_at = waiverAcceptedAt;
-    const { error } = await sb.from('bookings').insert(row);
-    if (error) throw error;
-  }
-
   // ---- delete my account (edge function 'delete-account') ----
   // Removes every row and photo that belongs to the signed-in user, then the auth user itself. Returns the function's report.
   async function deleteAccount() {
@@ -275,6 +232,6 @@ const CLOUD = (() => {
   }
 
   return { ready, init, user, signIn, signOut, photoId, sendBrief, digest, ask, invoke, getProfile, saveProfile, uploadPhoto, listPosts, createPost, deletePost, addComment, deleteComment, toggleLike,
-           listListings, createListing, deleteListing, privateLocations, hostBookings, cancelBooking, myBookings, book, deleteAccount, circles,
+           deleteAccount, circles,
            listBirdImages, setBirdImage, removeBirdImage };
 })();

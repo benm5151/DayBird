@@ -5,7 +5,8 @@
 //
 // Secrets: DAILY_SECRET (the shared header value; also a GitHub Actions secret), EBIRD_KEY, RESEND_API_KEY, UNSUB_SECRET.
 // Optional: FROM_EMAIL, SITE_URL, MAILING_ADDRESS, DAILY_MAX_EMAILS (default 500), DAILY_TIME_BUDGET_MS (default 100000),
-// BATCH_PAUSE_MS (pause between Resend batches, default 600). Needs migration-5.sql.
+// BATCH_PAUSE_MS (pause between Resend batches, default 600), DAILY_FROM_HOUR and DAILY_UNTIL_HOUR (Eastern, default 5
+// and 9: calls outside that window send nothing). Needs migration-5.sql.
 //
 // How a run goes: insert today's daily_runs row (the primary key is the lock, so a second call today stops here) →
 // load active subscribers → group them into 0.25° cells → fetch Open-Meteo and eBird ONCE per cell → compose a brief
@@ -34,6 +35,8 @@ function config() {
     maxEmails: num("DAILY_MAX_EMAILS", 500) || 500,
     budgetMs: num("DAILY_TIME_BUDGET_MS", 100000),
     pauseMs: num("BATCH_PAUSE_MS", 600),
+    fromHour: num("DAILY_FROM_HOUR", 5),    // Eastern; send from 5:00 AM
+    untilHour: num("DAILY_UNTIL_HOUR", 9),  // up to, not including, 9:00 AM
     sbUrl: (Deno.env.get("SUPABASE_URL") || "").replace(/\/$/, ""),
     service: Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") || "",
   };
@@ -51,6 +54,11 @@ export async function handler(req: Request): Promise<Response> {
     const missing = [!c.dailySecret && "DAILY_SECRET", !c.resendKey && "RESEND_API_KEY", !c.secret && "UNSUB_SECRET"].filter(Boolean);
     if (missing.length) return json({ error: `Server setup incomplete: ${missing.join(", ")} secret not set.` }, 500);
     if (!same(c.dailySecret, req.headers.get("x-daily-secret") || "")) return json({ error: "Not allowed." }, 401);
+
+    // Only a morning email is worth sending. GitHub's scheduler often runs hours late, so a call outside the window
+    // is refused before it takes today's lock; the on-time call from the database clock (migration-12.sql) does the send.
+    const hour = easternHour();
+    if (!inWindow(hour, c.fromHour, c.untilHour)) return json({ ok: true, date: todayISO(), outsideWindow: true, hour, sent: 0 });
 
     const date = todayISO();
     const lock = await sbFetch(c, "daily_runs", { method: "POST", headers: { prefer: "return=minimal" }, body: JSON.stringify({ date }) });
@@ -795,6 +803,10 @@ async function activeSubscribers(c: Cfg): Promise<Sub[]> {
     if (rows.length < 1000) break;
   }
   return out;
+}
+export const inWindow = (hour: number, from: number, until: number) => hour >= from && hour < until;
+function easternHour(now = new Date()): number {
+  return Number(new Intl.DateTimeFormat("en-US", { timeZone: TZ, hour: "2-digit", hourCycle: "h23" }).format(now));
 }
 function todayISO(now = new Date()): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit" }).format(now); // YYYY-MM-DD

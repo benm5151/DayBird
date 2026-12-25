@@ -52,6 +52,7 @@ button.ghost,.btn.ghost{background:transparent;color:var(--brand)}
 button.small{padding:5px 10px;font-size:13px}
 button:disabled{opacity:.5;cursor:default}
 input,textarea,select{font:inherit;width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+input[type=file]{max-width:100%;min-width:0}
 label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin:10px 0 4px}
 .stat{display:flex;gap:18px;flex-wrap:wrap;margin:8px 0}
 .stat div{min-width:90px}
@@ -118,5 +119,9 @@ details.door-more[open]>summary::after{content:" ▴"}
   nav.tabs a{padding:8px 6px;font-size:12px;border-bottom:0;border-top:2px solid transparent}
   nav.tabs a.active{border-top-color:var(--accent)}
   .wrap{padding-bottom:90px}
-  header.top{flex-direction:column;align-items:flex-start;gap:8px}
+  header.top{flex-wrap:wrap;justify-content:flex-start;gap:8px;padding-top:12px}
+  header.top .brand{flex:1 1 100%}
+  header.top>.btn{padding:6px 12px;font-size:14px;order:2}
+  #loginEmail{width:160px !important}
+  .door .share .btn,.door .share button{padding:9px 12px;font-size:15px}
 }

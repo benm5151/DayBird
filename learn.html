@@ -3,12 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Daybird — Learn the birds</title>
+<title>Learn your first birds | Daybird</title>
+<meta name="description" content="Your first ten birds, monthly bingo, quick quizzes and a six-month path, built from birds being reported nearby.">
+<link rel="canonical" href="https://day-bird.com/learn.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Daybird">
+<meta property="og:title" content="Learn your first birds | Daybird">
+<meta property="og:description" content="Your first ten birds, monthly bingo, quick quizzes and a six-month path, built from birds being reported nearby.">
+<meta property="og:url" content="https://day-bird.com/learn.html">
+<meta property="og:image" content="https://day-bird.com/art/share.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="css/style.css">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#1F2A37">
 <link rel="icon" href="icon.svg">
-<link rel="apple-touch-icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
 <style>
 .anchors{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 18px}
 .anchors a{text-decoration:none;font-size:13px;font-weight:600;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
@@ -132,11 +141,10 @@ details.track summary .meta{font-family:var(--sans);font-weight:500}
     <div id="trackCards"></div>
   </section>
 
-  <footer>Species lists via eBird (Cornell Lab of Ornithology); sample data when no brief is available. Song links open xeno-canto.org; photo links open All About Birds. Nothing here is safety advice; check the weather and footing yourself. <a href="about.html">About Daybird</a>.</footer>
+  <footer>Species lists via eBird (Cornell Lab of Ornithology); a starter list when there is no brief. Song links open xeno-canto.org; photo links open All About Birds. Nothing here is safety advice; check the weather and footing yourself. <a href="about.html">About Daybird</a>.</footer>
 </div>
 
 <script src="data/mock.js"></script>
-<script src="data/passes.js"></script>
 <script src="data/feed.js"></script>
 <script src="data/challenges.js"></script>
 <script src="data/tracks.js"></script>
@@ -162,7 +170,7 @@ details.track summary .meta{font-family:var(--sans);font-weight:500}
   let prog = await DB.loadLearned();
   const save = () => { prog = DB.saveLearned(prog); };
 
-  // ---- what is around: this morning's brief, else the sample list
+  // ---- what is around: this morning's brief, else the starter list
   let recent = [], grade = null, source = 'sample';
   try {
     const r = await fetch('data/brief.json', { cache: 'no-store' });
@@ -170,8 +178,8 @@ details.track summary .meta{font-family:var(--sans);font-weight:500}
   } catch {}
   if (!recent.length) recent = L.names(DAYBIRD_MOCK.sightings.recent);
   $('source').textContent = source === 'daily'
-    ? `Built from ${recent.length} species reported near ${s.placeLabel || 'you'} in the last few days (eBird).`
-    : `Built from a sample species list. The morning brief fills this in once it has eBird data; see Settings.`;
+    ? `Built from ${recent.length} species reported near ${DB.nearSaved(s) ? s.placeLabel || 'Lebanon, New Hampshire' : 'Lebanon, New Hampshire'} in the last few days (eBird).`
+    : `Built from a starter list of common Northeast birds.`;
   if (grade === 'stay') { DB.markPaused(today); prog = DB.learned(); }
 
   // ---- bird of the day
@@ -286,7 +294,7 @@ details.track summary .meta{font-family:var(--sans);font-weight:500}
       const ls = wrap(q.name, cell - 24); ls.forEach((t, j) => x.fillText(t, X + cell / 2, Y + cell / 2 + (j - (ls.length - 1) / 2) * 18 + 5));
       x.textAlign = 'left';
     });
-    x.fillStyle = '#5f6b63'; x.font = '12px Arial'; x.fillText('Species via eBird (Cornell Lab of Ornithology). Daybird is a free, non-commercial prototype.', pad, c.height - 16);
+    x.fillStyle = '#5f6b63'; x.font = '12px Arial'; x.fillText('Species via eBird (Cornell Lab of Ornithology). day-bird.com', pad, c.height - 16);
     c.toBlob(async (blob) => {
       const name = `daybird-bingo-${month}.png`; const file = new File([blob], name, { type: 'image/png' });
       if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: 'Daybird bingo' }); return; } catch {} }

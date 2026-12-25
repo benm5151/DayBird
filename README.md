@@ -1,6 +1,6 @@
-# Daybird — prototype
+# Daybird
 
-A static, client-side prototype of a birding morning brief + private-land passes + a small feed. No build step, no backend. Open `index.html` in a browser or publish on GitHub Pages.
+Should you go birding this morning? One word (GO, MAYBE or STAY IN), what to wear, where to look, and the birds that are around this week, on the site and by email. Static pages with no build step; Supabase edge functions for email, accounts and photo ID. Open `index.html` in a browser or publish on GitHub Pages.
 
 ## Run it locally
 
@@ -26,8 +26,7 @@ Weather comes from Open-Meteo (no key). If eBird returns a CORS error in the bro
 
 ## What works
 
-- **Brief**: GO / MAYBE / STAY call from wind, rain, wind direction vs. season, your migration rating, and the count of nearby notable reports. Top spots by species reported, notable birds, open passes, one-tap share to feed.
-- **Passes**: sample listings + any you create on **Host land**. Booking is saved locally and posts to the feed.
+- **Brief**: GO / MAYBE / STAY call from wind, rain, wind direction vs. season, your migration rating, and the count of nearby notable reports. Top spots by species reported and notable birds.
 - **Feed**: seed posts + your posts and likes, local only.
 - **Profile**: import MyEBirdData.csv (parsed in-browser) → life list, year list, recent lifers, lifers-by-month, most-logged species, top spots; favorite bird + photos; one-tap share of stats to the feed.
 - **Settings**: name, key, eBird display name + regions (for live sync), location, radius, migration rating.
@@ -36,17 +35,16 @@ Weather comes from Open-Meteo (no key). If eBird returns a CORS error in the bro
 ## Accounts and the shared feed (Supabase)
 
 1. Create a free project at supabase.com.
-2. SQL Editor → paste `schema.sql` → Run. Creates profiles, posts, likes, listings, bookings, `bird_images` (a person's own photo per bird, see "Your birds"), a public `photos` bucket, and row-level security.
+2. SQL Editor → paste `schema.sql` → Run. Creates profiles, posts, likes, `bird_images` (a person's own photo per bird, see "Your birds"), a public `photos` bucket, and row-level security.
 3. Authentication → URL Configuration → Site URL = your Pages URL (e.g. `https://day-bird.com/`). Add it to Redirect URLs too.
 4. Put the Project URL and anon key in `js/config.js`. The anon key is public by design; RLS decides who can write what.
-5. Run `migration-2.sql` the same way (comments, private listing locations, host bookings).
+5. Run `migration-2.sql` the same way (comments).
 
-Sign-in is a magic link by email (no passwords). When signed in: profile, life-list summary, posts, likes, listings, bookings and the photos you put on your birds (`bird_images`) go to the database; photos go to storage. Signed out: everything stays in localStorage like before.
+Sign-in is a magic link by email (no passwords). When signed in: profile, life-list summary, posts, likes and the photos you put on your birds (`bird_images`) go to the database; photos go to storage. Signed out: everything stays in localStorage like before.
 
 ## Also in
 
 - Public profiles (`profile.html?u=<id>`), comments, delete own posts.
-- Hosts store an exact location + directions in `listing_private`; RLS reveals it only to the host and to people with a booking. Host dashboard lists who booked. Birders can cancel.
 - PWA manifest + icon (add to home screen), bottom tab bar on phones, "use my location" in Settings, `about.html` to share.
 
 - **ID helper** (`id.html`): describe a bird (size, colors, habitat, behavior, free text); candidates start from every species reported within ~30 km in the last 14 days via eBird, scored against a hand-written trait table of ~120 Northeast species (`data/traits.js`). A shortlist, not a classifier. Next step: an LLM re-rank once there's a backend to hold the key.
@@ -79,7 +77,7 @@ Setup (about 20 minutes, once):
 
 The Brief page opens on one screen: the mascot, the call (GO / MAYBE / STAY IN), the one-sentence "why this morning", "Leave by … · first song …", and the wear line, on a sky that follows the grade (amber sunrise for GO, gray-blue for MAYBE, deep navy for STAY IN; `.sky-go` / `.sky-maybe` / `.sky-stay` in `css/style.css`). Everything else on the page sits under one **More for this morning** toggle (`<details id="moreWrap">`); whether you left it open is remembered per browser in `localStorage` as `daybird:moreOpen`. Every element id from before is still there, so the existing scripts keep working. At 390px wide the mascot, call, why line and leave-by fit on the first screen without scrolling.
 
-**Navigation.** The tab bar on every page is Brief · ID · Feed · Profile · More. `more.html` is the hub: it lists Passes, Host land, Settings and About, plus every entry in `data/pages.js` (`DAYBIRD_PAGES`, entries of `{ href, title, blurb, group }`, group one of `learn | plan | you | about`), grouped. Builders add a page by appending to `data/pages.js`, never by editing the nav. The More tab lights up on any page that is not one of the four main tabs (`js/app.js`).
+**Navigation.** The tab bar on every page is Brief · ID · Feed · Profile · More. `more.html` is the hub: it lists Settings and About, plus every entry in `data/pages.js` (`DAYBIRD_PAGES`, entries of `{ href, title, blurb, group }`, group one of `learn | plan | you | about`), grouped. Builders add a page by appending to `data/pages.js`, never by editing the nav. The More tab lights up on any page that is not one of the four main tabs (`js/app.js`).
 
 **Share this morning** (`js/share.js`) draws a 1080×1350 PNG with the canvas API, in the browser, with nothing sent anywhere: sky by grade, the mascot pose, the word, the why line wrapped by hand, leave-by, place and date, and a small "daybird" wordmark. On phones it opens the native share sheet (`navigator.share` with the file); elsewhere it downloads `daybird-<date>-<grade>.png`. **You in?** is an `sms:?&body=…` link: "Sat 6:50 AM, it's a GO at Campbell Flats Road. You in? <site url>" (top spot from the brief; on STAY IN days it says "it's a STAY IN morning. Coffee instead?"). Both work offline, no Supabase.
 
@@ -148,17 +146,15 @@ Setup (after the send-brief setup above; about 20 minutes):
 Approximate or hand-written: the 0.25° cell (about 28 km) means two subscribers a few km apart can see slightly different "within 25 km" spot lists only if they fall either side of a cell edge; the email's call is the same for everyone in a cell. Opens undercount (Apple Mail and Gmail often block or pre-fetch pixels) and can also overcount when a mail app pre-fetches the pixel, which is why "readers this week" counts people with an open *or* a click rather than opens alone; clicks are the better signal. Subscribers are sent "this morning" at 09:40 UTC (5:40 AM EDT, 4:40 AM EST) whatever their time zone, so a subscriber out west gets it in the small hours. The migration rating is not in the email (BirdCast has no API). The stats function reads the whole `subscribers` and 30 days of `email_events` in 1000-row pages, which is fine at hundreds of readers and should become a SQL view or RPC before tens of thousands.
 ## Legal, account deletion and friend circles
 
-**Templates, not legal advice.** `privacy.html`, `terms.html` and `waiver.html` (guest waiver and host agreement) were drafted by the builder, not a lawyer, and each carries a visible "TEMPLATE" banner. They describe Daybird specifically: what is stored (sign-in email, display name, optional photos, life-list summary, location rounded to two decimals, mode and level, posts, listings, bookings, circle lines; brief sends and opt-outs as keyed hashes only), the outside services that see data (Supabase, Resend, eBird / Cornell Lab, Open-Meteo, Anthropic for photo ID), no sale of data, deletion from Settings or by email, localStorage only (no ad or analytics cookies), the "not safety advice" line, eBird's non-commercial terms, age 13+, and New Hampshire as governing law. Fill in the orange `[PLACEHOLDERS]` (`[DATE]`, `[CONTACT_EMAIL]`, `[MAILING_ADDRESS]`, waiver versions), have someone qualified read them, then remove the banners (the `#templateBanner` div on each page). Book an attorney hour before any paid pass: waivers for minors, landowner liability and NH's recreational-use statute are the questions.
+**Privacy and Terms** are written in plain English by the builder, not a lawyer. They list every outside service the site uses and what the emails count; change them when either changes. The contact line on both comes from `contactEmail` in `js/config.js`.
 
 **Footer on every page.** `js/footer.js` (loaded right after `js/app.js` on every page) appends "Privacy · Terms · Not safety advice" to every `<footer>`, and the sentence "Daybird is a guide, not safety advice. Check conditions yourself." when the page's own footer does not already say it. It is idempotent and re-runs if a page rewrites its footer. New pages: add the one script tag and nothing else.
 
-**"What we store" line.** `js/notice.js` exposes `DAYBIRD_NOTICE.storage(kind)` (one sentence; kinds `profile`, `listing`, `booking`, `circle`, or none for the general line) and `DAYBIRD_NOTICE.attach(el, kind)`, which writes it into an element with a link to Privacy. Used under the profile form, the host form and the circle post box. Any new form that saves something should call it.
+**"What we store" line.** `js/notice.js` exposes `DAYBIRD_NOTICE.storage(kind)` (one sentence; kinds `profile`, `circle`, or none for the general line) and `DAYBIRD_NOTICE.attach(el, kind)`, which writes it into an element with a link to Privacy. Used under the profile form, the host form and the circle post box. Any new form that saves something should call it.
 
 **Delete my account** (Settings, signed in). Typing `DELETE` into the inline box is the only confirmation; no dialogs. It calls the `delete-account` edge function, which removes the user's rows in `likes`, `comments`, `posts`, `circle_mornings`, `circle_members`, `circles` (owned; deleted for every member), `bookings` (including bookings on other people's listings, and hosts are not notified; the page says so), `listing_private`, `listings`, `brief_sends` (by `sender_id`) and `profiles`, then every object under `photos/<uid>/` in storage, then the auth user itself through `/auth/v1/admin/users/<id>`. Tables from migrations not yet run count as zero rows, not failures. A table that fails is reported back as `partial` and the page tells the person to email for a hand clean-up. The browser's `daybird:*` localStorage is cleared and the session signed out afterwards. Deploy it like the other functions (Edge Functions → Deploy a new function → via Editor → name `delete-account` → paste → Deploy, "Verify JWT" on). No new secrets: it uses `SUPABASE_URL`, `SUPABASE_ANON_KEY` and `SUPABASE_SERVICE_ROLE_KEY`, which Supabase injects automatically. The service role is what lets it delete from locked tables and call the Auth admin API; nothing about the user (no email, no id) is logged.
 
 **Affiliate links** (none on the site yet; they wait for Cornell's answer on commercial eBird use). `js/affiliate.js` gives `DAYBIRD_AFFILIATE.link(url, text)` (a DOM node) and `DAYBIRD_AFFILIATE.html(url, text)` (a string for templates). Both render the link with a visible "(affiliate link)" label and `rel="sponsored noopener"`, which is the FTC's disclosure expectation and what search engines ask for. Include the script on the page that needs it; put the label next to every affiliate link, never a page-level note alone.
-
-**Waiver acceptance.** `migration-9.sql` adds `bookings.waiver_accepted_at` and `listings.host_waiver_accepted_at`. On `passes.html` the Book button stays disabled until "I accept the guest waiver (template)" is ticked; on `host.html` the Publish button until the host agreement box is. The tick time is stored with the booking or listing (`DB.book(pass, date, seats, waiverAt)` → `CLOUD.book`; `hostWaiverAcceptedAt` → `CLOUD.createListing`), and in localStorage for sample listings. There is no version number on the waiver text yet; add one (`[WAIVER_VERSION]` on `waiver.html`) before the first paid pass so a booking can be matched to the exact text.
 
 **Friend circles** (`circles.html`, listed under "you" in `data/pages.js`). A private group: create one and get a six-character invite code (alphabet without 0/O/1/I/L, so a code read out loud survives), or join with a friend's code. The page shows members (display names from `profiles`), a "Post this morning" box pre-set to today's call from the brief (GO / MAYBE / STAY IN, optional spot and a note up to 140 characters; posting again the same day replaces the line), a 14-day grid of who went out when, the last 20 lines, and Leave circle (for the owner, that deletes the circle for everyone). No notifications, nothing to the feed. `CLOUD.circles.{list, create, join, members, mornings, post, leave}` in `js/cloud.js`.
 
@@ -320,9 +316,18 @@ Three pages for the newer birder who said: the field guide shows the difference 
 
 Tests: `node --test tests/compare-data.test.mjs` (the two data files: groups in order, 3–6 species each, every `vs` both ways and inside the group, names unique and spelled as in `traits.js`, 4 seasons and valid months per status entry, the status words for a dozen dates, bounding-box and expected-file shapes, the ordering rules; no packages needed) and `PLAYWRIGHT_DIR=… SHARP_DIR=… node tests/compare.ui.mjs` (Playwright with every host stubbed and fixtures for ten species, `regions.json`/`expected` stubbed present and absent: card order and chips with counts, the fallback order and the "gone until" chip without, chips switching groups and persisting, the photo credit, the paper placeholder and no broken images, at most four lookups in flight, the shared cache records, the phone card width and the three-across desktop rail with its arrows, the quiz (wrong then right), bird.html's word, month strip, big current line, tell, count line and links, the no-entry fallback and the index, marks.html's six sections, five photos and the SVG, the More hub listing, and every `.html` page loaded once with no page error). Screenshots at 390 and 1100 px were inspected during the build.
 
+## Launch, December 2026
+
+- **Land passes are retired.** Pages, code and wording are gone. The three database tables stay (they may hold old rows) and `migration-11.sql` closes them to the website without deleting anything.
+- **The morning email runs on the database clock.** GitHub starts scheduled jobs five to ten hours late here, so `migration-12.sql` has Supabase call `send-daily` at 5:40 AM Eastern. `send-daily` refuses calls outside 5 to 9 AM Eastern (`DAILY_FROM_HOUR`, `DAILY_UNTIL_HOUR`).
+- **The daily brief reaches the live site.** A push made by a workflow does not trigger another workflow, so the site had been stuck on October 19's sightings. `brief.yml` now starts the Pages deploy itself, and tries four times overnight.
+- **No made-up birds.** With no forecast there is no call; with no sightings from the last four days, or a place far from Lebanon, the page says so.
+- **Deploying the backend** is the Deploy backend workflow (Actions tab), once the `SUPABASE_ACCESS_TOKEN` repository secret exists. For this launch run it with migrations `10 11 12` and functions `all`.
+- Link previews and icons: `scripts/build_share_images.mjs`. Checks: `tests/launch.ui.mjs`.
+
 ## Still faked
 
-- Payments, host payouts, insurance, messaging, moderation.
+- Payments and feed moderation.
 
 ## Data terms
 
@@ -333,9 +338,7 @@ eBird API data is for non-commercial use without written permission from the Cor
 ```
 index.html     brief (front door + share)
 more.html      hub for pages off the tab bar (data/pages.js)
-passes.html    marketplace
 feed.html      social
-host.html      landowner listing form
 profile.html   life list stats + favorite bird
 settings.html  key + location + migration
 unsubscribe.html  opt-out page linked from emailed briefs
@@ -368,7 +371,7 @@ js/share.js    share card (canvas PNG) + "You in?" text
 art/           mascot poses (go, maybe, stay)
 js/learn.js    learn-and-play picking logic + season rules
 circles.html   private friend circles (who went out this morning)
-privacy.html, terms.html, waiver.html  legal templates (review before publishing)
+privacy.html, terms.html  legal pages
 supabase/functions/  bird-id, send-brief, unsubscribe, delete-account (edge functions)
 js/app.js      data layer
 js/footer.js   legal links + safety line on every footer
@@ -389,7 +392,6 @@ tests/validate-art.mjs   checks every SVG against the art rules
 js/birdcard.js  1080×1350 card drawer (DAYBIRD_CARD)
 css/style.css
 data/mock.js     sample sightings/weather (fallback)
-data/passes.js   sample listings
 data/feed.js     seed posts
 data/challenges.js  learn-five challenges (hand-written)
 data/tracks.js   six-month path + specialty tracks (hand-written)

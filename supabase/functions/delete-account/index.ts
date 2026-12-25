@@ -10,7 +10,8 @@
 //
 //   POST { confirm: "DELETE" }  (signed in)  →  { ok: true, removed: {table: n, ...}, partial: [table, ...] }
 //
-// Bookings the user made on other people's listings go too, and hosts are not notified; settings.html says so.
+// The land-pass tables (bookings, listing_private, listings) are retired from the site but may still hold old rows,
+// so an account deletion keeps clearing them.
 // Circles the user owns are deleted for every member (the table cascades); their memberships elsewhere just end.
 
 const CORS = {
