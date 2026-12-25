@@ -400,3 +400,10 @@ tests/learn.test.mjs  Playwright checks for learn.html
 data/art.js      the twelve birds: slug, name, mark, hint, check
 data/pages.js    pages beyond the main tabs (hub list)
 ```
+
+## Wrapped, cut-outs and following your location (December 2026)
+
+- **Your year, wrapped** (`wrapped.html`, `js/wrapped.js`): up to ten 1080×1920 slides from the reader's own list. The CSV import (`importLifeList`) now also keeps a small summary of each year in `life.years`; lists imported before that show fewer slides and a line asking for a fresh import. A slide with no data is left out. The sample year is made up and says SAMPLE on every slide.
+- **The cut-out library** (`cutouts.html`) lists whatever `data/art.js` lists. Add a drawing there (see `scripts/build_art.mjs`) and it appears.
+- **Following your location** (`js/app.js`: `locate`, `refreshPlace`, `placeNote`): off until someone taps "Use my location". After that each visit to the brief or Wrapped checks quietly, never raising a prompt, and falls back to the last place saved. Coordinates are rounded to two decimals; the town name comes from the National Weather Service. Typing a town turns it off.
+- Checks: `tests/wrapped.ui.mjs`.

@@ -50,7 +50,7 @@
     <tr><td>Your sign-in email</td><td>To send you a magic sign-in link and briefs you ask for.</td></tr>
     <tr><td>Display name, short bio, favorite bird</td><td>Shown on your profile and next to your posts.</td></tr>
     <tr><td>Optional profile photo and favorite-bird photo</td><td>Shown on your profile. Stored in a public photo bucket under your account id.</td></tr>
-    <tr><td>Life-list summary</td><td>Totals, recent lifers, lifers by month, top spots and your species names, parsed from the eBird CSV you import. The raw CSV is read in your browser and never uploaded.</td></tr>
+    <tr><td>Life-list summary</td><td>Totals, recent lifers, lifers by month, a summary of each year, top spots and your species names, parsed from the eBird CSV you import. The raw CSV is read in your browser and never uploaded.</td></tr>
     <tr><td>Location, rounded</td><td>Latitude and longitude rounded to two decimals (about a mile), so the brief covers your area without knowing your house.</td></tr>
     <tr><td>Mode and level</td><td>Where you usually bird and how long you have been at it. They shape the brief's wording. Kept in your browser; sent with a brief request only when you ask for one by email.</td></tr>
     <tr><td>Feed posts, comments and likes</td><td>What you choose to share. Posts are public to anyone using the site.</td></tr>
@@ -70,6 +70,7 @@
     <li><b>Resend</b> delivers the emails. It sees the recipient address and the email's contents.</li>
     <li><b>eBird / Cornell Lab of Ornithology</b> supplies sightings. Daybird sends it your rounded location to ask what has been reported nearby. The data comes back under eBird's terms; see Terms.</li>
     <li><b>Open-Meteo</b> supplies weather for your rounded location.</li>
+    <li><b>The US National Weather Service</b> turns your rounded location into the name of the nearest town, if you turn on "Follow my location". Your browser asks you first, the last place is kept in your browser, and typing a town turns it off.</li>
     <li><b>Anthropic</b> runs the photo-ID helper. When you upload a photo for an ID, the photo and your notes go to Anthropic's API for that one request, and Daybird does not keep the photo. Questions you type into Ask Daybird go there too, along with this morning's brief and a short summary of your list.</li>
     <li><b>Wikipedia and Wikimedia Commons</b> supply the bird photos. Your browser asks them directly, so they see your IP address and which birds you looked at.</li>
     <li><b>GitHub Pages</b> serves the site and <b>jsDelivr</b> serves one code library. Like any web host, they see your IP address.</li>

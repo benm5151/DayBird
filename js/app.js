@@ -21,6 +21,8 @@ const DB = (() => {
     mode: 'any',             // where you'll be: any | porch | woods | water | commute | campus (see js/brief.js)
     level: 'new',            // new | some | keen — how much jargon and how many ID tips the brief uses
     placeLabel: 'Lebanon, New Hampshire',
+    follow: false,           // true = the place follows this device (js: locate, refreshPlace); a typed place turns it off
+    placeAt: null,           // when the device last gave a position (ISO)
     birdcastUrl: 'https://dashboard.birdcast.info/region/US-NH-009', // Grafton County
   };
   const settings = () => Object.assign({}, DEFAULTS, store.get('settings', {}));
@@ -163,9 +165,60 @@ const DB = (() => {
   const saveBriefPlace = (p) => store.set('briefPlace', { label: p.label, lat: p.lat, lng: p.lng });
 
   // Moves the whole site to a place: the brief, the email card and the planner all read it.
-  function setPlace(p) {
-    saveSettings({ ...settings(), lat: +(+p.lat).toFixed(2), lng: +(+p.lng).toFixed(2), placeLabel: p.label });
-    saveBriefPlace(p);
+  // A place someone types stays put; { follow: true } (from the device) keeps updating, see refreshPlace.
+  function setPlace(p, { follow = false } = {}) {
+    const lat = +(+p.lat).toFixed(2), lng = +(+p.lng).toFixed(2);   // about a kilometre: plenty for a brief
+    saveSettings({ ...settings(), lat, lng, placeLabel: p.label, follow, placeAt: follow ? new Date().toISOString() : null });
+    saveBriefPlace({ label: p.label, lat, lng });
+  }
+
+  // ---------- live location, else the last one saved ----------
+  const MOVED_KM = 3;
+  const kmBetween = (a, b) => Math.hypot((a.lat - b.lat) * 111, (a.lng - b.lng) * 111 * Math.cos(a.lat * Math.PI / 180));
+  const devicePosition = (timeout) => new Promise((res, rej) => {
+    if (!navigator.geolocation) return rej(new Error('This device has no location access.'));
+    navigator.geolocation.getCurrentPosition((p) => res({ lat: +p.coords.latitude.toFixed(2), lng: +p.coords.longitude.toFixed(2) }),
+      (e) => rej(new Error(e.code === 1 ? "Location is turned off for this site. Allow it in your browser's settings, or type a town." : "Couldn't get your location just now.")),
+      { timeout, maximumAge: 5 * 60000 });
+  });
+  // The nearest town's name from the National Weather Service (US only). Anywhere else, or on any failure, a plain label.
+  async function nameOf(pos) {
+    try {
+      const r = await fetch(`https://api.weather.gov/points/${pos.lat},${pos.lng}`, { signal: AbortSignal.timeout(4000) });
+      const near = r.ok ? (await r.json()).properties.relativeLocation.properties : null;
+      if (near && near.city && near.state) return `Near ${near.city}, ${US_STATES[near.state] || near.state}`;
+    } catch {}
+    return 'Your location';
+  }
+  // Asks the device now (this is what shows the browser's permission prompt) and keeps following it from here on.
+  async function locate() {
+    const pos = await devicePosition(15000);
+    const p = { ...pos, label: await nameOf(pos) };
+    setPlace(p, { follow: true });
+    return p;
+  }
+  // On page load, for people who follow their location: a quiet update that never raises a prompt. With no permission or
+  // no signal the last saved place stays. Returns true when they moved far enough for the page to need a redraw.
+  async function refreshPlace() {
+    const s = settings();
+    if (!s.follow) return false;
+    try {
+      if (navigator.permissions && navigator.permissions.query) {
+        const st = await navigator.permissions.query({ name: 'geolocation' }).catch(() => null);
+        if (st && st.state !== 'granted') return false;
+      }
+      const pos = await devicePosition(8000);
+      const now = settings();
+      if (!now.follow) return false;   // they typed a town while the device was answering
+      if (kmBetween(now, pos) < MOVED_KM) { saveSettings({ ...now, placeAt: new Date().toISOString() }); return false; }
+      setPlace({ ...pos, label: await nameOf(pos) }, { follow: true });
+      return true;
+    } catch { return false; }
+  }
+  // "Live location" while the last update is fresh, else how old it is. Empty for a typed place.
+  function placeNote(s = settings()) {
+    if (!s.follow || !s.placeAt) return '';
+    return Date.now() - new Date(s.placeAt) < 10 * 60000 ? 'live location' : `last location, ${ago(s.placeAt)} ago`;
   }
 
   const online = () => CLOUD.ready && !!CLOUD.user();
@@ -226,6 +279,37 @@ const DB = (() => {
     const head = rows.shift().map(h => h.trim());
     return rows.filter(r => r.length > 3).map(r => Object.fromEntries(head.map((h, i) => [h, r[i]])));
   }
+  function yearSummaries(obs, first) {
+    const years = {};
+    const rank = (o, n) => Object.entries(o).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, n).map(([name, k]) => ({ name, n: k }));
+    const byYear = {};
+    obs.forEach(o => { const d = o['Date'] || ''; if (/^\d{4}-\d{2}-\d{2}/.test(d)) (byYear[d.slice(0, 4)] = byYear[d.slice(0, 4)] || []).push(o); });
+    for (const [y, list] of Object.entries(byYear)) {
+      const seenOn = {}, visits = {}, days = {}, dayLists = {}, months = {}, lists = new Set();
+      list.forEach(o => {
+        const n = o['Common Name'], id = o['Submission ID'], d = o['Date'].slice(0, 10), loc = String(o['Location'] || '').slice(0, 60).trim();
+        lists.add(id);
+        (seenOn[n] = seenOn[n] || new Set()).add(id);                 // a bird counts once per checklist
+        if (loc) (visits[loc] = visits[loc] || new Set()).add(id);
+        (days[d] = days[d] || new Set()).add(n);
+        (dayLists[d] = dayLists[d] || {})[loc] = 1;
+        (months[+d.slice(5, 7) - 1] = months[+d.slice(5, 7) - 1] || new Set()).add(n);
+      });
+      const size = (o) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, v.size]));
+      const dates = Object.keys(days).sort();
+      const big = Object.entries(size(days)).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
+      let run = 0, streak = 0, prev = null;
+      dates.forEach(d => { run = prev && nextDay(prev) === d ? run + 1 : 1; streak = Math.max(streak, run); prev = d; });
+      years[y] = {
+        species: Object.keys(seenOn).length, checklists: lists.size, days: dates.length, streak, from: dates[0], to: dates[dates.length - 1],
+        lifers: Object.values(first).filter(f => (f.date || '').startsWith(y)).length,
+        top: rank(size(seenOn), 5), places: rank(size(visits), 5), placeCount: Object.keys(visits).length,
+        months: Array.from({ length: 12 }, (_, m) => (months[m] ? months[m].size : 0)),
+        bigDay: big ? { date: big[0], n: big[1], places: Object.keys(dayLists[big[0]]).filter(Boolean).slice(0, 3) } : null,
+      };
+    }
+    return years;
+  }
   function importLifeList(csvText) {
     const obs = parseCSV(csvText).filter(o => o['Common Name'] && !/\b(sp\.|hybrid|\/)/.test(o['Common Name']) && !/\(Domestic/.test(o['Common Name']));
     const first = {}, counts = {}, places = {};
@@ -250,7 +334,10 @@ const DB = (() => {
       const best = Object.entries(m.days).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))[0];
       months[ym] = { species: m.species.size, checklists: m.lists.size, lifers: m.lifers, bestDay: best ? { date: best[0], n: best[1] } : null };
     });
+    // Per-year summaries for the yearly Wrapped (wrapped.html): what the export says about each year, small enough to keep.
+    const years = yearSummaries(obs, first);
     const life = {
+      years,
       importedAt: new Date().toISOString(), checklists, observations: obs.length,
       total: species.length, thisYear: species.filter(s => s.first.startsWith(String(yr))).length,
       yearList: new Set(obs.filter(o => (o['Date'] || '').startsWith(String(yr))).map(o => o['Common Name'])).size,
@@ -476,7 +563,7 @@ const DB = (() => {
 
   const ready = CLOUD.ready ? CLOUD.init() : Promise.resolve(null);
 
-  return { ready, online, settings, saveSettings, loadBrief, gradeCall, briefText, findPlaces, briefPlace, saveBriefPlace, setPlace, loadFeed, post, deletePost, toggleLike,
+  return { ready, online, settings, saveSettings, loadBrief, gradeCall, briefText, findPlaces, briefPlace, saveBriefPlace, setPlace, locate, refreshPlace, placeNote, loadFeed, post, deletePost, toggleLike,
            fileToDataURL, importLifeList, syncFromEbird, lifeList, profile, saveProfile, esc, fmtDate, ago, dirName,
            savedBrief, nearSaved, learned, saveLearned, loadLearned, mergeLearned, streak, streakOf, markOutside, markPaused,
            birdImages, localBirdImages, setBirdImage, removeBirdImage,
