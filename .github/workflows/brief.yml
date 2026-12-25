@@ -52,18 +52,10 @@ jobs:
           git pull --rebase --autostash origin main
           git push
           gh workflow run pages.yml --ref main
-      # Backup for the morning email. The on-time send comes from the database clock (migration-12.sql); send-daily
-      # refuses calls outside 5 to 9 AM Eastern and sends once a day, so this can only help. Emails the brief to every confirmed subscriber (supabase/functions/send-daily). Needs two repository secrets:
-      # SUPABASE_URL (the project URL, e.g. https://xxxx.supabase.co) and DAILY_SECRET (the same value as the
-      # DAILY_SECRET edge-function secret). Skips quietly when they are not set, so the brief build above still runs.
-      - name: Email subscribers
-        env:
-          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
-          DAILY_SECRET: ${{ secrets.DAILY_SECRET }}
+      # Backup for the morning email. The on-time send comes from the database clock (migration-12.sql). The morning function
+      # does nothing outside 5 to 9 AM Eastern and the email goes out once a day, so an early or late run here is harmless.
+      - name: Ring the morning email
         run: |
-          if [ -z "$SUPABASE_URL" ] || [ -z "$DAILY_SECRET" ]; then echo "SUPABASE_URL or DAILY_SECRET secret not set; skipping the daily email"; exit 0; fi
-          # Print the function's reply (it says what went wrong) and fail on anything but a 2xx.
-          code=$(curl --silent --show-error --max-time 170 -o reply.json -w '%{http_code}' -X POST "${SUPABASE_URL%/}/functions/v1/send-daily" \
-            -H "x-daily-secret: ${DAILY_SECRET}" -H "content-type: application/json" --data '{}')
-          echo "send-daily answered HTTP $code:"; cat reply.json; echo
+          code=$(curl --silent --show-error --max-time 170 -o reply.json -w '%{http_code}' -X POST https://permtdnqrkipvjvbbyjb.supabase.co/functions/v1/morning)
+          echo "morning answered HTTP $code:"; cat reply.json; echo
           case "$code" in 2*) exit 0 ;; *) exit 1 ;; esac

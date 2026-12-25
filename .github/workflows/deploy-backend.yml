@@ -28,18 +28,12 @@ jobs:
       - name: Run migrations
         env:
           LIST: ${{ inputs.migrations }}
-          DAILY_SECRET: ${{ secrets.DAILY_SECRET }}
         run: |
           sql() { jq -Rs '{query: .}' | curl --silent --show-error --fail-with-body -X POST "https://api.supabase.com/v1/projects/$PROJECT/database/query" \
             -H "Authorization: Bearer $SUPABASE_ACCESS_TOKEN" -H "content-type: application/json" --data @- > /tmp/out.json || { echo "::error::$1 failed"; jq -r '.message // .' /tmp/out.json; exit 1; }; }
           [ "$LIST" = none ] && exit 0
           for n in $LIST; do
             case "$n" in *[!0-9]*|'') echo "::error::'$n' is not a migration number"; exit 1;; esac
-            if [ "$n" = 12 ]; then   # the clock needs the project address and the shared secret, kept in Supabase Vault
-              test -n "$DAILY_SECRET" || { echo "::error::The DAILY_SECRET repository secret is missing."; exit 1; }
-              q=$(printf %s "$DAILY_SECRET" | sed "s/'/''/g")
-              printf "delete from vault.secrets where name in ('daybird_url','daybird_daily_secret'); select 1 from vault.create_secret('https://%s.supabase.co','daybird_url'); select 1 from vault.create_secret('%s','daybird_daily_secret');" "$PROJECT" "$q" | sql "vault values"
-            fi
             sql "migration-$n" < "migration-$n.sql"
             echo "migration-$n: done"
           done
