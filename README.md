@@ -322,6 +322,7 @@ Tests: `node --test tests/compare-data.test.mjs` (the two data files: groups in 
 - **The morning email runs on the database clock.** GitHub starts scheduled jobs five to ten hours late here, so `migration-12.sql` has Supabase call the `morning` function at 5:40 AM Eastern. `morning` does nothing outside 5 to 9 AM Eastern and passes the call on to `send-daily`, which sends once a day.
 - **The daily brief reaches the live site.** A push made by a workflow does not trigger another workflow, so the site had been stuck on October 19's sightings. `brief.yml` now starts the Pages deploy itself, and tries four times overnight.
 - **No made-up birds.** With no forecast there is no call; with no sightings from the last four days, or a place far from Lebanon, the page says so.
+- **The email's look** lives in `emailHtml` and `emailFrame` in `js/brief.js` (then run `node scripts/inline_engine.mjs`). Its pictures are PNGs in `art/email`, drawn by `scripts/build_email_images.mjs`; publish the site before deploying `send-daily`, `send-brief` and `subscribe`, or the pictures will be missing.
 - **Deploying the backend** is the Deploy backend workflow (Actions tab), once the `SUPABASE_ACCESS_TOKEN` repository secret exists, or the Supabase connector in Claude. The email needs functions `morning unsubscribe delete-account` and migrations `10 11 12`. Migrations 7 to 9 and the other functions belong to pages that aren't listed on the site yet.
 - Link previews and icons: `scripts/build_share_images.mjs`. Checks: `tests/launch.ui.mjs`.
 
