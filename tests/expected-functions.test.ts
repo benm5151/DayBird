@@ -108,10 +108,10 @@ Deno.test("send-brief: the block appears with the top ten, shares in tenths, tre
   assert.equal((m.text.match(/^- .* — \d+ in 10|^- .* — almost every/gm) || []).length, 10, "ten names, not fourteen");
   const i = m.text.indexOf("This week's birds");
   assert.ok(i > m.text.indexOf("First song") && i < m.text.indexOf("Where to go"), "after the morning's header lines, before the spots");
-  assert.match(m.html, /This week&#39;s birds<\/h3>/);
-  assert.match(m.html, /Grafton County, 41 checklists, Oct 11–20\. The share of eBird checklists each bird was on\./);
-  assert.match(m.html, /<b>Blue Jay<\/b> <span style="color:#5f6b63">— 7 in 10<\/span> <span style="color:#E8833A;font-size:13px">arriving<\/span>/);
-  assert.match(m.html, /<b>Black-capped Chickadee<\/b> <span style="color:#5f6b63">— almost every<\/span><\/li>/, "steady gets no word");
+  assert.match(m.html, /This week&#39;s birds<\/h2>/);
+  assert.match(m.html, /How many eBird checklists each bird was on\. Grafton County, 41 checklists, Oct 11–20\./);
+  assert.match(m.html, />Blue Jay <span [^>]*>arriving<\/span><\/div>.{0,400}On 7 in 10 checklists/);
+  assert.match(m.html, />Black-capped Chickadee<\/div>.{0,400}On almost every checklist/, "steady gets no word");
   assert.ok(!m.html.includes("<b>0</b>"), "species names from the data file are escaped");
   assert.match(m.html, /Bird &lt;b&gt;0&lt;\/b&gt;/);
 });
@@ -182,7 +182,7 @@ Deno.test("send-daily: one site fetch per county per run; each cell's block matc
   assert.match(byPlace["Littleton, NH"].text, /Grafton County, 41 checklists/);
   assert.match(byPlace["Woodstock, VT"].text, /Windsor County, 12 checklists, Oct 11–20\):\n- American Crow — 3 in 10/);
   assert.ok(!byPlace["Boston, MA"].text.includes("This week's birds"));
-  assert.match(byPlace["Lebanon, NH"].html, /<b>Blue Jay<\/b> <span style="color:#5f6b63">— 7 in 10<\/span>/);
+  assert.match(byPlace["Lebanon, NH"].html, />Blue Jay.{0,900}On 7 in 10 checklists/);
   assert.ok(byPlace["Lebanon, NH"].html.indexOf("This week&#39;s birds") < byPlace["Lebanon, NH"].html.indexOf("Where to go"));
 });
 

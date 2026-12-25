@@ -225,9 +225,15 @@ test('wording: shares, window label, the line, the status sentence, compose carr
   assert.match(t, /This week's birds \(Grafton County, 41 checklists, Oct 11–20\):\n- Bird 0 — almost every, arriving\n- Bird 1 — 9 in 10, new\n- Bird 2 — 8 in 10\n- Bird 3 — 8 in 10, tapering\n- Bird 4 — 7 in 10\n/);
   assert.ok(t.indexOf("This week's birds") > t.indexOf('First song') && t.indexOf("This week's birds") < t.indexOf('Where to go'), 'after the header lines, before the spots');
   const h = B.emailHtml(b);
-  assert.match(h, /This week&#39;s birds<\/h3><p[^>]*>Grafton County, 41 checklists, Oct 11–20\. The share of eBird checklists each bird was on\.<\/p>/);
-  assert.match(h, /<b>Bird 0<\/b> <span style="color:#5f6b63">— almost every<\/span> <span style="color:#E8833A;font-size:13px">arriving<\/span>/);
-  assert.ok(!/<b>Bird 4<\/b>[^<]*<\/b> <span[^>]*>— 7 in 10<\/span> <span/.test(h), 'steady gets no word');
+  assert.match(h, /This week&#39;s birds<\/h2>/); assert.match(h, /How many eBird checklists each bird was on\. Grafton County, 41 checklists, Oct 11–20\./);
+  const row = (n) => h.slice(h.indexOf(`>Bird ${n}`), h.indexOf('</tr></table></td>', h.indexOf(`>Bird ${n}`)) + 400);
+  assert.match(row(0), /arriving<\/span>/); assert.match(row(0), /width="90%"/); assert.match(row(0), />almost every</);
+  assert.ok(!h.includes('steady'), 'steady gets no word');
+  assert.ok(!h.includes('art/email/undefined'), 'birds without a drawing get no picture');
+  const drawn = B.emailHtml(B.compose({ place: 'x', date: '2026-10-20', expected: { ...exp, species: [{ name: 'Blue Jay', share: 0.7, trend: 'arriving' }] } }), { site: 'https://day-bird.com/' });
+  assert.match(drawn, /src="https:\/\/day-bird\.com\/art\/email\/blue-jay\.png"/); assert.match(drawn, /On 7 in 10 checklists/);
+  for (const m of [...drawn.matchAll(/art\/email\/[a-z-]+\.png/g)]) assert.ok(existsSync(new URL('../' + m[0], import.meta.url)), m[0]);
+  assert.ok(!/<(ul|ol|li)\b/.test(h), 'no bullet lists');
   assert.equal(B.compose({ place: 'x', date: '2026-10-20' }).expected, null);
   assert.equal(B.compose({ place: 'x', date: '2026-10-20', expected: { window: {}, species: [] } }).expected, null);
   assert.ok(!B.text(B.compose({ place: 'x', date: '2026-10-20' })).includes("This week's birds"));

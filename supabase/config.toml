@@ -10,3 +10,5 @@ verify_jwt = false
 verify_jwt = false
 [functions.send-daily]
 verify_jwt = false
+[functions.morning]
+verify_jwt = false

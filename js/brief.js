@@ -382,48 +382,115 @@
   const modeTitle = (mode) => (mode === 'any' ? 'Tip' : MODES[mode].label);
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  // HTML blocks with inline styles (email clients ignore stylesheets); the site uses its own markup.
-  function emailHtml(b, o = {}) {
-    const color = { go: '#2f6b4f', maybe: '#b8561a', stay: '#a33a2a' }[b.call.grade];
-    const F = "font-family:Arial,Helvetica,sans-serif";
-    const p = (s, extra = '') => `<p style="${F};font-size:15px;margin:0 0 8px;${extra}">${s}</p>`;
-    const h = (s) => `<h3 style="${F};font-size:16px;margin:16px 0 6px">${esc(s)}</h3>`;
-    const li = (s) => `<li style="margin:0 0 6px">${s}</li>`;
-    const a = (href, t) => `<a href="${esc(href)}" style="color:#1F2A37">${esc(t)}</a>`;
-    const spots = b.spots.map((s) => li(`${safeId(s.locId) ? a(`https://ebird.org/hotspot/${s.locId}`, s.name) : esc(s.name)} <span style="color:#5f6b63">— ${s.species} species</span>`)).join('') || li('No recent eBird reports.');
-    const notable = b.notable.map((n) => { const nm = `${n.comName}${n.howMany ? ` ×${n.howMany}` : ''}`; return li(`${safeId(n.subId) ? a(`https://ebird.org/checklist/${n.subId}`, nm) : esc(nm)} <span style="color:#5f6b63">— ${esc(n.locName)}${n.obsDt ? `, ${esc(n.obsDt)}` : ''}</span>`); }).join('') || li('Nothing notable in range.');
-    return `<!doctype html><html><body style="margin:0;background:#f6f3ec">
-<div style="max-width:560px;margin:0 auto;padding:16px;font-family:Georgia,'Times New Roman',serif;color:#1F2A37">
-<div style="background:#fffdf8;border:1px solid #e3ddd0;border-radius:14px;padding:20px">
-<div style="${F};font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#E8833A">Daybird · morning brief</div>
-${o.intro ? p(esc(o.intro), 'margin-top:10px') : ''}
-<div style="font-size:46px;font-weight:700;line-height:1.1;margin:10px 0 2px;color:${color}">${esc(b.call.word)}</div>
-<div style="font-size:20px;margin-bottom:8px">${esc(b.call.headline)}</div>
-${p(esc(b.whyLine), 'font-size:16px')}
-<p style="${F};font-weight:600;font-size:14px;margin:14px 0 2px">${esc(`${b.place} · ${b.dateLabel}, 6–9 AM (${b.whenLabel})`)}</p>
-${b.wxLine ? p(esc(b.wxLine), 'font-size:14px;margin:0 0 4px') : ''}
-${b.wear ? p(`<b>Wear:</b> ${esc(b.wear)}`, 'font-size:14px;margin:0 0 4px') : ''}
-${b.firstSong ? p(`First song around <b>${esc(b.firstSong)}</b>; leave by <b>${esc(b.leaveBy)}</b> to catch sunrise.`, 'font-size:14px') : ''}
-${b.expected && b.expected.species.length ? h("This week's birds") + `<p style="${F};font-size:12px;color:#5f6b63;margin:0 0 6px">${esc(b.expected.line)} The share of eBird checklists each bird was on.</p>` +
-  `<ul style="${F};font-size:15px;padding-left:20px;margin:0">${b.expected.species.map((s) => li(`<b>${esc(s.name)}</b> <span style="color:#5f6b63">— ${esc(shareShort(s.share))}</span>${s.trend && s.trend !== 'steady' ? ` <span style="color:#E8833A;font-size:13px">${esc(s.trend)}</span>` : ''}`)).join('')}</ul>` : ''}
-${b.groupsLine ? h('What to look for') + p(esc(b.groupsLine)) + `<ul style="${F};font-size:14px;padding-left:20px;margin:0">${b.lookFor.map((g) => g.tip ? li(`<b>${esc(g.label)}:</b> ${esc(g.tip)}`) : '').join('')}</ul>` : ''}
-${b.modeTips && b.modeTips.length ? h(modeTitle(b.mode)) + `<ul style="${F};font-size:14px;padding-left:20px;margin:0">${b.modeTips.map((t) => li(esc(t))).join('')}</ul>` : ''}
-${b.soaring ? p(esc(b.soaring.line), 'font-size:14px;margin-top:12px') : ''}
-${b.tomorrow ? p(esc(`Tomorrow looks like ${b.tomorrow.word} (${b.tomorrow.temp}°, wind ${b.tomorrow.wind} mph, rain ${b.tomorrow.rain}%).`), 'font-size:14px') : ''}
-${b.stayIn ? h('Stay-in quiz') + p(esc(b.stayIn.question)) + p(esc(b.stayIn.options.join(' · ')), 'color:#5f6b63;font-size:14px') + p(esc(b.stayIn.feeder), 'font-size:14px') : ''}
-${h('Where to go')}
-<p style="${F};font-size:12px;color:#5f6b63;margin:0 0 6px">Most species reported in the last 3 days, within 25 km.</p>
-<ol style="${F};font-size:15px;padding-left:20px;margin:0">${spots}</ol>
-${h('Notable nearby')}
-<ul style="${F};font-size:15px;padding-left:20px;margin:0">${notable}</ul>
-${p(a('https://dashboard.birdcast.info/', "Check last night's migration on BirdCast"), 'font-size:14px;margin-top:14px')}
-${o.site ? p(a(o.site, 'Open the full brief'), 'font-size:14px;margin-top:6px') : ''}
-${o.note ? p(esc(o.note), 'font-size:13px;color:#a33a2a;margin-top:10px') : ''}
+  // ---------------------------------------------------------------- the HTML email
+  // Tables and inline styles, because mail apps ignore most stylesheets. Pictures are the PNGs in art/email
+  // (scripts/build_email_images.mjs); everything still reads with pictures off.
+  const EMAIL_SITE = 'https://day-bird.com/';
+  const SANS = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
+  const SERIF = "font-family:Georgia,'Times New Roman',serif";
+  const INK = '#1F2A37', MUTED = '#5B6570', AMBER = '#E8833A', LINE = '#E7E1D4';
+  // The birds Daybird has drawn, with one short thing to look for.
+  const EMAIL_BIRDS = {
+    'American Goldfinch': ['american-goldfinch', 'Small, with dark wings and pale wing bars'],
+    'American Robin': ['american-robin', 'Rusty orange breast'],
+    'Black-capped Chickadee': ['black-capped-chickadee', 'Black cap and bib, white cheek'],
+    'Blue Jay': ['blue-jay', 'Pointed crest, and loud'],
+    'Canada Goose': ['canada-goose', 'Black neck, white chin strap'],
+    'Dark-eyed Junco': ['dark-eyed-junco', 'White edges flash on the tail'],
+    'Downy Woodpecker': ['downy-woodpecker', 'Small, with a very short bill'],
+    'Mallard': ['mallard', 'Look for the blue wing patch'],
+    'Northern Cardinal': ['northern-cardinal', 'Crest and a thick orange bill'],
+    'Red-tailed Hawk': ['red-tailed-hawk', 'Big and stocky, often on a roadside pole'],
+    'Song Sparrow': ['song-sparrow', 'Streaks that meet in a dark breast spot'],
+    'White-breasted Nuthatch': ['white-breasted-nuthatch', 'Walks headfirst down the trunk'],
+  };
+  const table = (inner, attrs = '', style = '') => `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" ${attrs} style="border-collapse:separate;${style}">${inner}</table>`;
+  const emailTitle = (s) => `<h2 style="${SERIF};font-size:22px;line-height:1.25;font-weight:700;color:${INK};margin:0 0 4px">${esc(s)}</h2>`;
+  const emailSmall = (s) => `<p style="${SANS};font-size:13px;line-height:1.45;color:${MUTED};margin:0 0 12px">${esc(s)}</p>`;
+  const emailButton = (href, label) => `<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td bgcolor="${INK}" style="background:${INK};border-radius:999px"><a href="${esc(href)}" style="display:inline-block;padding:14px 26px;${SANS};font-size:16px;font-weight:600;color:#ffffff;text-decoration:none">${esc(label)}</a></td></tr></table>`;
+  const section = (inner) => `<tr><td class="pad" style="padding:26px 28px 0">${inner}</td></tr>`;
+
+  // The page around every Daybird email. `o`: { preheader, right, rows (table rows), footerHtml }
+  function emailFrame(o) {
+    return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light only"><title>Daybird</title>
+<style>@media (max-width:480px){.pad{padding-left:20px!important;padding-right:20px!important}.word{font-size:50px!important}.pic{width:92px!important;height:92px!important}}</style></head>
+<body style="margin:0;padding:0;background:#F6F3EC;-webkit-text-size-adjust:100%">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#F6F3EC;font-size:1px;line-height:1px">${esc(o.preheader || '')}${'&#847;&zwnj;&nbsp;'.repeat(40)}</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F6F3EC"><tr><td align="center" style="padding:20px 12px 32px">
+<!--[if mso]><table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+<div style="max-width:600px;margin:0 auto;text-align:left">
+${table(`<tr><td style="padding:0 6px 12px;${SERIF};font-size:24px;font-weight:700;color:${INK}">daybird<span style="color:${AMBER}">.</span></td><td align="right" style="padding:0 6px 12px;${SANS};font-size:13px;color:${MUTED}">${esc(o.right || '')}</td></tr>`)}
+${table(o.rows, 'bgcolor="#FFFFFF"', `background:#FFFFFF;border:1px solid ${LINE};border-radius:20px;overflow:hidden`)}
+${o.footerHtml ? `<p style="${SANS};font-size:12px;line-height:1.6;color:${MUTED};margin:18px 8px 0">${o.footerHtml}</p>` : ''}
 </div>
-${o.footerHtml ? `<p style="${F};font-size:12px;color:#5f6b63;margin:14px 4px 0">${o.footerHtml}</p>` : ''}
-</div></body></html>`;
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr></table></body></html>`;
   }
 
-  root.DAYBIRD_BRIEF = { VERSION, MODES, LEVELS, DIRS, dirName, modeTitle, groupOf, groups, weatherUrl, parseWeather, parseEbird, score, whyTags, whyLine, wearLine, firstSong, leaveBy, bestWindow, soaring, lookFor, groupsLine, stayIn, compose, text, emailHtml, esc, safeId, ampm, addMin,
+  const placeName = (s) => String(s || '').replace(/\s*US-[A-Z]{2}\b.*$/, '').replace(/\s*\(?-?\d{1,3}\.\d{3,},\s*-?\d{1,3}\.\d{3,}\)?/, '').replace(/\s*--\s*/g, ', ').replace(/[\s,-]+$/, '') || String(s || '');
+  const dayOf = (s) => { const m = /^(\d{4}-\d{2}-\d{2})/.exec(String(s || '')); return m ? new Intl.DateTimeFormat('en-US', { timeZone: 'UTC', month: 'short', day: 'numeric' }).format(new Date(`${m[1]}T12:00:00Z`)) : ''; };
+
+  // The morning email: the call, the weather, a few birds with pictures, three places, and one tip. The rest is on the site.
+  function emailHtml(b, o = {}) {
+    const site = o.site || EMAIL_SITE;
+    const img = (name) => `${/^https:/.test(site) ? new URL('/', site).href : EMAIL_SITE}art/email/${name}.png`;
+    const stay = b.call.grade === 'stay';
+    const look = { go: ['#F2A65A', INK], maybe: ['#C3CEDA', INK], stay: [INK, '#F6F3EC'] }[b.call.grade];
+    const a = (href, t) => `<a href="${esc(href)}" style="color:${INK};text-decoration:underline;text-decoration-color:${AMBER}">${esc(t)}</a>`;
+    const rows = [];
+
+    // the call
+    rows.push(`<tr><td class="pad" bgcolor="${look[0]}" style="background:${look[0]};padding:28px 28px 26px">
+${o.intro ? `<p style="${SANS};font-size:14px;line-height:1.4;color:${look[1]};margin:0 0 14px">${esc(o.intro)}</p>` : ''}
+${table(`<tr><td valign="middle"><div class="word" style="${SERIF};font-size:62px;line-height:1;font-weight:700;color:${look[1]}">${esc(b.call.word)}</div><div style="${SERIF};font-size:21px;line-height:1.3;color:${look[1]};margin-top:8px">${esc(b.call.headline)}</div></td><td width="120" align="right" valign="middle"><img class="pic" src="${esc(img(b.call.grade))}" width="120" height="120" alt="" style="display:block;border:0;width:120px;height:120px"></td></tr>`)}
+<p style="${SANS};font-size:16px;line-height:1.5;color:${look[1]};margin:16px 0 0">${esc(b.whyLine)}</p></td></tr>`);
+
+    // the weather, in four boxes
+    if (b.wx) {
+      const cell = (k, v) => `<td width="25%" align="center" style="padding:16px 4px;border-bottom:1px solid ${LINE}"><div style="${SANS};font-size:12px;color:${MUTED}">${k}</div><div style="${SANS};font-size:17px;font-weight:700;color:${INK};margin-top:3px;white-space:nowrap">${esc(v)}</div></td>`;
+      rows.push(`<tr><td>${table(`<tr>${cell('6–9 AM', `${b.wx.temp}°F`)}${cell('Wind', `${b.wx.wind} mph`)}${cell('Rain', `${b.wx.rain}%`)}${b.wx.sunrise ? cell('Sunrise', ampm(b.wx.sunrise)) : ''}</tr>`)}</td></tr>`);
+    }
+    const plan = [];
+    if (b.wear) plan.push(['Wear', b.wear]);
+    if (b.firstSong && !stay) plan.push(['Leave by', `${b.leaveBy} to catch sunrise. First song is around ${b.firstSong}.`]);
+    if (b.tomorrow) plan.push(['Tomorrow', `Looks like ${b.tomorrow.word}: ${b.tomorrow.temp}°, wind ${b.tomorrow.wind} mph, rain ${b.tomorrow.rain}%.`]);
+    if (plan.length) rows.push(section(table(plan.map(([k, v]) => `<tr><td width="84" valign="top" style="${SANS};font-size:14px;line-height:1.5;font-weight:700;color:${INK};padding:0 10px 8px 0">${k}</td><td valign="top" style="${SANS};font-size:15px;line-height:1.5;color:${INK};padding:0 0 8px">${esc(v)}</td></tr>`).join(''))));
+
+    // a stay-in morning opens with the quiz
+    if (b.stayIn) rows.push(section(table(`<tr><td style="padding:18px 20px">${emailTitle('Stay-in quiz')}<p style="${SANS};font-size:16px;line-height:1.5;color:${INK};margin:6px 0 10px">${esc(b.stayIn.question)}</p>${b.stayIn.options.map((x) => `<div style="${SANS};font-size:15px;line-height:1.4;color:${INK};background:#FFFFFF;border-radius:10px;padding:10px 14px;margin:0 0 6px">${esc(x)}</div>`).join('')}<p style="${SANS};font-size:13px;line-height:1.45;color:${MUTED};margin:10px 0 0">${esc(b.stayIn.feeder)} The answer is at the bottom of this email.</p></td></tr>`, 'bgcolor="#F6F3EC"', 'background:#F6F3EC;border-radius:16px')));
+
+    // the birds: up to three with a drawing, then the next few as bars
+    if (b.expected && b.expected.species.length) {
+      const all = b.expected.species;
+      const drawn = all.filter((s) => EMAIL_BIRDS[s.name]).slice(0, 3);
+      const rest = all.filter((s) => !drawn.includes(s)).slice(0, 4);
+      const trend = (s) => (s.trend && s.trend !== 'steady' ? ` <span style="${SANS};font-size:12px;font-weight:700;color:#A34E12;background:#FCE8D6;border-radius:999px;padding:2px 8px;white-space:nowrap">${esc(s.trend)}</span>` : '');
+      const bar = (s) => { const w = Math.max(4, Math.min(100, Math.round(s.share * 100))); return table(`<tr><td width="${w}%" height="6" bgcolor="${AMBER}" style="height:6px;line-height:6px;font-size:0;background:${AMBER};border-radius:3px">&nbsp;</td>${w < 100 ? `<td height="6" style="height:6px;line-height:6px;font-size:0">&nbsp;</td>` : ''}</tr>`, 'bgcolor="#EFE9DC"', 'background:#EFE9DC;border-radius:3px'); };
+      rows.push(section(emailTitle("This week's birds") + emailSmall(`How many eBird checklists each bird was on. ${b.expected.line}`) +
+        (drawn.length ? table(drawn.map((s) => `<tr><td width="84" valign="middle" style="padding:0 16px 12px 0"><img src="${esc(img(EMAIL_BIRDS[s.name][0]))}" width="84" height="84" alt="" style="display:block;border:0;width:84px;height:84px;border-radius:12px"></td><td valign="middle" style="padding:0 0 12px"><div style="${SERIF};font-size:18px;line-height:1.3;font-weight:700;color:${INK}">${esc(s.name)}${trend(s)}</div><div style="${SANS};font-size:14px;line-height:1.45;color:${INK};margin-top:2px">${esc(EMAIL_BIRDS[s.name][1])}</div><div style="${SANS};font-size:13px;line-height:1.45;color:${MUTED};margin-top:2px">${esc(shareWords(s.share).replace(/^on/, 'On'))}</div></td></tr>`).join('')) : '') +
+        (rest.length ? table(rest.map((s) => `<tr><td style="padding:8px 12px 8px 0;border-top:1px solid ${LINE};${SANS};font-size:15px;line-height:1.35;color:${INK}">${esc(s.name)}${trend(s)}</td><td width="56" style="padding:8px 0;border-top:1px solid ${LINE}">${bar(s)}</td><td width="${s.share >= 0.9 ? 84 : 48}" align="right" style="padding:8px 0 8px 8px;border-top:1px solid ${LINE};${SANS};font-size:13px;color:${MUTED};white-space:nowrap">${esc(shareShort(s.share))}</td></tr>`).join('')) : '')));
+    }
+
+    // three places
+    const spots = b.spots.slice(0, 3);
+    rows.push(section(emailTitle('Where to go') + (spots.length ? emailSmall('Most kinds of birds reported in the last 3 days, within 25 km.') +
+      table(spots.map((s, i) => `<tr><td width="34" valign="top" style="padding:0 12px 12px 0"><div style="width:30px;height:30px;line-height:30px;border-radius:15px;background:#FCE8D6;text-align:center;${SANS};font-size:14px;font-weight:700;color:${INK}">${i + 1}</div></td><td valign="top" style="padding:3px 0 12px;${SANS};font-size:16px;line-height:1.4;color:${INK}">${safeId(s.locId) ? a(`https://ebird.org/hotspot/${s.locId}`, placeName(s.name)) : esc(placeName(s.name))}<br><span style="font-size:13px;color:${MUTED}">${esc(s.species)} species</span></td></tr>`).join('')) : emailSmall('No recent eBird reports nearby.'))));
+
+    // rare birds: one line per species
+    const seen = new Set();
+    const rare = b.notable.filter((n) => !seen.has(n.comName) && seen.add(n.comName)).slice(0, 3);
+    if (rare.length) rows.push(section(emailTitle('Unusual birds nearby') + table(rare.map((n) => `<tr><td style="padding:6px 0;${SANS};font-size:16px;line-height:1.4;color:${INK}">${safeId(n.subId) ? a(`https://ebird.org/checklist/${n.subId}`, n.comName) : esc(n.comName)}<br><span style="font-size:13px;color:${MUTED}">${esc([placeName(n.locName), dayOf(n.obsDt)].filter(Boolean).join(', '))}</span></td></tr>`).join(''))));
+
+    // one tip, and the way to everything else
+    const month = Number(String(b.date).slice(5, 7)), migrating = (month >= 3 && month <= 5) || (month >= 8 && month <= 11);
+    const tip = (b.modeTips && b.modeTips[0]) || (b.lookFor.find((g) => g.tip) || {}).tip;
+    const extra = b.soaring && b.soaring.rating !== 'poor' ? b.soaring.line : '';
+    if (tip && !stay) rows.push(section(table(`<tr><td style="padding:16px 20px;${SANS};font-size:15px;line-height:1.5;color:${INK}"><b>One tip.</b> ${esc(tip)}${extra ? `<br><br>${esc(extra)}` : ''}</td></tr>`, 'bgcolor="#F6F3EC"', 'background:#F6F3EC;border-radius:16px')));
+    rows.push(`<tr><td class="pad" style="padding:26px 28px 30px">${emailButton(site, 'Open the full brief')}${migrating ? `<p style="${SANS};font-size:14px;margin:16px 0 0">${a('https://dashboard.birdcast.info/', "Last night's migration on BirdCast")}</p>` : ''}${b.stayIn ? `<p style="${SANS};font-size:14px;line-height:1.45;color:${MUTED};margin:16px 0 0">Quiz answer: ${esc(b.stayIn.answer)}.</p>` : ''}${o.note ? `<p style="${SANS};font-size:13px;line-height:1.45;color:#A33A2A;margin:16px 0 0">${esc(o.note)}</p>` : ''}</td></tr>`);
+
+    return emailFrame({ preheader: b.whyLine, right: `${b.place} · ${b.shortDate}`, rows: rows.join('\n'), footerHtml: o.footerHtml });
+  }
+
+  root.DAYBIRD_BRIEF = { VERSION, MODES, LEVELS, DIRS, dirName, modeTitle, groupOf, groups, weatherUrl, parseWeather, parseEbird, score, whyTags, whyLine, wearLine, firstSong, leaveBy, bestWindow, soaring, lookFor, groupsLine, stayIn, compose, text, emailHtml, emailFrame, emailButton, esc, safeId, ampm, addMin,
     REGIONS, regionFor, tenths, shareShort, shareWords, pct, windowLabel, expectedLine, statusSentence, expectedFor };
 })(typeof globalThis !== 'undefined' ? globalThis : typeof window !== 'undefined' ? window : this);
