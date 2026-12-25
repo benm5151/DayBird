@@ -322,7 +322,7 @@ Tests: `node --test tests/compare-data.test.mjs` (the two data files: groups in 
 - **The morning email runs on the database clock.** GitHub starts scheduled jobs five to ten hours late here, so `migration-12.sql` has Supabase call `send-daily` at 5:40 AM Eastern. `send-daily` refuses calls outside 5 to 9 AM Eastern (`DAILY_FROM_HOUR`, `DAILY_UNTIL_HOUR`).
 - **The daily brief reaches the live site.** A push made by a workflow does not trigger another workflow, so the site had been stuck on October 19's sightings. `brief.yml` now starts the Pages deploy itself, and tries four times overnight.
 - **No made-up birds.** With no forecast there is no call; with no sightings from the last four days, or a place far from Lebanon, the page says so.
-- **Deploying the backend** is the Deploy backend workflow (Actions tab), once the `SUPABASE_ACCESS_TOKEN` repository secret exists. For this launch run it with migrations `10 11 12` and functions `all`.
+- **Deploying the backend** is the Deploy backend workflow (Actions tab), once the `SUPABASE_ACCESS_TOKEN` repository secret exists. For this launch run it with migrations `7 8 9 10 11 12` and functions `all`: on December 25, 2026 the live project had none of those tables, and only bird-id, subscribe, track, send-brief and send-daily were deployed (so no unsubscribe link worked).
 - Link previews and icons: `scripts/build_share_images.mjs`. Checks: `tests/launch.ui.mjs`.
 
 ## Still faked

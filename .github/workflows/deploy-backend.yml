@@ -9,7 +9,7 @@ on:
         description: "Functions to deploy, space separated, or all"
         default: "all"
       migrations:
-        description: "Migration numbers to run first, space separated (for example: 10 11 12), or none"
+        description: "Migration numbers to run first, space separated (for example: 7 8 9 10 11 12), or none"
         default: "none"
 permissions:
   contents: read
