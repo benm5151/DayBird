@@ -2893,5 +2893,137 @@
   "sp": [
    "brdowl"
   ]
+ },
+ "S419672004": {
+  "d": "2026-12-25",
+  "loc": "L75139470",
+  "name": "West Lebanon—Rock Ridge (private)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rethaw",
+   "amecro",
+   "bkcchi",
+   "amerob",
+   "slcjun"
+  ]
+ },
+ "S419669041": {
+  "d": "2026-12-25",
+  "loc": "L25632606",
+  "name": "Backyard, 2 Aldrich Ave, West Lebanon",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "houfin",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419693847": {
+  "d": "2026-12-25",
+  "loc": "L39565258",
+  "name": "Greensboro Ridge Natural Preserve, Hanover",
+  "complete": false,
+  "sp": [
+   "amecro",
+   "comrav",
+   "carwre",
+   "normoc",
+   "amerob",
+   "redpol1",
+   "daejun"
+  ]
+ },
+ "S419632862": {
+  "d": "2026-12-25",
+  "loc": "L80933789",
+  "name": "41 Elm St, Lebanon US-NH 43.64085, -72.24747",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "whbnut"
+  ]
+ },
+ "S419605656": {
+  "d": "2026-12-25",
+  "loc": "L24963014",
+  "name": "White Mountain National Forest, Waterville Valley US-NH 43.94762, -71.50799",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419680930": {
+  "d": "2026-12-25",
+  "loc": "L11876172",
+  "name": "Upper Baker Pond, Orford",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "brncre",
+   "slcjun"
+  ]
+ },
+ "S419620042": {
+  "d": "2026-12-25",
+  "loc": "L871930",
+  "name": "Quincy Bog, Rumney",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "baleag",
+   "haiwoo",
+   "blujay",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "amerob",
+   "slcjun"
+  ]
+ },
+ "S419569051": {
+  "d": "2026-12-25",
+  "loc": "L25632606",
+  "name": "Backyard, 2 Aldrich Ave, West Lebanon",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "bkcchi",
+   "amegfi",
+   "amtspa",
+   "daejun"
+  ]
+ },
+ "S419681207": {
+  "d": "2026-12-24",
+  "loc": "L11876172",
+  "name": "Upper Baker Pond, Orford",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "slcjun",
+   "norcar"
+  ]
  }
 }

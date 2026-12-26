@@ -2785,5 +2785,336 @@
    "slcjun",
    "norcar"
   ]
+ },
+ "S419713210": {
+  "d": "2026-12-25",
+  "loc": "L80947287",
+  "name": "435 Woodstock Rd, Woodstock US-VT (43.6272,-72.5073)",
+  "complete": false,
+  "sp": [
+   "cedwax"
+  ]
+ },
+ "S419647650": {
+  "d": "2026-12-25",
+  "loc": "L80936182",
+  "name": "Okemo Mountain Resort, Ludlow US-VT (43.4038,-72.7073)",
+  "complete": false,
+  "sp": [
+   "mallar3"
+  ]
+ },
+ "S419647649": {
+  "d": "2026-12-25",
+  "loc": "L80936182",
+  "name": "Okemo Mountain Resort, Ludlow US-VT (43.4038,-72.7073)",
+  "complete": false,
+  "sp": [
+   "mallar3"
+  ]
+ },
+ "S419647074": {
+  "d": "2026-12-25",
+  "loc": "L7431713",
+  "name": "Holzbergers field",
+  "complete": false,
+  "sp": [
+   "snobun"
+  ]
+ },
+ "S419647071": {
+  "d": "2026-12-25",
+  "loc": "L7431713",
+  "name": "Holzbergers field",
+  "complete": false,
+  "sp": [
+   "snobun"
+  ]
+ },
+ "S419639891": {
+  "d": "2026-12-25",
+  "loc": "L165371",
+  "name": "White River Junction (village)",
+  "complete": false,
+  "sp": [
+   "rethaw"
+  ]
+ },
+ "S419641336": {
+  "d": "2026-12-25",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "commer",
+   "rocpig1",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "normoc",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S419641333": {
+  "d": "2026-12-25",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "commer",
+   "rocpig1",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "normoc",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S419622685": {
+  "d": "2026-12-25",
+  "loc": "L9285957",
+  "name": "Quechee Green Park",
+  "complete": false,
+  "sp": [
+   "amtspa"
+  ]
+ },
+ "S419699522": {
+  "d": "2026-12-25",
+  "loc": "L57377545",
+  "name": "Wilder Yard",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "amerob",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S419657633": {
+  "d": "2026-12-25",
+  "loc": "L55610195",
+  "name": "825 Wild Apple Rd, South Pomfret US-VT 43.68934, -72.56407",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "comrav",
+   "bkcchi",
+   "easblu",
+   "daejun"
+  ]
+ },
+ "S419612188": {
+  "d": "2026-12-25",
+  "loc": "L80930349",
+  "name": "24 Hartness Ave, Springfield US-VT 43.29485, -72.47260",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "tuftit",
+   "whbnut"
+  ]
+ },
+ "S419606156": {
+  "d": "2026-12-25",
+  "loc": "L14872818",
+  "name": "Lily Pond, White River Junction",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "whbnut"
+  ]
+ },
+ "S419604087": {
+  "d": "2026-12-25",
+  "loc": "L165371",
+  "name": "White River Junction (village)",
+  "complete": true,
+  "sp": [
+   "pilwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "carwre",
+   "amerob",
+   "cedwax",
+   "houspa",
+   "daejun",
+   "tenwar",
+   "norcar"
+  ]
+ },
+ "S419596868": {
+  "d": "2026-12-25",
+  "loc": "L40127467",
+  "name": "George Ratcliffe Park, White River Junction US-VT (43.6431,-72.3159)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "norfli",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "carwre",
+   "amerob",
+   "cedwax",
+   "amegfi",
+   "norcar"
+  ]
+ },
+ "S419591434": {
+  "d": "2026-12-25",
+  "loc": "L165371",
+  "name": "White River Junction (village)",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "carwre",
+   "normoc",
+   "amerob",
+   "cedwax",
+   "houspa",
+   "houfin"
+  ]
+ },
+ "S419587297": {
+  "d": "2026-12-25",
+  "loc": "L39642583",
+  "name": "117 Wentworth Way, White River Junction US-VT 43.64532, -72.32504",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "amecro",
+   "bkcchi",
+   "norcar"
+  ]
+ },
+ "S419620017": {
+  "d": "2026-12-25",
+  "loc": "L752029",
+  "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "comgol",
+   "hoomer",
+   "commer",
+   "rebwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "amerob",
+   "amtspa",
+   "daejun",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S419595230": {
+  "d": "2026-12-25",
+  "loc": "L7046027",
+  "name": "Weston Heights/Kennedy Drive Neighborhood, Windsor, Vermont, US (43.443, -72.399",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "moudov",
+   "dowwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "amerob",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S419707963": {
+  "d": "2026-12-25",
+  "loc": "L8308321",
+  "name": "1 Richmond Farm",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "daejun"
+  ]
+ },
+ "S419708682": {
+  "d": "2026-12-25",
+  "loc": "L3577866",
+  "name": "610 Lakota",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "daejun"
+  ]
+ },
+ "S419588718": {
+  "d": "2026-12-25",
+  "loc": "L297975",
+  "name": "230 Elm St, Norwich",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "pingro",
+   "houfin",
+   "norcar"
+  ]
  }
 }

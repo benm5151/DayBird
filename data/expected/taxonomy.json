@@ -350,5 +350,61 @@
  "chispa": {
   "name": "Chipping Sparrow",
   "category": "species"
+ },
+ "snobun": {
+  "name": "Snow Bunting",
+  "category": "species"
+ },
+ "tenwar": {
+  "name": "Tennessee Warbler",
+  "category": "species"
+ },
+ "norpin": {
+  "name": "Northern Pintail",
+  "category": "species"
+ },
+ "lessca": {
+  "name": "Lesser Scaup",
+  "category": "species"
+ },
+ "comeid": {
+  "name": "Common Eider",
+  "category": "species"
+ },
+ "ribgul": {
+  "name": "Ring-billed Gull",
+  "category": "species"
+ },
+ "rengre": {
+  "name": "Red-necked Grebe",
+  "category": "species"
+ },
+ "shshaw": {
+  "name": "Sharp-shinned Hawk",
+  "category": "species"
+ },
+ "y00612": {
+  "name": "Sharp-shinned/Cooper's Hawk",
+  "category": "slash"
+ },
+ "y00322": {
+  "name": "Downy/Hairy Woodpecker",
+  "category": "slash"
+ },
+ "merlin": {
+  "name": "Merlin",
+  "category": "species"
+ },
+ "amepip": {
+  "name": "American Pipit",
+  "category": "species"
+ },
+ "whcspa": {
+  "name": "White-crowned Sparrow",
+  "category": "species"
+ },
+ "swaspa": {
+  "name": "Swamp Sparrow",
+  "category": "species"
  }
 }
