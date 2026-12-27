@@ -1,13 +1,15 @@
 {
- "generated": "2026-12-26T11:02:14.624Z",
- "date": "2026-12-26",
- "word": "MAYBE",
- "grade": "maybe",
- "score": 60,
- "headline": "Worth a look.",
- "why": [],
- "whyLine": "A 9 mph breeze and dry at sunrise, 33°. Pick the closest spot and give it an hour.",
- "wear": "33° at sunrise: winter coat, gloves and a hat, a thermos, binoculars optional.",
+ "generated": "2026-12-27T11:13:20.023Z",
+ "date": "2026-12-27",
+ "word": "GO",
+ "grade": "go",
+ "score": 75,
+ "headline": "Get out there.",
+ "why": [
+  "calm winds"
+ ],
+ "whyLine": "Calm and dry at sunrise, 32°. Worth getting out.",
+ "wear": "32° at sunrise: winter coat, gloves and a hat, a thermos, binoculars optional.",
  "firstSong": "6:41 AM",
  "leaveBy": "7:06 AM",
  "lookFor": [
@@ -15,17 +17,17 @@
    "key": "feeder birds",
    "count": 11,
    "species": [
-    "Cedar Waxwing",
+    "Northern Cardinal",
     "Mourning Dove",
     "Black-capped Chickadee",
+    "Rock Pigeon",
     "Blue Jay",
     "Tufted Titmouse",
     "White-breasted Nuthatch",
-    "Northern Cardinal",
+    "Red-breasted Nuthatch",
     "Carolina Wren",
-    "Northern Mockingbird",
-    "Rock Pigeon",
-    "Red-breasted Nuthatch"
+    "Cedar Waxwing",
+    "Northern Mockingbird"
    ],
    "label": "feeder birds",
    "tip": "Chickadees, titmice and nuthatches lead the mixed flocks. Follow the chickadees."
@@ -34,13 +36,13 @@
    "key": "waterfowl",
    "count": 7,
    "species": [
+    "Common Loon",
+    "Canada Goose",
+    "Hooded Merganser",
+    "Common Merganser",
     "Mallard",
     "American Black Duck",
-    "Common Merganser",
-    "Canada Goose",
-    "Common Goldeneye",
-    "Hooded Merganser",
-    "Gadwall"
+    "Common Goldeneye"
    ],
    "label": "waterfowl",
    "tip": "Scan the water from one spot for a few minutes. Ducks come in groups; count the different kinds."
@@ -49,12 +51,12 @@
    "key": "sparrows",
    "count": 6,
    "species": [
+    "Song Sparrow",
     "Dark-eyed Junco",
     "American Tree Sparrow",
     "Snow Bunting",
     "White-throated Sparrow",
-    "House Sparrow",
-    "Song Sparrow"
+    "House Sparrow"
    ],
    "label": "sparrows",
    "tip": "Little brown birds in the weeds and at the feeder. Look for stripes on the head."
@@ -62,48 +64,36 @@
  ],
  "groupsLine": "Most likely: feeder birds (11 kinds reported), waterfowl (7 kinds reported), sparrows (6 kinds reported).",
  "soaring": {
-  "rating": "fair",
+  "rating": "poor",
   "why": [
    "overcast",
-   "a 10° warm-up",
-   "a light breeze"
+   "a 13° warm-up",
+   "dead calm"
   ],
-  "line": "Fair soaring day for hawks: overcast, a 10° warm-up, a light breeze. Thermals build late morning, so 10 AM to 2 PM beats dawn for hawks."
+  "line": "Poor soaring day for hawks: overcast, a 13° warm-up, dead calm."
  },
- "tomorrow": {
-  "score": 75,
-  "grade": "go",
-  "word": "GO",
-  "headline": "Get out there.",
-  "why": [
-   "calm",
-   "dry"
-  ],
-  "temp": 35,
-  "wind": 3,
-  "rain": 1
- },
+ "tomorrow": null,
  "wx": {
-  "temp": 33,
-  "wind": 9,
-  "windDir": 234,
+  "temp": 32,
+  "wind": 5,
+  "windDir": 100,
   "rain": 0,
-  "cloud": 0,
+  "cloud": 57,
   "cloudMid": 100,
-  "windMid": 9,
-  "high": 43,
-  "low": 32,
+  "windMid": 1,
+  "high": 45,
+  "low": 31,
   "sunrise": "07:21",
-  "sunset": "16:17",
-  "date": "2026-12-26"
+  "sunset": "16:18",
+  "date": "2026-12-27"
  },
  "spots": [
   {
-   "name": "Backyard, 2 Aldrich Ave, West Lebanon",
-   "locId": "L25632606",
-   "lat": 43.64204,
-   "lng": -72.307644,
-   "species": 9
+   "name": "Britton Ln, Lyme",
+   "locId": "L23931274",
+   "lat": 43.819069,
+   "lng": -72.156404,
+   "species": 10
   },
   {
    "name": "West Lebanon—Rock Ridge (private)",
@@ -113,25 +103,25 @@
    "species": 6
   },
   {
-   "name": "Wilder Dam--boat ramp",
-   "locId": "L687022",
-   "lat": 43.6744694,
-   "lng": -72.3030036,
-   "species": 6
-  },
-  {
    "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
    "locId": "L752029",
    "lat": 43.4844036,
    "lng": -72.393348,
-   "species": 6
+   "species": 5
   },
   {
-   "name": "Greensboro Ridge Natural Preserve, Hanover",
-   "locId": "L39565258",
-   "lat": 43.6959439,
-   "lng": -72.2588712,
+   "name": "Wilder Dam--boat ramp",
+   "locId": "L687022",
+   "lat": 43.6744694,
+   "lng": -72.3030036,
    "species": 4
+  },
+  {
+   "name": "Lily Pond, White River Junction",
+   "locId": "L14872818",
+   "lat": 43.6451551,
+   "lng": -72.3235486,
+   "species": 2
   }
  ],
  "notable": [
@@ -144,60 +134,50 @@
    "locId": "L165371",
    "lat": 43.6463706,
    "lng": -72.3266215
-  },
-  {
-   "comName": "Yellow-bellied Sapsucker",
-   "howMany": 1,
-   "locName": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
-   "obsDt": "2026-12-23 14:13",
-   "subId": "S419167860",
-   "locId": "L47800014",
-   "lat": 43.517208,
-   "lng": -72.401711
   }
  ],
  "recent": [
-  "Cedar Waxwing",
+  "Song Sparrow",
+  "Northern Cardinal",
   "Mourning Dove",
   "Red-tailed Hawk",
   "American Crow",
   "Black-capped Chickadee",
+  "Eastern Bluebird",
   "American Robin",
+  "Common Loon",
+  "Common Raven",
+  "Rock Pigeon",
   "Dark-eyed Junco",
-  "Downy Woodpecker",
-  "Hairy Woodpecker",
   "Blue Jay",
   "Tufted Titmouse",
   "White-breasted Nuthatch",
+  "Red-breasted Nuthatch",
+  "Carolina Wren",
+  "Cedar Waxwing",
   "House Finch",
+  "Red Crossbill",
   "American Goldfinch",
   "American Tree Sparrow",
-  "Northern Cardinal",
+  "Canada Goose",
+  "Hooded Merganser",
+  "Common Merganser",
+  "Red-winged Blackbird",
+  "Red-bellied Woodpecker",
+  "Downy Woodpecker",
+  "Hairy Woodpecker",
   "Snow Bunting",
-  "Common Raven",
-  "Carolina Wren",
   "Northern Mockingbird",
   "Redpoll",
   "Mallard",
   "American Black Duck",
-  "Common Merganser",
-  "Rock Pigeon",
   "Pileated Woodpecker",
   "White-throated Sparrow",
   "House Sparrow",
   "Northern Flicker",
-  "Canada Goose",
   "Common Goldeneye",
-  "Hooded Merganser",
-  "Red-bellied Woodpecker",
-  "Song Sparrow",
-  "Eastern Bluebird",
-  "Red-breasted Nuthatch",
   "Pine Grosbeak",
-  "Bald Eagle",
-  "European Starling",
-  "Gadwall",
-  "American Herring Gull"
+  "Bald Eagle"
  ],
  "recentCount": 41,
  "errors": [],

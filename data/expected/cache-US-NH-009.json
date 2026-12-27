@@ -3025,5 +3025,257 @@
    "slcjun",
    "norcar"
   ]
+ },
+ "S419984152": {
+  "d": "2026-12-26",
+  "loc": "L75139470",
+  "name": "West Lebanon—Rock Ridge (private)",
+  "complete": true,
+  "sp": []
+ },
+ "S419984129": {
+  "d": "2026-12-26",
+  "loc": "L75139470",
+  "name": "West Lebanon—Rock Ridge (private)",
+  "complete": true,
+  "sp": []
+ },
+ "S420031784": {
+  "d": "2026-12-26",
+  "loc": "L81003386",
+  "name": "Paradise Road, Woodstock, New Hampshire, US (44.036, -71.694)",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "daejun"
+  ]
+ },
+ "S419955711": {
+  "d": "2026-12-26",
+  "loc": "L75139470",
+  "name": "West Lebanon—Rock Ridge (private)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rethaw",
+   "amecro",
+   "bkcchi",
+   "easblu",
+   "amerob",
+   "norcar"
+  ]
+ },
+ "S419926425": {
+  "d": "2026-12-26",
+  "loc": "L249182",
+  "name": "Mascoma Lake--Main St. Causeway, Enfield",
+  "complete": false,
+  "sp": [
+   "comloo"
+  ]
+ },
+ "S419914391": {
+  "d": "2026-12-26",
+  "loc": "L31566357",
+  "name": "Alexandria Backyard",
+  "complete": true,
+  "sp": [
+   "bkcchi"
+  ]
+ },
+ "S419869468": {
+  "d": "2026-12-26",
+  "loc": "L9042250",
+  "name": "Warren - East Haverhill Railroad Grade Trail, to first pond",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "comrav",
+   "eursta"
+  ]
+ },
+ "S419978386": {
+  "d": "2026-12-26",
+  "loc": "L73593980",
+  "name": "Lebanon High School",
+  "complete": false,
+  "sp": [
+   "amecro",
+   "comrav"
+  ]
+ },
+ "S419884369": {
+  "d": "2026-12-26",
+  "loc": "L5620644",
+  "name": "Lake Tarleton State Park, near outlet",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "amegfi"
+  ]
+ },
+ "S419832298": {
+  "d": "2026-12-26",
+  "loc": "L27669902",
+  "name": "8 Mountain Sun Way, Waterville Valley US-NH 43.94761, -71.50800",
+  "complete": false,
+  "sp": [
+   "amegfi"
+  ]
+ },
+ "S419905757": {
+  "d": "2026-12-26",
+  "loc": "L23931274",
+  "name": "Britton Ln, Lyme",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "carwre",
+   "easblu",
+   "cedwax",
+   "houfin",
+   "redcro",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419827109": {
+  "d": "2026-12-26",
+  "loc": "L13882048",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22442, -71.82507",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut",
+   "amegfi"
+  ]
+ },
+ "S419822886": {
+  "d": "2026-12-26",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "easblu",
+   "amerob",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419822885": {
+  "d": "2026-12-26",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "easblu",
+   "amerob",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419819142": {
+  "d": "2026-12-26",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419932202": {
+  "d": "2026-12-26",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S419807569": {
+  "d": "2026-12-25",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419932281": {
+  "d": "2026-12-25",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S419932347": {
+  "d": "2026-12-24",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "whbnut"
+  ]
  }
 }

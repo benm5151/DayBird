@@ -3116,5 +3116,190 @@
    "houfin",
    "norcar"
   ]
+ },
+ "S419974904": {
+  "d": "2026-12-26",
+  "loc": "L14872818",
+  "name": "Lily Pond, White River Junction",
+  "complete": true,
+  "sp": [
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S420035666": {
+  "d": "2026-12-26",
+  "loc": "L165634",
+  "name": "Wilder Picnic Area, Connecticut River",
+  "complete": false,
+  "sp": [
+   "bkcchi"
+  ]
+ },
+ "S419872914": {
+  "d": "2026-12-26",
+  "loc": "L7046027",
+  "name": "Weston Heights/Kennedy Drive Neighborhood, Windsor, Vermont, US (43.443, -72.399",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "daejun"
+  ]
+ },
+ "S419973770": {
+  "d": "2026-12-26",
+  "loc": "L3553748",
+  "name": "Campbell Flats Road",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "daejun"
+  ]
+ },
+ "S419837120": {
+  "d": "2026-12-26",
+  "loc": "L752029",
+  "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "hoomer",
+   "commer",
+   "amecro",
+   "amtspa",
+   "rewbla"
+  ]
+ },
+ "S419820864": {
+  "d": "2026-12-26",
+  "loc": "L39642583",
+  "name": "117 Wentworth Way, White River Junction US-VT 43.64532, -72.32504",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "comrav",
+   "tuftit",
+   "whbnut",
+   "norcar"
+  ]
+ },
+ "S419834155": {
+  "d": "2026-12-26",
+  "loc": "L17454648",
+  "name": "163 Clay Hill Rd, Hartland US-VT (43.5938,-72.3811)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "amerob",
+   "cedwax",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419838468": {
+  "d": "2026-12-26",
+  "loc": "L44429363",
+  "name": "47 Huntley Street, Norwich, Vermont, US (43.719, -72.314)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "whbnut",
+   "carwre",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419910316": {
+  "d": "2026-12-26",
+  "loc": "L297975",
+  "name": "230 Elm St, Norwich",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "houfin",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S420008746": {
+  "d": "2026-12-26",
+  "loc": "L8308321",
+  "name": "1 Richmond Farm",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420010439": {
+  "d": "2026-12-26",
+  "loc": "L3577866",
+  "name": "610 Lakota",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S419971727": {
+  "d": "2026-12-25",
+  "loc": "L801017",
+  "name": "Elm St, Norwich",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "daejun",
+   "whtspa"
+  ]
+ },
+ "S419999886": {
+  "d": "2026-12-25",
+  "loc": "L4172336",
+  "name": "US Rt. 5 - Ledyard Bridge to E. Thetford",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "blujay",
+   "amecro"
+  ]
  }
 }

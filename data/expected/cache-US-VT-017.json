@@ -51,19 +51,6 @@
    "whtspa"
   ]
  },
- "S413796585": {
-  "d": "2026-11-28",
-  "loc": "L752011",
-  "name": "Lake Fairlee - Thetford (457 acres)",
-  "complete": true,
-  "sp": [
-   "mallar3",
-   "ambduc",
-   "hoomer",
-   "amecro",
-   "amerob"
-  ]
- },
  "S419650137": {
   "d": "2026-12-25",
   "loc": "L14158934",
@@ -1497,123 +1484,136 @@
    "norcar"
   ]
  },
- "S413784798": {
-  "d": "2026-11-28",
-  "loc": "L752023",
-  "name": "Lake Morey - Fairlee (547 acres)",
-  "complete": false,
-  "sp": [
-   "comloo"
-  ]
- },
- "S413826255": {
-  "d": "2026-11-28",
-  "loc": "L752023",
-  "name": "Lake Morey - Fairlee (547 acres)",
+ "S419942991": {
+  "d": "2026-12-26",
+  "loc": "L10013713",
+  "name": "Wright's Mountain Trails",
   "complete": true,
   "sp": [
-   "comloo",
-   "rebwoo",
-   "blujay",
-   "amecro",
+   "comrav",
+   "bkcchi",
+   "rebnut"
+  ]
+ },
+ "S419915640": {
+  "d": "2026-12-26",
+  "loc": "L80982664",
+  "name": "1415 Waits River Rd, Bradford US-VT 43.98464, -72.13807",
+  "complete": false,
+  "sp": [
+   "rethaw"
+  ]
+ },
+ "S419899563": {
+  "d": "2026-12-26",
+  "loc": "L17064349",
+  "name": "Oxbow Drive, Bradford, Vermont",
+  "complete": false,
+  "sp": [
+   "normoc"
+  ]
+ },
+ "S419850118": {
+  "d": "2026-12-26",
+  "loc": "L80971712",
+  "name": "I-91 N, Newbury US-VT 44.07404, -72.11090",
+  "complete": false,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S420031091": {
+  "d": "2026-12-26",
+  "loc": "L81003222",
+  "name": "Tucker Mountain Town Forest",
+  "complete": true,
+  "sp": [
    "comrav",
    "bkcchi",
    "whbnut",
-   "rebnut",
-   "eursta",
-   "amerob",
-   "cedwax",
-   "houspa",
-   "daejun",
-   "norcar"
+   "rebnut"
   ]
  },
- "S413796684": {
-  "d": "2026-11-28",
-  "loc": "L3640389",
-  "name": "Bailey's Eddy, Newbury",
+ "S419899531": {
+  "d": "2026-12-26",
+  "loc": "L13261958",
+  "name": "Newbury Crossing",
   "complete": true,
   "sp": [
    "moudov",
-   "belkin1",
+   "amecro",
+   "comrav",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "sonspa"
+  ]
+ },
+ "S419899443": {
+  "d": "2026-12-26",
+  "loc": "L18315064",
+  "name": "Hyde Meadow",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "baleag",
+   "rethaw",
+   "rebwoo",
+   "haiwoo",
    "blujay",
    "amecro",
    "comrav",
    "bkcchi",
-   "easblu",
-   "sonspa",
-   "norcar"
+   "carwre"
   ]
  },
- "S413796995": {
-  "d": "2026-11-28",
-  "loc": "L41203690",
-  "name": "Montebello Road, Newbury, Vermont, US (44.084, -72.046)",
-  "complete": true,
-  "sp": [
-   "cangoo",
-   "mallar3",
-   "ambduc",
-   "norpin",
-   "rocpig1",
-   "blujay",
-   "amecro",
-   "comrav",
-   "houspa",
-   "amegfi",
-   "amtspa",
-   "daejun",
-   "whtspa",
-   "sonspa"
-  ]
- },
- "S413768149": {
-  "d": "2026-11-28",
+ "S419899283": {
+  "d": "2026-12-26",
   "loc": "L752023",
   "name": "Lake Morey - Fairlee (547 acres)",
   "complete": true,
   "sp": [
    "hoomer",
-   "moudov",
    "comloo",
-   "haiwoo",
-   "blujay",
    "amecro",
-   "bkcchi",
-   "ruckin",
-   "whbnut",
-   "rebnut",
-   "daejun"
+   "comrav",
+   "amerob"
   ]
  },
- "S413796780": {
-  "d": "2026-11-28",
-  "loc": "L752023",
-  "name": "Lake Morey - Fairlee (547 acres)",
+ "S420024421": {
+  "d": "2026-12-25",
+  "loc": "L7575216",
+  "name": "Cookeville Center",
   "complete": true,
   "sp": [
-   "mallar3",
-   "rebmer",
-   "comloo",
-   "baleag",
-   "blujay",
-   "amecro",
-   "bkcchi",
-   "cedwax",
-   "daejun"
-  ]
- },
- "S413677799": {
-  "d": "2026-11-28",
-  "loc": "L80106327",
-  "name": "338 Bobbinshop Road, Chelsea, Vermont, US (44.024, -72.503)",
-  "complete": false,
-  "sp": [
-   "y00322",
+   "moudov",
+   "dowwoo",
+   "haiwoo",
    "amecro",
    "comrav",
    "bkcchi",
-   "rebnut"
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amegfi",
+   "norcar"
+  ]
+ },
+ "S420024107": {
+  "d": "2026-12-23",
+  "loc": "L7575216",
+  "name": "Cookeville Center",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amegfi",
+   "daejun"
   ]
  }
 }
