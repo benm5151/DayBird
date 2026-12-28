@@ -406,5 +406,25 @@
  "swaspa": {
   "name": "Swamp Sparrow",
   "category": "species"
+ },
+ "woodpe1": {
+  "name": "woodpecker sp.",
+  "category": "spuh"
+ },
+ "perfal": {
+  "name": "Peregrine Falcon",
+  "category": "species"
+ },
+ "grycat": {
+  "name": "Gray Catbird",
+  "category": "species"
+ },
+ "goleag": {
+  "name": "Golden Eagle",
+  "category": "species"
+ },
+ "comgra": {
+  "name": "Common Grackle",
+  "category": "species"
  }
 }

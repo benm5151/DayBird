@@ -3277,5 +3277,763 @@
    "bkcchi",
    "whbnut"
   ]
+ },
+ "S420414051": {
+  "d": "2026-12-27",
+  "loc": "L42815641",
+  "name": "West Lebanon cemetery",
+  "complete": true,
+  "sp": []
+ },
+ "S420329397": {
+  "d": "2026-12-27",
+  "loc": "L10413376",
+  "name": "Mountain Lakes, Haverhill",
+  "complete": false,
+  "sp": [
+   "brdowl"
+  ]
+ },
+ "S420310055": {
+  "d": "2026-12-27",
+  "loc": "L81053546",
+  "name": "03264, Plymouth US-NH (43.7790,-71.7431)",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "amerob"
+  ]
+ },
+ "S420315645": {
+  "d": "2026-12-27",
+  "loc": "L1869469",
+  "name": "Lebanon Airport",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "haiwoo2",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "rebnut",
+   "normoc",
+   "amtspa",
+   "slcjun"
+  ]
+ },
+ "S420292730": {
+  "d": "2026-12-27",
+  "loc": "L31566357",
+  "name": "Alexandria Backyard",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "bkcchi",
+   "grycat"
+  ]
+ },
+ "S420305966": {
+  "d": "2026-12-27",
+  "loc": "L871930",
+  "name": "Quincy Bog, Rumney",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "blujay",
+   "comrav",
+   "tuftit",
+   "whbnut",
+   "rebnut"
+  ]
+ },
+ "S420280906": {
+  "d": "2026-12-27",
+  "loc": "L57216329",
+  "name": "Berry Road and Gordon Hill Rd",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "rebwoo",
+   "blujay",
+   "bkcchi"
+  ]
+ },
+ "S420288395": {
+  "d": "2026-12-27",
+  "loc": "L779633",
+  "name": "Bedell Bridge State Historic Site, Haverhill",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amerob",
+   "amegfi",
+   "whtspa",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S420265315": {
+  "d": "2026-12-27",
+  "loc": "L81043676",
+  "name": "11 Buckland Ave, Plymouth US-NH 43.76024, -71.69694",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "easblu",
+   "cedwax",
+   "houfin",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S420274139": {
+  "d": "2026-12-27",
+  "loc": "L7671965",
+  "name": "Lower Baker Pond, Orford/Wentworth",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "tuftit"
+  ]
+ },
+ "S420274140": {
+  "d": "2026-12-27",
+  "loc": "L7671965",
+  "name": "Lower Baker Pond, Orford/Wentworth",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "tuftit"
+  ]
+ },
+ "S420363466": {
+  "d": "2026-12-27",
+  "loc": "L19631540",
+  "name": "White Mt. NF--Lincoln Woods Trail, Lincoln",
+  "complete": false,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "bkcchi"
+  ]
+ },
+ "S420279083": {
+  "d": "2026-12-27",
+  "loc": "L81048320",
+  "name": "1280 Cape Moonshine Road, Piermont, New Hampshire, US (43.944, -71.968)",
+  "complete": true,
+  "sp": [
+   "rufgro",
+   "moudov",
+   "blujay",
+   "bkcchi",
+   "evegro",
+   "pinsis"
+  ]
+ },
+ "S420279084": {
+  "d": "2026-12-27",
+  "loc": "L81048320",
+  "name": "1280 Cape Moonshine Road, Piermont, New Hampshire, US (43.944, -71.968)",
+  "complete": true,
+  "sp": [
+   "rufgro",
+   "moudov",
+   "blujay",
+   "bkcchi",
+   "evegro",
+   "pinsis"
+  ]
+ },
+ "S420277979": {
+  "d": "2026-12-27",
+  "loc": "L81048269",
+  "name": "661 Cape Moonshine Road, Piermont, New Hampshire, US (43.952, -71.964)",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut"
+  ]
+ },
+ "S420277983": {
+  "d": "2026-12-27",
+  "loc": "L81048269",
+  "name": "661 Cape Moonshine Road, Piermont, New Hampshire, US (43.952, -71.964)",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut"
+  ]
+ },
+ "S420236974": {
+  "d": "2026-12-27",
+  "loc": "L608200",
+  "name": "Moore Reservoir, Littleton",
+  "complete": true,
+  "sp": [
+   "comloo",
+   "amecro"
+  ]
+ },
+ "S420275651": {
+  "d": "2026-12-27",
+  "loc": "L2252885",
+  "name": "Lake Armington/Lake Tarleton Access Areas, Piermont",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "rebnut",
+   "brncre",
+   "whwcro"
+  ]
+ },
+ "S420275652": {
+  "d": "2026-12-27",
+  "loc": "L2252885",
+  "name": "Lake Armington/Lake Tarleton Access Areas, Piermont",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "rebnut",
+   "brncre",
+   "whwcro"
+  ]
+ },
+ "S420214277": {
+  "d": "2026-12-27",
+  "loc": "L81035128",
+  "name": "37–99 Barnet Rd, Monroe US-NH (44.2867,-72.0563)",
+  "complete": false,
+  "sp": [
+   "hoomer",
+   "commer",
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S420210310": {
+  "d": "2026-12-27",
+  "loc": "L81034530",
+  "name": "1001–1037 Littleton Rd, Monroe US-NH 44.28573, -72.05239",
+  "complete": false,
+  "sp": [
+   "rethaw"
+  ]
+ },
+ "S420275488": {
+  "d": "2026-12-27",
+  "loc": "L2252885",
+  "name": "Lake Armington/Lake Tarleton Access Areas, Piermont",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "pinsis",
+   "amegfi"
+  ]
+ },
+ "S420275490": {
+  "d": "2026-12-27",
+  "loc": "L2252885",
+  "name": "Lake Armington/Lake Tarleton Access Areas, Piermont",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "pinsis",
+   "amegfi"
+  ]
+ },
+ "S420275347": {
+  "d": "2026-12-27",
+  "loc": "L2252885",
+  "name": "Lake Armington/Lake Tarleton Access Areas, Piermont",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "pilwoo",
+   "amecro",
+   "bkcchi",
+   "amerob"
+  ]
+ },
+ "S420275349": {
+  "d": "2026-12-27",
+  "loc": "L2252885",
+  "name": "Lake Armington/Lake Tarleton Access Areas, Piermont",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "pilwoo",
+   "amecro",
+   "bkcchi",
+   "amerob"
+  ]
+ },
+ "S420275026": {
+  "d": "2026-12-27",
+  "loc": "L81046142",
+  "name": "412 New Hampshire Route 25C, Piermont, New Hampshire, US (43.978, -72.042)",
+  "complete": false,
+  "sp": [
+   "rethaw",
+   "blujay",
+   "amecro",
+   "amegfi"
+  ]
+ },
+ "S420275027": {
+  "d": "2026-12-27",
+  "loc": "L81046142",
+  "name": "412 New Hampshire Route 25C, Piermont, New Hampshire, US (43.978, -72.042)",
+  "complete": false,
+  "sp": [
+   "rethaw",
+   "blujay",
+   "amecro",
+   "amegfi"
+  ]
+ },
+ "S420274852": {
+  "d": "2026-12-27",
+  "loc": "L81045990",
+  "name": "205 Indian Pond Road, Orford, New Hampshire, US (43.953, -72.043)",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "evegro",
+   "amegfi"
+  ]
+ },
+ "S420274853": {
+  "d": "2026-12-27",
+  "loc": "L81045990",
+  "name": "205 Indian Pond Road, Orford, New Hampshire, US (43.953, -72.043)",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "evegro",
+   "amegfi"
+  ]
+ },
+ "S420205865": {
+  "d": "2026-12-27",
+  "loc": "L21878279",
+  "name": "Lackie Farm (Upper Valley Land Trust)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "whbnut",
+   "easblu",
+   "amerob",
+   "amegfi",
+   "norcar"
+  ]
+ },
+ "S420273312": {
+  "d": "2026-12-27",
+  "loc": "L19600812",
+  "name": "Indian Pond, Orford",
+  "complete": true,
+  "sp": [
+   "comrav",
+   "amerob"
+  ]
+ },
+ "S420305904": {
+  "d": "2026-12-27",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "haiwoo2",
+   "bkcchi",
+   "whbnut2",
+   "amegfi"
+  ]
+ },
+ "S420371875": {
+  "d": "2026-12-27",
+  "loc": "L35284161",
+  "name": "Cotton Mountain, Holderness",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "woodpe1",
+   "perfal",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre"
+  ]
+ },
+ "S420224503": {
+  "d": "2026-12-27",
+  "loc": "L81036864",
+  "name": "Chaffee Wildlife Sanctuary/Chase Beach, Lyme",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amerob",
+   "cedwax",
+   "purfin",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420197474": {
+  "d": "2026-12-27",
+  "loc": "L25632606",
+  "name": "Backyard, 2 Aldrich Ave, West Lebanon",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "amegfi",
+   "amtspa",
+   "daejun"
+  ]
+ },
+ "S420186832": {
+  "d": "2026-12-27",
+  "loc": "L13882048",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22442, -71.82507",
+  "complete": true,
+  "sp": [
+   "haiwoo2",
+   "bkcchi",
+   "whbnut",
+   "amegfi"
+  ]
+ },
+ "S420246172": {
+  "d": "2026-12-27",
+  "loc": "L40010435",
+  "name": "Recycling Center",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut"
+  ]
+ },
+ "S420224459": {
+  "d": "2026-12-27",
+  "loc": "L16789757",
+  "name": "44 Britton Ln, Lyme",
+  "complete": false,
+  "sp": [
+   "brdowl"
+  ]
+ },
+ "S420362796": {
+  "d": "2026-12-27",
+  "loc": "L81003386",
+  "name": "Paradise Road, Woodstock, New Hampshire, US (44.036, -71.694)",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "whbnut",
+   "amerob"
+  ]
+ },
+ "S420140349": {
+  "d": "2026-12-27",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "evegro",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420140346": {
+  "d": "2026-12-27",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "evegro",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420170582": {
+  "d": "2026-12-27",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420262208": {
+  "d": "2026-12-27",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S420271988": {
+  "d": "2026-12-26",
+  "loc": "L11876172",
+  "name": "Upper Baker Pond, Orford",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "rebnut"
+  ]
+ },
+ "S420304772": {
+  "d": "2026-12-26",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut2",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S420303493": {
+  "d": "2026-12-26",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "whbnut2",
+   "amegfi"
+  ]
+ },
+ "S420302801": {
+  "d": "2026-12-25",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "amegfi"
+  ]
+ },
+ "S420302299": {
+  "d": "2026-12-24",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "bkcchi",
+   "tuftit",
+   "whbnut2",
+   "amegfi"
+  ]
+ },
+ "S420300968": {
+  "d": "2026-12-24",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "whbnut2",
+   "amegfi"
+  ]
+ },
+ "S420297212": {
+  "d": "2026-12-23",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "amegfi",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S420294325": {
+  "d": "2026-12-22",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S420293709": {
+  "d": "2026-12-21",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut2",
+   "amerob",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S420292683": {
+  "d": "2026-12-21",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "bkcchi",
+   "whbnut2",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S420290890": {
+  "d": "2026-12-20",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut2",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S420290044": {
+  "d": "2026-12-20",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "bkcchi",
+   "whbnut2",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S420289024": {
+  "d": "2026-12-20",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "amegfi"
+  ]
+ },
+ "S420288563": {
+  "d": "2026-12-20",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "blujay",
+   "tuftit",
+   "amegfi"
+  ]
  }
 }

@@ -1124,138 +1124,6 @@
    "daejun"
   ]
  },
- "S414153341": {
-  "d": "2026-11-29",
-  "loc": "L11411295",
-  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
-  "complete": false,
-  "sp": [
-   "amecro"
-  ]
- },
- "S414068044": {
-  "d": "2026-11-29",
-  "loc": "L35942602",
-  "name": "354 Cash Street Croydon Nh",
-  "complete": true,
-  "sp": [
-   "moudov",
-   "rebwoo",
-   "dowwoo",
-   "haiwoo",
-   "blujay",
-   "bkcchi",
-   "tuftit",
-   "whbnut",
-   "rebnut",
-   "daejun",
-   "norcar"
-  ]
- },
- "S414028359": {
-  "d": "2026-11-29",
-  "loc": "L2411252",
-  "name": "Otter Pond, Sunapee side",
-  "complete": true,
-  "sp": [
-   "mallar3",
-   "rinduc",
-   "comgol",
-   "hoomer",
-   "commer",
-   "amecro",
-   "bkcchi"
-  ]
- },
- "S414014783": {
-  "d": "2026-11-29",
-  "loc": "L18102798",
-  "name": "Mountain View Cemetery, Claremont",
-  "complete": true,
-  "sp": [
-   "rebwoo",
-   "dowwoo",
-   "blujay",
-   "amecro",
-   "bkcchi",
-   "tuftit",
-   "whbnut",
-   "rebnut",
-   "brncre",
-   "carwre",
-   "easblu",
-   "slcjun",
-   "sonspa",
-   "norcar"
-  ]
- },
- "S414050788": {
-  "d": "2026-11-29",
-  "loc": "L18102798",
-  "name": "Mountain View Cemetery, Claremont",
-  "complete": true,
-  "sp": [
-   "rebwoo",
-   "dowwoo",
-   "blujay",
-   "amecro",
-   "bkcchi",
-   "tuftit",
-   "whbnut",
-   "rebnut",
-   "brncre",
-   "carwre",
-   "easblu",
-   "slcjun",
-   "sonspa",
-   "norcar"
-  ]
- },
- "S413996849": {
-  "d": "2026-11-29",
-  "loc": "L1069425",
-  "name": "Charlestown WTP",
-  "complete": true,
-  "sp": [
-   "mallar3",
-   "gresca",
-   "hoomer",
-   "rethaw",
-   "blujay",
-   "amecro",
-   "horlar"
-  ]
- },
- "S413974839": {
-  "d": "2026-11-29",
-  "loc": "L7253668",
-  "name": "Wetherby Rd., Charlestown",
-  "complete": true,
-  "sp": [
-   "moudov",
-   "rethaw",
-   "rebwoo",
-   "dowwoo",
-   "blujay",
-   "amecro",
-   "comrav",
-   "bkcchi",
-   "tuftit",
-   "gockin",
-   "whbnut",
-   "brncre",
-   "eursta",
-   "easblu",
-   "amerob",
-   "houfin",
-   "amegfi",
-   "amtspa",
-   "slcjun",
-   "whtspa",
-   "sonspa",
-   "norcar"
-  ]
- },
  "S420029109": {
   "d": "2026-12-26",
   "loc": "L81002800",
@@ -1263,6 +1131,26 @@
   "complete": false,
   "sp": [
    "pilwoo"
+  ]
+ },
+ "S420419816": {
+  "d": "2026-12-27",
+  "loc": "L4595021",
+  "name": "Lovers Lane Rd, Charlestown",
+  "complete": false,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S420285890": {
+  "d": "2026-12-27",
+  "loc": "L27116210",
+  "name": "64 N Shore Road, Lempster, Sullivan, NH USA",
+  "complete": true,
+  "sp": [
+   "comrav",
+   "bkcchi",
+   "rebnut"
   ]
  }
 }

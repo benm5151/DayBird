@@ -1455,35 +1455,6 @@
    "houfin"
   ]
  },
- "S414084482": {
-  "d": "2026-11-29",
-  "loc": "L80019119",
-  "name": "20 Colby Farm Rd, East Orange US-VT 44.09671, -72.34213",
-  "complete": true,
-  "sp": [
-   "bkcchi"
-  ]
- },
- "S413971422": {
-  "d": "2026-11-29",
-  "loc": "L24729394",
-  "name": "161 Justin Morrill Memorial Highway, Strafford, Vermont, US (43.858, -72.375)hay",
-  "complete": true,
-  "sp": [
-   "moudov",
-   "haiwoo",
-   "pilwoo",
-   "blujay",
-   "amecro",
-   "comrav",
-   "whbnut",
-   "easblu",
-   "amerob",
-   "amegfi",
-   "daejun",
-   "norcar"
-  ]
- },
  "S419942991": {
   "d": "2026-12-26",
   "loc": "L10013713",
@@ -1614,6 +1585,69 @@
    "rebnut",
    "amegfi",
    "daejun"
+  ]
+ },
+ "S420394312": {
+  "d": "2026-12-27",
+  "loc": "L1353646",
+  "name": "Home",
+  "complete": false,
+  "sp": [
+   "brdowl"
+  ]
+ },
+ "S420344282": {
+  "d": "2026-12-27",
+  "loc": "L22310163",
+  "name": "Hulbert Outdoor Center",
+  "complete": true,
+  "sp": [
+   "daejun"
+  ]
+ },
+ "S420180491": {
+  "d": "2026-12-27",
+  "loc": "L81029451",
+  "name": "2–198 Clear Meadow Ln, Bradford US-VT (43.9839,-72.1214)",
+  "complete": false,
+  "sp": [
+   "normoc"
+  ]
+ },
+ "S420233957": {
+  "d": "2026-12-27",
+  "loc": "L81038464",
+  "name": "I-91 N, Newbury US-VT 44.08801, -72.11198",
+  "complete": false,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S420233808": {
+  "d": "2026-12-27",
+  "loc": "L81038440",
+  "name": "I-91 N, Fairlee US-VT 43.94856, -72.13100",
+  "complete": false,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S420233350": {
+  "d": "2026-12-27",
+  "loc": "L81038381",
+  "name": "I-91 N, Fairlee US-VT 43.89534, -72.16904",
+  "complete": false,
+  "sp": [
+   "blujay"
+  ]
+ },
+ "S420405445": {
+  "d": "2026-12-20",
+  "loc": "L3266189",
+  "name": "Blue Moon Rd, Strafford",
+  "complete": false,
+  "sp": [
+   "purfin"
   ]
  }
 }
