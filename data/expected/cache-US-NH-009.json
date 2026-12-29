@@ -4035,5 +4035,207 @@
    "tuftit",
    "amegfi"
   ]
+ },
+ "S420658576": {
+  "d": "2026-12-28",
+  "loc": "L78945866",
+  "name": "20 Pine St, Woodsville US-NH 44.14708, -72.03649",
+  "complete": false,
+  "sp": [
+   "moudov"
+  ]
+ },
+ "S420611699": {
+  "d": "2026-12-28",
+  "loc": "L75139470",
+  "name": "West Lebanon—Rock Ridge (private)",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "amerob",
+   "norcar"
+  ]
+ },
+ "S420678690": {
+  "d": "2026-12-28",
+  "loc": "L11876172",
+  "name": "Upper Baker Pond, Orford",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "daejun"
+  ]
+ },
+ "S420592983": {
+  "d": "2026-12-28",
+  "loc": "L31566357",
+  "name": "Alexandria Backyard",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "tuftit"
+  ]
+ },
+ "S420583404": {
+  "d": "2026-12-28",
+  "loc": "L26950242",
+  "name": "8 Mountain Sun Way, Waterville Valley US-NH 43.94761, -71.50802",
+  "complete": false,
+  "sp": [
+   "haiwoo"
+  ]
+ },
+ "S420535209": {
+  "d": "2026-12-28",
+  "loc": "L13106121",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22424, -71.82530",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut2",
+   "evegro",
+   "amegfi"
+  ]
+ },
+ "S420522128": {
+  "d": "2026-12-28",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": false,
+  "sp": [
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S420638823": {
+  "d": "2026-12-28",
+  "loc": "L40010435",
+  "name": "Recycling Center",
+  "complete": true,
+  "sp": [
+   "wiltur",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun"
+  ]
+ },
+ "S420520310": {
+  "d": "2026-12-28",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "whbnut2",
+   "brncre",
+   "amegfi"
+  ]
+ },
+ "S420512260": {
+  "d": "2026-12-28",
+  "loc": "L81043676",
+  "name": "11 Buckland Ave, Plymouth US-NH 43.76024, -71.69694",
+  "complete": true,
+  "sp": [
+   "whbnut",
+   "easblu",
+   "daejun",
+   "slcjun"
+  ]
+ },
+ "S420505547": {
+  "d": "2026-12-28",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S420505543": {
+  "d": "2026-12-28",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S420697321": {
+  "d": "2026-12-28",
+  "loc": "L42097329",
+  "name": "53 Acorn Hill Rd, Lyme US-NH Front Porch",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "rethaw",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420716299": {
+  "d": "2026-12-27",
+  "loc": "L81123483",
+  "name": "Glencliff Appalachian Trail",
+  "complete": true,
+  "sp": [
+   "dowwoo"
+  ]
+ },
+ "S420716300": {
+  "d": "2026-12-27",
+  "loc": "L81123483",
+  "name": "Glencliff Appalachian Trail",
+  "complete": true,
+  "sp": [
+   "dowwoo"
+  ]
  }
 }

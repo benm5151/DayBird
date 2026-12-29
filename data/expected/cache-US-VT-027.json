@@ -3656,5 +3656,238 @@
   "sp": [
    "goleag"
   ]
+ },
+ "S420781087": {
+  "d": "2026-12-29",
+  "loc": "L62405990",
+  "name": "Woodhaven Neighborhood",
+  "complete": false,
+  "sp": [
+   "brdowl"
+  ]
+ },
+ "S420686113": {
+  "d": "2026-12-28",
+  "loc": "L209036",
+  "name": "Ledyard Bridge Area, Connecticut River",
+  "complete": false,
+  "sp": [
+   "mallar3"
+  ]
+ },
+ "S420554787": {
+  "d": "2026-12-28",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "mallar2",
+   "ambduc",
+   "rinduc",
+   "comgol",
+   "hoomer",
+   "commer",
+   "rocpig1",
+   "moudov",
+   "baleag",
+   "rebwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "normoc",
+   "houspa",
+   "houfin",
+   "amtspa",
+   "slcjun"
+  ]
+ },
+ "S420552220": {
+  "d": "2026-12-28",
+  "loc": "L47800014",
+  "name": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
+  "complete": true,
+  "sp": [
+   "commer",
+   "rethaw",
+   "blujay",
+   "amecro",
+   "tuftit",
+   "whbnut",
+   "eursta",
+   "easblu",
+   "amerob",
+   "cedwax",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420544244": {
+  "d": "2026-12-28",
+  "loc": "L1579354",
+  "name": "Mount Peg Park - east",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "brncre",
+   "carwre"
+  ]
+ },
+ "S420545730": {
+  "d": "2026-12-28",
+  "loc": "L1418741",
+  "name": "Great Hawk Hawkcrest-Sparrow Hawk Rd",
+  "complete": true,
+  "sp": []
+ },
+ "S420522640": {
+  "d": "2026-12-28",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "commer",
+   "rocpig1",
+   "norfli",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "houspa"
+  ]
+ },
+ "S420522642": {
+  "d": "2026-12-28",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "commer",
+   "rocpig1",
+   "norfli",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "houspa"
+  ]
+ },
+ "S420545542": {
+  "d": "2026-12-28",
+  "loc": "L6234973",
+  "name": "Great Hawk Pond Area-Falcon Loops",
+  "complete": true,
+  "sp": [
+   "y00322",
+   "pilwoo",
+   "bkcchi"
+  ]
+ },
+ "S420584082": {
+  "d": "2026-12-28",
+  "loc": "L297975",
+  "name": "230 Elm St, Norwich",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "houfin",
+   "norcar"
+  ]
+ },
+ "S420545194": {
+  "d": "2026-12-28",
+  "loc": "L6234973",
+  "name": "Great Hawk Pond Area-Falcon Loops",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut",
+   "rebnut"
+  ]
+ },
+ "S420698959": {
+  "d": "2026-12-28",
+  "loc": "L8308321",
+  "name": "1 Richmond Farm",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420699107": {
+  "d": "2026-12-28",
+  "loc": "L3577866",
+  "name": "610 Lakota",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420544636": {
+  "d": "2026-12-28",
+  "loc": "L1418741",
+  "name": "Great Hawk Hawkcrest-Sparrow Hawk Rd",
+  "complete": true,
+  "sp": []
+ },
+ "S420686180": {
+  "d": "2026-12-28",
+  "loc": "L57377545",
+  "name": "Wilder Yard",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "eursta",
+   "amerob",
+   "norcar"
+  ]
+ },
+ "S420631032": {
+  "d": "2026-12-27",
+  "loc": "L29313455",
+  "name": "165 Victory Circle",
+  "complete": false,
+  "sp": [
+   "reshaw"
+  ]
+ },
+ "S420597585": {
+  "d": "2026-12-27",
+  "loc": "L22154923",
+  "name": "Fogg's Lumber & Hardware 301 US-5 South Norwich, VT 05055",
+  "complete": false,
+  "sp": [
+   "amecro",
+   "eursta",
+   "amerob"
+  ]
  }
 }

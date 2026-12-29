@@ -1407,54 +1407,6 @@
    "amegfi"
   ]
  },
- "S414214946": {
-  "d": "2026-11-30",
-  "loc": "L64345392",
-  "name": "Home 1966 Fairground",
-  "complete": true,
-  "sp": [
-   "dowwoo1",
-   "haiwoo2",
-   "bkcchi",
-   "tuftit",
-   "whbnut2"
-  ]
- },
- "S414210601": {
-  "d": "2026-11-30",
-  "loc": "L64345392",
-  "name": "Home 1966 Fairground",
-  "complete": false,
-  "sp": [
-   "dowwoo1",
-   "haiwoo2",
-   "y00322",
-   "blujay",
-   "bkcchi",
-   "tuftit",
-   "whbnut2",
-   "rebnut"
-  ]
- },
- "S414197654": {
-  "d": "2026-11-30",
-  "loc": "L752023",
-  "name": "Lake Morey - Fairlee (547 acres)",
-  "complete": true,
-  "sp": [
-   "mallar3",
-   "hoomer",
-   "rebmer",
-   "comloo",
-   "baleag",
-   "blujay",
-   "amecro",
-   "easblu",
-   "amerob",
-   "cedwax",
-   "houfin"
-  ]
- },
  "S419942991": {
   "d": "2026-12-26",
   "loc": "L10013713",
@@ -1648,6 +1600,100 @@
   "complete": false,
   "sp": [
    "purfin"
+  ]
+ },
+ "S420620651": {
+  "d": "2026-12-28",
+  "loc": "L752023",
+  "name": "Lake Morey - Fairlee (547 acres)",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420612995": {
+  "d": "2026-12-28",
+  "loc": "L1030228",
+  "name": "Waits River, Connecticut River confluence",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "amerob"
+  ]
+ },
+ "S420621842": {
+  "d": "2026-12-28",
+  "loc": "L24729394",
+  "name": "161 Justin Morrill Memorial Highway, Strafford, Vermont, US (43.858, -72.375)hay",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "easblu"
+  ]
+ },
+ "S420604421": {
+  "d": "2026-12-28",
+  "loc": "L752023",
+  "name": "Lake Morey - Fairlee (547 acres)",
+  "complete": false,
+  "sp": [
+   "comloo"
+  ]
+ },
+ "S420557758": {
+  "d": "2026-12-28",
+  "loc": "L22310163",
+  "name": "Hulbert Outdoor Center",
+  "complete": false,
+  "sp": [
+   "pilwoo"
+  ]
+ },
+ "S420588390": {
+  "d": "2026-12-28",
+  "loc": "L3266189",
+  "name": "Blue Moon Rd, Strafford",
+  "complete": false,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amegfi"
+  ]
+ },
+ "S420506056": {
+  "d": "2026-12-28",
+  "loc": "L22310163",
+  "name": "Hulbert Outdoor Center",
+  "complete": true,
+  "sp": [
+   "brncre"
+  ]
+ },
+ "S420504423": {
+  "d": "2026-12-27",
+  "loc": "L21998966",
+  "name": "Bradford House",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "bkcchi",
+   "whbnut2",
+   "rebnut",
+   "amegfi",
+   "amtspa"
   ]
  }
 }
