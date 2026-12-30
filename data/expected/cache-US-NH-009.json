@@ -4237,5 +4237,263 @@
   "sp": [
    "dowwoo"
   ]
+ },
+ "S421008518": {
+  "d": "2026-12-29",
+  "loc": "L81172138",
+  "name": "Rail trail between Baker’s crossing and Mill Parcel",
+  "complete": true,
+  "sp": [
+   "duck1",
+   "amecro",
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S421008516": {
+  "d": "2026-12-29",
+  "loc": "L81172138",
+  "name": "Rail trail between Baker’s crossing and Mill Parcel",
+  "complete": true,
+  "sp": [
+   "duck1",
+   "amecro",
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S420934691": {
+  "d": "2026-12-29",
+  "loc": "L81159939",
+  "name": "192 River Rd, Lyme US-NH 43.79441, -72.19025",
+  "complete": false,
+  "sp": [
+   "hoomer"
+  ]
+ },
+ "S420926653": {
+  "d": "2026-12-29",
+  "loc": "L779633",
+  "name": "Bedell Bridge State Historic Site, Haverhill",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "gnwtea",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "tuftit",
+   "whbnut",
+   "amerob",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S420930547": {
+  "d": "2026-12-29",
+  "loc": "L25216452",
+  "name": "Home",
+  "complete": false,
+  "sp": [
+   "coohaw"
+  ]
+ },
+ "S420875445": {
+  "d": "2026-12-29",
+  "loc": "L78684623",
+  "name": "10 King Rd, Etna NH Home",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amegfi"
+  ]
+ },
+ "S420865250": {
+  "d": "2026-12-29",
+  "loc": "L21878279",
+  "name": "Lackie Farm (Upper Valley Land Trust)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rethaw",
+   "belkin1",
+   "rebwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "daejun"
+  ]
+ },
+ "S420856778": {
+  "d": "2026-12-29",
+  "loc": "L25216452",
+  "name": "Home",
+  "complete": false,
+  "sp": [
+   "brdowl",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "amegfi"
+  ]
+ },
+ "S420884445": {
+  "d": "2026-12-29",
+  "loc": "L871930",
+  "name": "Quincy Bog, Rumney",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "baleag",
+   "blujay",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut"
+  ]
+ },
+ "S420847799": {
+  "d": "2026-12-29",
+  "loc": "L40010435",
+  "name": "Recycling Center",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "easblu",
+   "daejun"
+  ]
+ },
+ "S420830892": {
+  "d": "2026-12-29",
+  "loc": "L21067876",
+  "name": "White Mountain National Forest, Waterville Valley US-NH 43.94757, -71.50805",
+  "complete": false,
+  "sp": [
+   "comrav",
+   "bkcchi",
+   "brncre",
+   "amegfi"
+  ]
+ },
+ "S420825373": {
+  "d": "2026-12-29",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": false,
+  "sp": [
+   "evegro"
+  ]
+ },
+ "S420825372": {
+  "d": "2026-12-29",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": false,
+  "sp": [
+   "evegro"
+  ]
+ },
+ "S420838557": {
+  "d": "2026-12-29",
+  "loc": "L13106121",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22424, -71.82530",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut2",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S420804192": {
+  "d": "2026-12-29",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420804190": {
+  "d": "2026-12-29",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420938131": {
+  "d": "2026-12-29",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amegfi"
+  ]
+ },
+ "S420938007": {
+  "d": "2026-12-28",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "whbnut"
+  ]
  }
 }

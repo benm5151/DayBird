@@ -3889,5 +3889,353 @@
    "eursta",
    "amerob"
   ]
+ },
+ "S420974399": {
+  "d": "2026-12-29",
+  "loc": "L752082",
+  "name": "Mill Pond - Windsor (77 acres)",
+  "complete": false,
+  "sp": [
+   "commer"
+  ]
+ },
+ "S420951031": {
+  "d": "2026-12-29",
+  "loc": "L165599",
+  "name": "VINS Quechee Nature Center",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "haiwoo",
+   "amecro",
+   "brncre",
+   "daejun"
+  ]
+ },
+ "S420945274": {
+  "d": "2026-12-29",
+  "loc": "L14872818",
+  "name": "Lily Pond, White River Junction",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "bkcchi",
+   "tuftit"
+  ]
+ },
+ "S420933123": {
+  "d": "2026-12-29",
+  "loc": "L8092679",
+  "name": "Pompy Farm Oxbow",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "commer",
+   "bkcchi",
+   "eursta",
+   "amtspa",
+   "slcjun"
+  ]
+ },
+ "S420933961": {
+  "d": "2026-12-29",
+  "loc": "L40127467",
+  "name": "George Ratcliffe Park, White River Junction US-VT (43.6431,-72.3159)",
+  "complete": true,
+  "sp": [
+   "baleag",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "carwre",
+   "amerob",
+   "cedwax",
+   "norcar"
+  ]
+ },
+ "S420921720": {
+  "d": "2026-12-29",
+  "loc": "L165371",
+  "name": "White River Junction (village)",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "houspa"
+  ]
+ },
+ "S420922739": {
+  "d": "2026-12-29",
+  "loc": "L712851",
+  "name": "Ompompanoosuc rivermouth",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "commer"
+  ]
+ },
+ "S420915538": {
+  "d": "2026-12-29",
+  "loc": "L165371",
+  "name": "White River Junction (village)",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "eursta",
+   "amerob",
+   "cedwax"
+  ]
+ },
+ "S420909312": {
+  "d": "2026-12-29",
+  "loc": "L165371",
+  "name": "White River Junction (village)",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "rocpig1",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "carwre",
+   "amerob",
+   "cedwax",
+   "norcar"
+  ]
+ },
+ "S420909172": {
+  "d": "2026-12-29",
+  "loc": "L14872818",
+  "name": "Lily Pond, White River Junction",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "bkcchi",
+   "tuftit",
+   "whbnut"
+  ]
+ },
+ "S420909870": {
+  "d": "2026-12-29",
+  "loc": "L249167",
+  "name": "Lyman Point Park",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "rocpig1",
+   "dowwoo",
+   "haiwoo",
+   "falcon",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "evegro",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S420896688": {
+  "d": "2026-12-29",
+  "loc": "L3388477",
+  "name": "Birch Hill Road",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "amegfi"
+  ]
+ },
+ "S420876297": {
+  "d": "2026-12-29",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "rinduc",
+   "comgol",
+   "hoomer",
+   "commer",
+   "rocpig1",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "normoc",
+   "houspa",
+   "slcjun",
+   "rewbla",
+   "norcar"
+  ]
+ },
+ "S420876971": {
+  "d": "2026-12-29",
+  "loc": "L1418741",
+  "name": "Great Hawk Hawkcrest-Sparrow Hawk Rd",
+  "complete": true,
+  "sp": []
+ },
+ "S420930275": {
+  "d": "2026-12-29",
+  "loc": "L57377545",
+  "name": "Wilder Yard",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "normoc",
+   "amerob",
+   "houfin",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S420864551": {
+  "d": "2026-12-29",
+  "loc": "L461502",
+  "name": "Vermont Center for Ecostudies Office",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "eursta",
+   "amerob",
+   "rewbla"
+  ]
+ },
+ "S420871131": {
+  "d": "2026-12-29",
+  "loc": "L13910850",
+  "name": "163 Clay Hill Rd, Hartland US-VT 43.59665, -72.37979",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "moudov",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "carwre",
+   "cedwax",
+   "amegfi",
+   "norcar"
+  ]
+ },
+ "S420876725": {
+  "d": "2026-12-29",
+  "loc": "L6234973",
+  "name": "Great Hawk Pond Area-Falcon Loops",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "pilwoo",
+   "comrav",
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S420876444": {
+  "d": "2026-12-29",
+  "loc": "L1418741",
+  "name": "Great Hawk Hawkcrest-Sparrow Hawk Rd",
+  "complete": true,
+  "sp": [
+   "whbnut"
+  ]
+ },
+ "S421012840": {
+  "d": "2026-12-29",
+  "loc": "L8308321",
+  "name": "1 Richmond Farm",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "eursta",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421013303": {
+  "d": "2026-12-29",
+  "loc": "L3577866",
+  "name": "610 Lakota",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "eursta",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S420987349": {
+  "d": "2026-12-29",
+  "loc": "L27708996",
+  "name": "Watershed Rd Bethel, vt",
+  "complete": false,
+  "sp": [
+   "amerob"
+  ]
+ },
+ "S420871836": {
+  "d": "2026-12-28",
+  "loc": "L13910850",
+  "name": "163 Clay Hill Rd, Hartland US-VT 43.59665, -72.37979",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "amerob",
+   "daejun"
+  ]
+ },
+ "S420871397": {
+  "d": "2026-12-27",
+  "loc": "L22332686",
+  "name": "N Hartland Dam Rd, North Hartland US-VT 43.60178, -72.36295",
+  "complete": true,
+  "sp": [
+   "baleag",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav"
+  ]
  }
 }

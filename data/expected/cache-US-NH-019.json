@@ -1106,15 +1106,6 @@
    "amecro"
   ]
  },
- "S414444748": {
-  "d": "2026-12-01",
-  "loc": "L11411295",
-  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
-  "complete": false,
-  "sp": [
-   "amecro"
-  ]
- },
  "S420029109": {
   "d": "2026-12-26",
   "loc": "L81002800",
@@ -1193,6 +1184,51 @@
   "sp": [
    "cangoo",
    "wiltur"
+  ]
+ },
+ "S420995815": {
+  "d": "2026-12-29",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S420904439": {
+  "d": "2026-12-29",
+  "loc": "L18102798",
+  "name": "Mountain View Cemetery, Claremont",
+  "complete": false,
+  "sp": [
+   "dowwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "rebnut",
+   "amegfi"
+  ]
+ },
+ "S420848824": {
+  "d": "2026-12-29",
+  "loc": "L55506768",
+  "name": "11 Lorraine Street (yard)",
+  "complete": false,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "tuftit"
+  ]
+ },
+ "S420848823": {
+  "d": "2026-12-29",
+  "loc": "L55506768",
+  "name": "11 Lorraine Street (yard)",
+  "complete": false,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "tuftit"
   ]
  }
 }
