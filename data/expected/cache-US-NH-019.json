@@ -1097,15 +1097,6 @@
    "bkcchi"
   ]
  },
- "S414647828": {
-  "d": "2026-12-02",
-  "loc": "L11411295",
-  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
-  "complete": false,
-  "sp": [
-   "amecro"
-  ]
- },
  "S420029109": {
   "d": "2026-12-26",
   "loc": "L81002800",
@@ -1229,6 +1220,35 @@
    "blujay",
    "bkcchi",
    "tuftit"
+  ]
+ },
+ "S421247116": {
+  "d": "2026-12-30",
+  "loc": "L81213999",
+  "name": "I-89 S, Grantham US-NH 43.48701, -72.10641",
+  "complete": false,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S421177059": {
+  "d": "2026-12-30",
+  "loc": "L68891683",
+  "name": "44 Hell Hollow Road, Plainfield, New Hampshire, US (43.52, -72.325)",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S421132692": {
+  "d": "2026-12-30",
+  "loc": "L81194396",
+  "name": "16 Springfield Rd, Georges Mills US-NH 43.43252, -72.06550",
+  "complete": false,
+  "sp": [
+   "commer"
   ]
  }
 }

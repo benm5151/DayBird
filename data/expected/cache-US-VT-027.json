@@ -4237,5 +4237,269 @@
    "amecro",
    "comrav"
   ]
+ },
+ "S421289310": {
+  "d": "2026-12-30",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "rinduc",
+   "comgol",
+   "hoomer",
+   "commer",
+   "norcar"
+  ]
+ },
+ "S421284324": {
+  "d": "2026-12-30",
+  "loc": "L9257800",
+  "name": "Cady Brook Trail",
+  "complete": true,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S421271359": {
+  "d": "2026-12-30",
+  "loc": "L26506440",
+  "name": "Rochester Town Green",
+  "complete": false,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S421257174": {
+  "d": "2026-12-30",
+  "loc": "L44429363",
+  "name": "47 Huntley Street, Norwich, Vermont, US (43.719, -72.314)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "carwre",
+   "houspa",
+   "pinsis",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S421242856": {
+  "d": "2026-12-30",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "rocpig1",
+   "moudov",
+   "blujay",
+   "amecro",
+   "tuftit",
+   "carwre",
+   "normoc",
+   "amerob",
+   "houspa",
+   "houfin",
+   "amegfi",
+   "amtspa",
+   "daejun"
+  ]
+ },
+ "S421303376": {
+  "d": "2026-12-30",
+  "loc": "L752029",
+  "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "commer",
+   "moudov",
+   "coohaw",
+   "baleag",
+   "belkin1",
+   "rebwoo",
+   "norfli",
+   "merlin",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "sonspa"
+  ]
+ },
+ "S421327561": {
+  "d": "2026-12-30",
+  "loc": "L968418",
+  "name": "Great Hawk",
+  "complete": false,
+  "sp": [
+   "amerob"
+  ]
+ },
+ "S421302967": {
+  "d": "2026-12-30",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "commer",
+   "rocpig1",
+   "blujay",
+   "amecro",
+   "normoc",
+   "amerob",
+   "cedwax",
+   "norcar"
+  ]
+ },
+ "S421183393": {
+  "d": "2026-12-30",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "duck1",
+   "rocpig1",
+   "moudov",
+   "blujay",
+   "normoc",
+   "amerob",
+   "houspa",
+   "amtspa",
+   "daejun",
+   "whcspa",
+   "norcar"
+  ]
+ },
+ "S421186772": {
+  "d": "2026-12-30",
+  "loc": "L81204244",
+  "name": "Christian St, White River Junction",
+  "complete": false,
+  "sp": [
+   "eursta",
+   "cedwax"
+  ]
+ },
+ "S421181796": {
+  "d": "2026-12-30",
+  "loc": "L47800014",
+  "name": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "amerob",
+   "snobun",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421319056": {
+  "d": "2026-12-30",
+  "loc": "L8308321",
+  "name": "1 Richmond Farm",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421321062": {
+  "d": "2026-12-30",
+  "loc": "L3577866",
+  "name": "610 Lakota",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421203938": {
+  "d": "2026-12-30",
+  "loc": "L297975",
+  "name": "230 Elm St, Norwich",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "houfin",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421308442": {
+  "d": "2026-12-29",
+  "loc": "L801017",
+  "name": "Elm St, Norwich",
+  "complete": false,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S421307626": {
+  "d": "2026-12-28",
+  "loc": "L801017",
+  "name": "Elm St, Norwich",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "daejun",
+   "whtspa"
+  ]
  }
 }

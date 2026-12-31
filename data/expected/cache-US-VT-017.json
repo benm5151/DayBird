@@ -1247,139 +1247,6 @@
    "rebnut"
   ]
  },
- "S414630952": {
-  "d": "2026-12-02",
-  "loc": "L752023",
-  "name": "Lake Morey - Fairlee (547 acres)",
-  "complete": true,
-  "sp": [
-   "hoomer",
-   "comloo",
-   "baleag",
-   "blujay",
-   "amecro",
-   "comrav",
-   "bkcchi",
-   "amerob",
-   "cedwax"
-  ]
- },
- "S414790462": {
-  "d": "2026-12-02",
-  "loc": "L80256156",
-  "name": "I-89 N, Randolph US-VT 43.94030, -72.62194",
-  "complete": false,
-  "sp": [
-   "comrav"
-  ]
- },
- "S414588056": {
-  "d": "2026-12-02",
-  "loc": "L80251516",
-  "name": "Williamstown , Vermont",
-  "complete": true,
-  "sp": [
-   "mallar3",
-   "comeid"
-  ]
- },
- "S414579501": {
-  "d": "2026-12-02",
-  "loc": "L752023",
-  "name": "Lake Morey - Fairlee (547 acres)",
-  "complete": true,
-  "sp": [
-   "mallar3",
-   "hoomer",
-   "comloo",
-   "blujay",
-   "amecro",
-   "bkcchi"
-  ]
- },
- "S414564725": {
-  "d": "2026-12-02",
-  "loc": "L80228022",
-  "name": "2–126 Tripp Rd, Williamstown US-VT 44.08807, -72.55361",
-  "complete": true,
-  "sp": [
-   "mallar3",
-   "comeid"
-  ]
- },
- "S414552721": {
-  "d": "2026-12-02",
-  "loc": "L752211",
-  "name": "Thurman W. Dix Reservoir - Orange (123 acres)",
-  "complete": true,
-  "sp": [
-   "cangoo",
-   "mallar3",
-   "hoomer",
-   "blujay",
-   "amegfi",
-   "amtspa"
-  ]
- },
- "S414672950": {
-  "d": "2026-12-02",
-  "loc": "L80242109",
-  "name": "3355–3583 US-302, South Ryegate US-VT (44.1684,-72.0980)",
-  "complete": false,
-  "sp": [
-   "brdowl"
-  ]
- },
- "S414540690": {
-  "d": "2026-12-02",
-  "loc": "L80225663",
-  "name": "Tripp Rd. Ponds",
-  "complete": true,
-  "sp": [
-   "mallar3",
-   "comeid",
-   "blujay",
-   "bkcchi"
-  ]
- },
- "S414535814": {
-  "d": "2026-12-02",
-  "loc": "L752196",
-  "name": "Staples Pond - Williamstown (15 acres)",
-  "complete": false,
-  "sp": [
-   "snobun"
-  ]
- },
- "S414539580": {
-  "d": "2026-12-02",
-  "loc": "L80225549",
-  "name": "109 Tripp Road, Williamstown, Vermont, US (44.088, -72.555)",
-  "complete": true,
-  "sp": [
-   "comeid",
-   "amecro",
-   "comrav"
-  ]
- },
- "S414532108": {
-  "d": "2026-12-02",
-  "loc": "L80224737",
-  "name": "109 Tripp Road, Williamstown, Vermont, US (44.088, -72.555)",
-  "complete": true,
-  "sp": [
-   "comeid"
-  ]
- },
- "S414527288": {
-  "d": "2026-12-02",
-  "loc": "L34391594",
-  "name": "trip Rd swamp boggs",
-  "complete": true,
-  "sp": [
-   "comeid"
-  ]
- },
  "S419942991": {
   "d": "2026-12-26",
   "loc": "L10013713",
@@ -1706,6 +1573,15 @@
    "haiwoo",
    "bkcchi",
    "whbnut"
+  ]
+ },
+ "S421322285": {
+  "d": "2026-12-30",
+  "loc": "L752011",
+  "name": "Lake Fairlee - Thetford (457 acres)",
+  "complete": false,
+  "sp": [
+   "pilwoo"
   ]
  }
 }

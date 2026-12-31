@@ -1,171 +1,171 @@
 {
- "generated": "2026-12-30T11:57:15.878Z",
+ "generated": "2026-12-31T12:26:15.556Z",
  "region": {
   "code": "US-VT-017",
   "name": "Orange County"
  },
  "window": {
-  "from": "2026-12-21",
-  "to": "2026-12-30",
-  "lists": 25,
+  "from": "2026-12-22",
+  "to": "2026-12-31",
+  "lists": 24,
   "locations": 16,
   "basis": "complete",
   "tz": "UTC"
  },
  "prev": {
-  "from": "2026-12-11",
-  "to": "2026-12-20",
-  "lists": 20
+  "from": "2026-12-12",
+  "to": "2026-12-21",
+  "lists": 21
  },
  "species": [
   {
    "code": "bkcchi",
    "name": "Black-capped Chickadee",
-   "share": 0.56,
-   "prevShare": 0.7,
+   "share": 0.542,
+   "prevShare": 0.714,
    "trend": "tapering",
-   "lists": 14
+   "lists": 13
   },
   {
    "code": "amecro",
    "name": "American Crow",
-   "share": 0.44,
-   "prevShare": 0.75,
+   "share": 0.458,
+   "prevShare": 0.714,
    "trend": "tapering",
    "lists": 11
   },
   {
    "code": "whbnut",
    "name": "White-breasted Nuthatch",
-   "share": 0.44,
-   "prevShare": 0.45,
+   "share": 0.417,
+   "prevShare": 0.476,
    "trend": "steady",
-   "lists": 11
+   "lists": 10
   },
   {
    "code": "blujay",
    "name": "Blue Jay",
-   "share": 0.4,
-   "prevShare": 0.65,
+   "share": 0.375,
+   "prevShare": 0.667,
    "trend": "tapering",
-   "lists": 10
+   "lists": 9
   },
   {
    "code": "comrav",
    "name": "Common Raven",
-   "share": 0.36,
-   "prevShare": 0.35,
+   "share": 0.375,
+   "prevShare": 0.333,
    "trend": "steady",
    "lists": 9
   },
   {
    "code": "daejun",
    "name": "Dark-eyed Junco",
-   "share": 0.28,
-   "prevShare": 0.55,
-   "trend": "tapering",
-   "lists": 7
-  },
-  {
-   "code": "haiwoo",
-   "name": "Hairy Woodpecker",
-   "share": 0.28,
-   "prevShare": 0.35,
-   "trend": "steady",
-   "lists": 7
-  },
-  {
-   "code": "moudov",
-   "name": "Mourning Dove",
-   "share": 0.28,
-   "prevShare": 0.4,
+   "share": 0.292,
+   "prevShare": 0.524,
    "trend": "tapering",
    "lists": 7
   },
   {
    "code": "amegfi",
    "name": "American Goldfinch",
-   "share": 0.24,
-   "prevShare": 0.6,
+   "share": 0.25,
+   "prevShare": 0.571,
+   "trend": "tapering",
+   "lists": 6
+  },
+  {
+   "code": "haiwoo",
+   "name": "Hairy Woodpecker",
+   "share": 0.25,
+   "prevShare": 0.381,
    "trend": "tapering",
    "lists": 6
   },
   {
    "code": "hoomer",
    "name": "Hooded Merganser",
-   "share": 0.24,
-   "prevShare": 0.2,
+   "share": 0.25,
+   "prevShare": 0.19,
    "trend": "steady",
+   "lists": 6
+  },
+  {
+   "code": "moudov",
+   "name": "Mourning Dove",
+   "share": 0.25,
+   "prevShare": 0.429,
+   "trend": "tapering",
    "lists": 6
   },
   {
    "code": "rebnut",
    "name": "Red-breasted Nuthatch",
-   "share": 0.24,
-   "prevShare": 0.1,
+   "share": 0.25,
+   "prevShare": 0.095,
    "trend": "arriving",
    "lists": 6
   },
   {
-   "code": "dowwoo",
-   "name": "Downy Woodpecker",
-   "share": 0.2,
-   "prevShare": 0.25,
-   "trend": "steady",
-   "lists": 5
-  },
-  {
-   "code": "tuftit",
-   "name": "Tufted Titmouse",
-   "share": 0.2,
-   "prevShare": 0.45,
-   "trend": "tapering",
-   "lists": 5
-  },
-  {
    "code": "amtspa",
    "name": "American Tree Sparrow",
-   "share": 0.16,
-   "prevShare": 0.25,
+   "share": 0.167,
+   "prevShare": 0.238,
    "trend": "steady",
    "lists": 4
   },
   {
    "code": "comloo",
    "name": "Common Loon",
-   "share": 0.16,
-   "prevShare": 0.15,
+   "share": 0.167,
+   "prevShare": 0.143,
    "trend": "steady",
+   "lists": 4
+  },
+  {
+   "code": "dowwoo",
+   "name": "Downy Woodpecker",
+   "share": 0.167,
+   "prevShare": 0.286,
+   "trend": "tapering",
    "lists": 4
   },
   {
    "code": "norcar",
    "name": "Northern Cardinal",
-   "share": 0.16,
-   "prevShare": 0.35,
+   "share": 0.167,
+   "prevShare": 0.333,
+   "trend": "tapering",
+   "lists": 4
+  },
+  {
+   "code": "tuftit",
+   "name": "Tufted Titmouse",
+   "share": 0.167,
+   "prevShare": 0.476,
    "trend": "tapering",
    "lists": 4
   },
   {
    "code": "amerob",
    "name": "American Robin",
-   "share": 0.12,
-   "prevShare": 0.35,
+   "share": 0.125,
+   "prevShare": 0.333,
    "trend": "tapering",
    "lists": 3
   },
   {
    "code": "baleag",
    "name": "Bald Eagle",
-   "share": 0.12,
-   "prevShare": 0.25,
+   "share": 0.125,
+   "prevShare": 0.238,
    "trend": "tapering",
    "lists": 3
   },
   {
    "code": "rebwoo",
    "name": "Red-bellied Woodpecker",
-   "share": 0.12,
+   "share": 0.125,
    "prevShare": 0,
    "trend": "new",
    "lists": 3
@@ -173,47 +173,39 @@
   {
    "code": "carwre",
    "name": "Carolina Wren",
-   "share": 0.08,
-   "prevShare": 0.05,
+   "share": 0.083,
+   "prevShare": 0.048,
    "trend": "steady",
    "lists": 2
   },
   {
    "code": "easblu",
    "name": "Eastern Bluebird",
-   "share": 0.08,
-   "prevShare": 0.1,
+   "share": 0.083,
+   "prevShare": 0.095,
    "trend": "steady",
    "lists": 2
   },
   {
    "code": "mallar3",
    "name": "Mallard",
-   "share": 0.08,
-   "prevShare": 0.25,
+   "share": 0.083,
+   "prevShare": 0.238,
    "trend": "tapering",
    "lists": 2
   },
   {
    "code": "pilwoo",
    "name": "Pileated Woodpecker",
-   "share": 0.08,
-   "prevShare": 0.05,
-   "trend": "steady",
-   "lists": 2
-  },
-  {
-   "code": "purfin",
-   "name": "Purple Finch",
-   "share": 0.08,
-   "prevShare": 0,
+   "share": 0.083,
+   "prevShare": 0.048,
    "trend": "steady",
    "lists": 2
   },
   {
    "code": "rebmer",
    "name": "Red-breasted Merganser",
-   "share": 0.08,
+   "share": 0.083,
    "prevShare": 0,
    "trend": "steady",
    "lists": 2
@@ -221,15 +213,15 @@
   {
    "code": "rethaw",
    "name": "Red-tailed Hawk",
-   "share": 0.08,
-   "prevShare": 0.1,
+   "share": 0.083,
+   "prevShare": 0.095,
    "trend": "steady",
    "lists": 2
   },
   {
    "code": "brncre",
    "name": "Brown Creeper",
-   "share": 0.04,
+   "share": 0.042,
    "prevShare": 0,
    "trend": "steady",
    "lists": 1
@@ -237,32 +229,40 @@
   {
    "code": "cangoo",
    "name": "Canada Goose",
-   "share": 0.04,
-   "prevShare": 0.15,
+   "share": 0.042,
+   "prevShare": 0.143,
    "trend": "tapering",
    "lists": 1
   },
   {
    "code": "eursta",
    "name": "European Starling",
-   "share": 0.04,
-   "prevShare": 0.1,
+   "share": 0.042,
+   "prevShare": 0.095,
    "trend": "steady",
    "lists": 1
   },
   {
    "code": "evegro",
    "name": "Evening Grosbeak",
-   "share": 0.04,
+   "share": 0.042,
    "prevShare": 0,
+   "trend": "steady",
+   "lists": 1
+  },
+  {
+   "code": "purfin",
+   "name": "Purple Finch",
+   "share": 0.042,
+   "prevShare": 0.048,
    "trend": "steady",
    "lists": 1
   },
   {
    "code": "sonspa",
    "name": "Song Sparrow",
-   "share": 0.04,
-   "prevShare": 0.15,
+   "share": 0.042,
+   "prevShare": 0.143,
    "trend": "tapering",
    "lists": 1
   }
