@@ -1165,88 +1165,6 @@
    "amegfi"
   ]
  },
- "S416004619": {
-  "d": "2026-12-03",
-  "loc": "L752023",
-  "name": "Lake Morey - Fairlee (547 acres)",
-  "complete": true,
-  "sp": [
-   "mallar3",
-   "comloo",
-   "brdowl",
-   "pilwoo",
-   "amecro",
-   "whbnut"
-  ]
- },
- "S415344696": {
-  "d": "2026-12-03",
-  "loc": "L1030228",
-  "name": "Waits River, Connecticut River confluence",
-  "complete": true,
-  "sp": [
-   "rebwoo",
-   "blujay",
-   "amecro",
-   "bkcchi",
-   "whbnut",
-   "carwre",
-   "houfin",
-   "amegfi",
-   "amtspa",
-   "daejun",
-   "norcar"
-  ]
- },
- "S414770537": {
-  "d": "2026-12-03",
-  "loc": "L13261958",
-  "name": "Newbury Crossing",
-  "complete": true,
-  "sp": [
-   "moudov",
-   "dowwoo",
-   "blujay",
-   "amecro",
-   "comrav",
-   "amegfi",
-   "amtspa",
-   "daejun",
-   "whcspa",
-   "whtspa",
-   "savspa",
-   "sonspa",
-   "norcar"
-  ]
- },
- "S414739071": {
-  "d": "2026-12-03",
-  "loc": "L45285195",
-  "name": "Vermont State University, Randolph--Campus",
-  "complete": true,
-  "sp": [
-   "haiwoo",
-   "amecro",
-   "bkcchi",
-   "snobun",
-   "slcjun"
-  ]
- },
- "S414741397": {
-  "d": "2026-12-03",
-  "loc": "L752011",
-  "name": "Lake Fairlee - Thetford (457 acres)",
-  "complete": true,
-  "sp": [
-   "cangoo",
-   "mallar3",
-   "ambduc",
-   "hoomer",
-   "baleag",
-   "amecro",
-   "rebnut"
-  ]
- },
  "S419942991": {
   "d": "2026-12-26",
   "loc": "L10013713",
@@ -1582,6 +1500,106 @@
   "complete": false,
   "sp": [
    "pilwoo"
+  ]
+ },
+ "S421551811": {
+  "d": "2026-12-31",
+  "loc": "L21998966",
+  "name": "Bradford House",
+  "complete": false,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "evegro",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S421449890": {
+  "d": "2026-12-31",
+  "loc": "L81248492",
+  "name": "43.90791, -72.15777",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "whbnut",
+   "norcar"
+  ]
+ },
+ "S421450269": {
+  "d": "2026-12-31",
+  "loc": "L81248534",
+  "name": "(43.9508,-72.1173)",
+  "complete": false,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S421430015": {
+  "d": "2026-12-31",
+  "loc": "L752011",
+  "name": "Lake Fairlee - Thetford (457 acres)",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "dabduc1",
+   "hoomer",
+   "baleag",
+   "amecro"
+  ]
+ },
+ "S421426922": {
+  "d": "2026-12-31",
+  "loc": "L3266189",
+  "name": "Blue Moon Rd, Strafford",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "evegro",
+   "purfin",
+   "amegfi"
+  ]
+ },
+ "S421507554": {
+  "d": "2026-12-31",
+  "loc": "L3266189",
+  "name": "Blue Moon Rd, Strafford",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "evegro",
+   "purfin",
+   "amegfi"
+  ]
+ },
+ "S421615053": {
+  "d": "2026-12-30",
+  "loc": "L7575216",
+  "name": "Cookeville Center",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amegfi",
+   "daejun",
+   "norcar"
   ]
  }
 }

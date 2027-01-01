@@ -1088,15 +1088,6 @@
    "norcar"
   ]
  },
- "S414753918": {
-  "d": "2026-12-03",
-  "loc": "L11411295",
-  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
-  "complete": false,
-  "sp": [
-   "bkcchi"
-  ]
- },
  "S420029109": {
   "d": "2026-12-26",
   "loc": "L81002800",
@@ -1249,6 +1240,91 @@
   "complete": false,
   "sp": [
    "commer"
+  ]
+ },
+ "S421561318": {
+  "d": "2026-12-31",
+  "loc": "L12544134",
+  "name": "Trail to Leavitt Pond, Grantham",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "comrav",
+   "bkcchi"
+  ]
+ },
+ "S421561317": {
+  "d": "2026-12-31",
+  "loc": "L12544134",
+  "name": "Trail to Leavitt Pond, Grantham",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "comrav",
+   "bkcchi"
+  ]
+ },
+ "S421483378": {
+  "d": "2026-12-31",
+  "loc": "L18197678",
+  "name": "Great Meadow--Trail South from Boat Launch, Charlestown",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "gresca",
+   "comgol",
+   "hoomer",
+   "coohaw",
+   "rolhaw",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "horlar",
+   "eursta",
+   "easblu",
+   "amerob",
+   "cedwax",
+   "snobun",
+   "amtspa",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421495115": {
+  "d": "2026-12-31",
+  "loc": "L18197678",
+  "name": "Great Meadow--Trail South from Boat Launch, Charlestown",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "gresca",
+   "comgol",
+   "hoomer",
+   "coohaw",
+   "rolhaw",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "horlar",
+   "eursta",
+   "easblu",
+   "amerob",
+   "cedwax",
+   "snobun",
+   "amtspa",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421447126": {
+  "d": "2026-12-30",
+  "loc": "L11411295",
+  "name": "440 Burpee Hill Road, Grantham, New Hampshire, US (43.518, -72.128)",
+  "complete": false,
+  "sp": [
+   "bkcchi"
   ]
  }
 }

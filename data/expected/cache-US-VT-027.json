@@ -4501,5 +4501,442 @@
    "daejun",
    "whtspa"
   ]
+ },
+ "S421569627": {
+  "d": "2026-12-31",
+  "loc": "L9257800",
+  "name": "Cady Brook Trail",
+  "complete": true,
+  "sp": [
+   "comrav",
+   "bkcchi"
+  ]
+ },
+ "S421542500": {
+  "d": "2026-12-31",
+  "loc": "L8092679",
+  "name": "Pompy Farm Oxbow",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "amerob",
+   "cedwax",
+   "amtspa",
+   "slcjun",
+   "sonspa"
+  ]
+ },
+ "S421533127": {
+  "d": "2026-12-31",
+  "loc": "L712851",
+  "name": "Ompompanoosuc rivermouth",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "agwtea1",
+   "hoomer",
+   "commer"
+  ]
+ },
+ "S421578962": {
+  "d": "2026-12-31",
+  "loc": "L37857952",
+  "name": "Kilowatt south, -72.30328",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "comgol",
+   "hoomer",
+   "commer",
+   "moudov",
+   "blujay",
+   "amecro",
+   "carwre",
+   "normoc",
+   "daejun"
+  ]
+ },
+ "S421528159": {
+  "d": "2026-12-31",
+  "loc": "L47800014",
+  "name": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S421529210": {
+  "d": "2026-12-31",
+  "loc": "L209036",
+  "name": "Ledyard Bridge Area, Connecticut River",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer"
+  ]
+ },
+ "S421519008": {
+  "d": "2026-12-31",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "rocpig1",
+   "blujay",
+   "amecro",
+   "carwre",
+   "amerob",
+   "houspa",
+   "slcjun"
+  ]
+ },
+ "S421511138": {
+  "d": "2026-12-31",
+  "loc": "L249167",
+  "name": "Lyman Point Park",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "moudov",
+   "rebwoo",
+   "amecro",
+   "whbnut2",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "amegfi"
+  ]
+ },
+ "S421516356": {
+  "d": "2026-12-31",
+  "loc": "L81258827",
+  "name": "Skyline Drive, Sterling Springs, White River Junction US-VT (43.6659,-72.3228)",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amerob",
+   "houfin",
+   "norcar"
+  ]
+ },
+ "S421496490": {
+  "d": "2026-12-31",
+  "loc": "L39142504",
+  "name": "Jasmin Auto wetland",
+  "complete": true,
+  "sp": [
+   "coohaw",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "amegfi",
+   "slcjun",
+   "rewbla",
+   "norcar"
+  ]
+ },
+ "S421518883": {
+  "d": "2026-12-31",
+  "loc": "L55218489",
+  "name": "Sterling Springs (Private), White River Junction US-VT (43.6672,-72.3234)",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "carwre",
+   "houfin",
+   "amegfi",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421475628": {
+  "d": "2026-12-31",
+  "loc": "L752029",
+  "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "baleag",
+   "blujay",
+   "amecro",
+   "comrav",
+   "tuftit",
+   "carwre",
+   "eursta",
+   "amerob",
+   "houspa",
+   "houfin",
+   "pinsis",
+   "amtspa",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S421467789": {
+  "d": "2026-12-31",
+  "loc": "L47800014",
+  "name": "Simon Pearce - Windsor US-VT 43.51721, -72.40171",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "eursta",
+   "easblu",
+   "amerob",
+   "amegfi",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421493115": {
+  "d": "2026-12-31",
+  "loc": "L17454648",
+  "name": "163 Clay Hill Rd, Hartland US-VT (43.5938,-72.3811)",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amerob",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S421461182": {
+  "d": "2026-12-31",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "rinduc",
+   "comgol",
+   "hoomer",
+   "commer",
+   "rocpig1",
+   "moudov",
+   "rethaw",
+   "blujay",
+   "amecro",
+   "normoc",
+   "whcspa",
+   "norcar"
+  ]
+ },
+ "S421480474": {
+  "d": "2026-12-31",
+  "loc": "L1418741",
+  "name": "Great Hawk Hawkcrest-Sparrow Hawk Rd",
+  "complete": true,
+  "sp": []
+ },
+ "S421481944": {
+  "d": "2026-12-31",
+  "loc": "L968418",
+  "name": "Great Hawk",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "tuftit"
+  ]
+ },
+ "S421429988": {
+  "d": "2026-12-31",
+  "loc": "L55672753",
+  "name": "Kate’s Yard Windsor US-VT 43.54108, -72.47920",
+  "complete": true,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S421589511": {
+  "d": "2026-12-31",
+  "loc": "L57377545",
+  "name": "Wilder Yard",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "houfin",
+   "slcjun"
+  ]
+ },
+ "S421481783": {
+  "d": "2026-12-31",
+  "loc": "L968418",
+  "name": "Great Hawk",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amerob",
+   "cedwax",
+   "amegfi"
+  ]
+ },
+ "S421445517": {
+  "d": "2026-12-31",
+  "loc": "L3264250",
+  "name": "Home, Breezy Hill Rd",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo1",
+   "haiwoo2",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "easblu",
+   "amegfi",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421481592": {
+  "d": "2026-12-31",
+  "loc": "L968418",
+  "name": "Great Hawk",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "amerob"
+  ]
+ },
+ "S421614896": {
+  "d": "2026-12-31",
+  "loc": "L8308321",
+  "name": "1 Richmond Farm",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "eursta",
+   "purfin",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S421616103": {
+  "d": "2026-12-31",
+  "loc": "L3577866",
+  "name": "610 Lakota",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "eursta",
+   "purfin",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S421481167": {
+  "d": "2026-12-31",
+  "loc": "L968418",
+  "name": "Great Hawk",
+  "complete": true,
+  "sp": []
+ },
+ "S421481026": {
+  "d": "2026-12-31",
+  "loc": "L1418741",
+  "name": "Great Hawk Hawkcrest-Sparrow Hawk Rd",
+  "complete": true,
+  "sp": []
+ },
+ "S421483025": {
+  "d": "2026-12-31",
+  "loc": "L297975",
+  "name": "230 Elm St, Norwich",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "houfin",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421417976": {
+  "d": "2026-12-30",
+  "loc": "L165599",
+  "name": "VINS Quechee Nature Center",
+  "complete": false,
+  "sp": [
+   "dowwoo",
+   "haiwoo",
+   "bkcchi",
+   "tuftit",
+   "rebnut"
+  ]
  }
 }

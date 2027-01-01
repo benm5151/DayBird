@@ -4760,5 +4760,428 @@
    "daejun",
    "norcar"
   ]
+ },
+ "S421576886": {
+  "d": "2026-12-31",
+  "loc": "L81267663",
+  "name": "370 Miracle Mile, Lebanon, New Hampshire, US (43.637, -72.288)",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S421563629": {
+  "d": "2026-12-31",
+  "loc": "L1257753",
+  "name": "Mascoma Lake, Enfield",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "pilwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit"
+  ]
+ },
+ "S421585681": {
+  "d": "2026-12-31",
+  "loc": "L21518987",
+  "name": "Lebanon Municipal Airport, Lebanon US-NH (43.6249,-72.3109)",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "amecro",
+   "bkcchi",
+   "easblu",
+   "bnhcow"
+  ]
+ },
+ "S421589413": {
+  "d": "2026-12-31",
+  "loc": "L11876172",
+  "name": "Upper Baker Pond, Orford",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S421518812": {
+  "d": "2026-12-31",
+  "loc": "L1184560",
+  "name": "Comerford Reservoir, Monroe",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "comloo",
+   "blujay",
+   "amecro",
+   "comrav"
+  ]
+ },
+ "S421522845": {
+  "d": "2026-12-31",
+  "loc": "L81259793",
+  "name": "Whitten Woods (North Peak)",
+  "complete": false,
+  "sp": [
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut"
+  ]
+ },
+ "S421513719": {
+  "d": "2026-12-31",
+  "loc": "L7375052",
+  "name": "401 Dorchester Road, Lyme, New Hampshire, US (43.799, -72.085)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "evegro",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421506604": {
+  "d": "2026-12-31",
+  "loc": "L44824063",
+  "name": "King Bird Sanctuary and Trescott Ridge Wetlands, Etna",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "amerob",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421480719": {
+  "d": "2026-12-31",
+  "loc": "L75139470",
+  "name": "West Lebanon—Rock Ridge (private)",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "easblu",
+   "cedwax",
+   "evegro",
+   "houfin",
+   "amegfi",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421522143": {
+  "d": "2026-12-31",
+  "loc": "L81259600",
+  "name": "Mill Pond (Lane)",
+  "complete": false,
+  "sp": [
+   "rocpig1",
+   "ribgul",
+   "amhgul1",
+   "amecro",
+   "bkcchi",
+   "rebnut",
+   "pingro",
+   "houfin",
+   "redpol1",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S421522483": {
+  "d": "2026-12-31",
+  "loc": "L42689347",
+  "name": "Private residence, North Woodstock, New Hampshire, US",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amegfi",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421460958": {
+  "d": "2026-12-31",
+  "loc": "L78684623",
+  "name": "10 King Rd, Etna NH Home",
+  "complete": false,
+  "sp": [
+   "rebwoo",
+   "bkcchi"
+  ]
+ },
+ "S421472566": {
+  "d": "2026-12-31",
+  "loc": "L13195777",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22443, -71.82502",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut2",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S421520696": {
+  "d": "2026-12-31",
+  "loc": "L60095779",
+  "name": "Squam Lake--Squam Lakes Association boat launch, Holderness",
+  "complete": false,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "comgol",
+   "hoomer",
+   "commer",
+   "ribgul",
+   "glagul",
+   "belkin1",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "brncre",
+   "easblu",
+   "amerob",
+   "pinsis",
+   "amegfi",
+   "norcar"
+  ]
+ },
+ "S421509192": {
+  "d": "2026-12-31",
+  "loc": "L37807260",
+  "name": "Moore Reservoir--Scenic Picnic Area",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "larus",
+   "amecro",
+   "comrav"
+  ]
+ },
+ "S421608934": {
+  "d": "2026-12-31",
+  "loc": "L2292932",
+  "name": "Lonesome Lake, Lincoln",
+  "complete": true,
+  "sp": [
+   "comrav",
+   "amerob",
+   "cedwax",
+   "pingro"
+  ]
+ },
+ "S421519218": {
+  "d": "2026-12-31",
+  "loc": "L1004593",
+  "name": "Livermore Falls State Forest, Holderness",
+  "complete": false,
+  "sp": [
+   "haiwoo",
+   "amecro",
+   "evegro"
+  ]
+ },
+ "S421440670": {
+  "d": "2026-12-31",
+  "loc": "L21878279",
+  "name": "Lackie Farm (Upper Valley Land Trust)",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "eursta",
+   "easblu",
+   "daejun"
+  ]
+ },
+ "S421433712": {
+  "d": "2026-12-31",
+  "loc": "L779633",
+  "name": "Bedell Bridge State Historic Site, Haverhill",
+  "complete": true,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S421480154": {
+  "d": "2026-12-31",
+  "loc": "L25632606",
+  "name": "Backyard, 2 Aldrich Ave, West Lebanon",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "tuftit",
+   "whbnut",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421431693": {
+  "d": "2026-12-31",
+  "loc": "L278186",
+  "name": "Trudeau Rd., Bethlehem",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "daejun"
+  ]
+ },
+ "S421424603": {
+  "d": "2026-12-31",
+  "loc": "L40125340",
+  "name": "Littleton Patriot's Dr",
+  "complete": true,
+  "sp": [
+   "herthr",
+   "daejun"
+  ]
+ },
+ "S421421806": {
+  "d": "2026-12-31",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "rebnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421421804": {
+  "d": "2026-12-31",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "rebnut",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421429645": {
+  "d": "2026-12-30",
+  "loc": "L11876172",
+  "name": "Upper Baker Pond, Orford",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421456843": {
+  "d": "2026-12-30",
+  "loc": "L4243625",
+  "name": "9 Quail Drive, Etna",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "bkcchi",
+   "tuftit",
+   "rebnut",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421455839": {
+  "d": "2026-12-29",
+  "loc": "L4243625",
+  "name": "9 Quail Drive, Etna",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "carwre",
+   "amegfi"
+  ]
+ },
+ "S421656279": {
+  "d": "2026-12-23",
+  "loc": "L57104622",
+  "name": "15 Trescott Road, Hanover, New Hampshire, US (43.707, -72.247)",
+  "complete": false,
+  "sp": [
+   "wiltur"
+  ]
  }
 }

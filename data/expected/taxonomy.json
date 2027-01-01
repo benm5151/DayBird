@@ -430,5 +430,30 @@
  "falcon": {
   "name": "falcon sp.",
   "category": "spuh"
+ },
+ "glagul": {
+  "name": "Glaucous Gull",
+  "category": "species"
+ },
+ "larus": {
+  "name": "gull sp.",
+  "category": "spuh"
+ },
+ "bnhcow": {
+  "name": "Brown-headed Cowbird",
+  "category": "species"
+ },
+ "rolhaw": {
+  "name": "Rough-legged Hawk",
+  "category": "species"
+ },
+ "agwtea1": {
+  "name": "Green-winged Teal (American)",
+  "category": "issf",
+  "reportAs": "gnwtea"
+ },
+ "dabduc1": {
+  "name": "dabbling duck sp.",
+  "category": "spuh"
  }
 }
