@@ -5183,5 +5183,1474 @@
   "sp": [
    "wiltur"
   ]
+ },
+ "S421992683": {
+  "d": "2027-01-01",
+  "loc": "L167093",
+  "name": "Wilder Dam Reservoir, Lebanon",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "commer",
+   "normoc"
+  ]
+ },
+ "S421991385": {
+  "d": "2027-01-01",
+  "loc": "L74526552",
+  "name": "60 Alta Boulevard, Lebanon, New Hampshire",
+  "complete": true,
+  "sp": [
+   "brdowl"
+  ]
+ },
+ "S421994120": {
+  "d": "2027-01-01",
+  "loc": "L74526552",
+  "name": "60 Alta Boulevard, Lebanon, New Hampshire",
+  "complete": true,
+  "sp": [
+   "brdowl"
+  ]
+ },
+ "S422001474": {
+  "d": "2027-01-01",
+  "loc": "L14032819",
+  "name": "Dartmouth College, Hanover",
+  "complete": true,
+  "sp": [
+   "pilwoo"
+  ]
+ },
+ "S422006495": {
+  "d": "2027-01-01",
+  "loc": "L14032819",
+  "name": "Dartmouth College, Hanover",
+  "complete": true,
+  "sp": [
+   "pilwoo"
+  ]
+ },
+ "S421984653": {
+  "d": "2027-01-01",
+  "loc": "L38402296",
+  "name": "Dartmouth College, Hanover US-NH 43.70068, -72.28939",
+  "complete": true,
+  "sp": [
+   "houspa"
+  ]
+ },
+ "S422006513": {
+  "d": "2027-01-01",
+  "loc": "L38402296",
+  "name": "Dartmouth College, Hanover US-NH 43.70068, -72.28939",
+  "complete": true,
+  "sp": [
+   "houspa"
+  ]
+ },
+ "S421980333": {
+  "d": "2027-01-01",
+  "loc": "L24595286",
+  "name": "Nathan's Garden, Hanover",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "daejun"
+  ]
+ },
+ "S422006530": {
+  "d": "2027-01-01",
+  "loc": "L24595286",
+  "name": "Nathan's Garden, Hanover",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "daejun"
+  ]
+ },
+ "S422018733": {
+  "d": "2027-01-01",
+  "loc": "L81259600",
+  "name": "Mill Pond (Ashland)",
+  "complete": false,
+  "sp": [
+   "comrav",
+   "norcar"
+  ]
+ },
+ "S421972910": {
+  "d": "2027-01-01",
+  "loc": "L812023",
+  "name": "Connecticut River--Mink Brook Point, Hanover",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "rebwoo",
+   "bkcchi",
+   "brncre"
+  ]
+ },
+ "S422006543": {
+  "d": "2027-01-01",
+  "loc": "L812023",
+  "name": "Connecticut River--Mink Brook Point, Hanover",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "rebwoo",
+   "bkcchi",
+   "brncre"
+  ]
+ },
+ "S421960856": {
+  "d": "2027-01-01",
+  "loc": "L58019287",
+  "name": "4 Maple St, Hanover US-NH (43.7000,-72.2909)",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "haiwoo",
+   "bkcchi",
+   "whbnut",
+   "amerob",
+   "houfin",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S422006557": {
+  "d": "2027-01-01",
+  "loc": "L58019287",
+  "name": "4 Maple St, Hanover US-NH (43.7000,-72.2909)",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "haiwoo",
+   "bkcchi",
+   "whbnut",
+   "amerob",
+   "houfin",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S422004684": {
+  "d": "2027-01-01",
+  "loc": "L81337008",
+  "name": "88 Greensboro Rd, Hanover US-NH 43.69030, -72.25187",
+  "complete": false,
+  "sp": [
+   "amerob"
+  ]
+ },
+ "S422006482": {
+  "d": "2027-01-01",
+  "loc": "L81337008",
+  "name": "88 Greensboro Rd, Hanover US-NH 43.69030, -72.25187",
+  "complete": false,
+  "sp": [
+   "amerob"
+  ]
+ },
+ "S422137163": {
+  "d": "2027-01-01",
+  "loc": "L167093",
+  "name": "Wilder Dam Reservoir, Lebanon",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "rinduc",
+   "comgol",
+   "hoomer",
+   "commer",
+   "rocpig1"
+  ]
+ },
+ "S421944101": {
+  "d": "2027-01-01",
+  "loc": "L81327475",
+  "name": "36 Partridge Rd, Etna US-NH 43.69906, -72.21387",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "bkcchi",
+   "tuftit",
+   "easblu",
+   "amegfi"
+  ]
+ },
+ "S422043840": {
+  "d": "2027-01-01",
+  "loc": "L81327475",
+  "name": "36 Partridge Rd, Etna US-NH 43.69906, -72.21387",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "bkcchi",
+   "tuftit",
+   "easblu",
+   "amegfi"
+  ]
+ },
+ "S422121206": {
+  "d": "2027-01-01",
+  "loc": "L22149060",
+  "name": "Bridge Street Park, West Lebanon",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "perfal",
+   "bkcchi",
+   "amerob",
+   "cedwax",
+   "daejun"
+  ]
+ },
+ "S421932277": {
+  "d": "2027-01-01",
+  "loc": "L1948780",
+  "name": "Baker's Crossing Conservation Area, Lebanon",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S421934949": {
+  "d": "2027-01-01",
+  "loc": "L81325965",
+  "name": "Daniel Webster Highway, Bethlehem, New Hampshire, US (44.246, -71.624)",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S421935046": {
+  "d": "2027-01-01",
+  "loc": "L81325965",
+  "name": "Daniel Webster Highway, Bethlehem, New Hampshire, US (44.246, -71.624)",
+  "complete": false,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S421944397": {
+  "d": "2027-01-01",
+  "loc": "L30686167",
+  "name": "2 Ferson Rd, Hanover US-NH 43.74610, -72.17521",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "bkcchi",
+   "tuftit",
+   "whbnut"
+  ]
+ },
+ "S421960418": {
+  "d": "2027-01-01",
+  "loc": "L30686167",
+  "name": "2 Ferson Rd, Hanover US-NH 43.74610, -72.17521",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "bkcchi",
+   "tuftit",
+   "whbnut"
+  ]
+ },
+ "S421929054": {
+  "d": "2027-01-01",
+  "loc": "L81324973",
+  "name": "Goose Pond Rd, Lyme, NH",
+  "complete": false,
+  "sp": [
+   "brncre"
+  ]
+ },
+ "S421949101": {
+  "d": "2027-01-01",
+  "loc": "L2660769",
+  "name": "Huntington Hill WMA, Hanover",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "amerob",
+   "daejun"
+  ]
+ },
+ "S421960393": {
+  "d": "2027-01-01",
+  "loc": "L2660769",
+  "name": "Huntington Hill WMA, Hanover",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "amerob",
+   "daejun"
+  ]
+ },
+ "S421914791": {
+  "d": "2027-01-01",
+  "loc": "L81322638",
+  "name": "342 Hanover Center Rd, Etna US-NH 43.71786, -72.19977",
+  "complete": false,
+  "sp": [
+   "bkcchi"
+  ]
+ },
+ "S421918527": {
+  "d": "2027-01-01",
+  "loc": "L81322638",
+  "name": "342 Hanover Center Rd, Etna US-NH 43.71786, -72.19977",
+  "complete": false,
+  "sp": [
+   "bkcchi"
+  ]
+ },
+ "S421929409": {
+  "d": "2027-01-01",
+  "loc": "L81325040",
+  "name": "63–163 E Thetford Rd, Lyme US-NH 43.80815, -72.17122",
+  "complete": false,
+  "sp": [
+   "rethaw"
+  ]
+ },
+ "S421912905": {
+  "d": "2027-01-01",
+  "loc": "L44824063",
+  "name": "King Bird Sanctuary and Trescott Ridge Wetlands, Etna",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421918516": {
+  "d": "2027-01-01",
+  "loc": "L44824063",
+  "name": "King Bird Sanctuary and Trescott Ridge Wetlands, Etna",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "eursta",
+   "amerob",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S422086501": {
+  "d": "2027-01-01",
+  "loc": "L81350100",
+  "name": "3705–3711 Main St, Bethlehem US-NH (44.2717,-71.6306)",
+  "complete": false,
+  "sp": [
+   "baleag"
+  ]
+ },
+ "S421919339": {
+  "d": "2027-01-01",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "dowwoo1"
+  ]
+ },
+ "S421929712": {
+  "d": "2027-01-01",
+  "loc": "L81325100",
+  "name": "10 River Rd, Hanover US-NH 43.75164, -72.22259",
+  "complete": true,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S421897652": {
+  "d": "2027-01-01",
+  "loc": "L19859495",
+  "name": "Hudson Farm, Hanover",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amerob",
+   "evegro",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S421918539": {
+  "d": "2027-01-01",
+  "loc": "L19859495",
+  "name": "Hudson Farm, Hanover",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amerob",
+   "evegro",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S422122702": {
+  "d": "2027-01-01",
+  "loc": "L1869469",
+  "name": "Lebanon Airport",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "amecro",
+   "bkcchi",
+   "carwre",
+   "eursta",
+   "amerob",
+   "amegfi"
+  ]
+ },
+ "S421876133": {
+  "d": "2027-01-01",
+  "loc": "L42689347",
+  "name": "Private residence, North Woodstock, New Hampshire, US",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421869775": {
+  "d": "2027-01-01",
+  "loc": "L74919209",
+  "name": "644 Swiftwater Rd, Woodsville US-NH (44.1423,-72.0039)",
+  "complete": false,
+  "sp": [
+   "brdowl",
+   "blujay",
+   "daejun"
+  ]
+ },
+ "S421876096": {
+  "d": "2027-01-01",
+  "loc": "L81316444",
+  "name": "27 Main Street, Lincoln, New Hampshire, US (44.038, -71.676) Colombia",
+  "complete": true,
+  "sp": [
+   "bkcchi"
+  ]
+ },
+ "S421943687": {
+  "d": "2027-01-01",
+  "loc": "L81327350",
+  "name": "Sahegenet Falls Rec Area",
+  "complete": false,
+  "sp": [
+   "amecro",
+   "whbnut"
+  ]
+ },
+ "S421851743": {
+  "d": "2027-01-01",
+  "loc": "L81312615",
+  "name": "1439 U.S. 3, Campton, New Hampshire, US (43.808, -71.673) White Mountain Range",
+  "complete": true,
+  "sp": [
+   "baleag",
+   "amecro",
+   "amerob"
+  ]
+ },
+ "S421863895": {
+  "d": "2027-01-01",
+  "loc": "L42433808",
+  "name": "Hebron Town Forest Trail, Hebron US-NH 43.70479, -71.81773",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut",
+   "brncre"
+  ]
+ },
+ "S421833682": {
+  "d": "2027-01-01",
+  "loc": "L81309873",
+  "name": "386 N Plainfield Rd, Lebanon US-NH (43.6111,-72.3266)",
+  "complete": false,
+  "sp": [
+   "dowwoo",
+   "amecro",
+   "amerob"
+  ]
+ },
+ "S421942591": {
+  "d": "2027-01-01",
+  "loc": "L7922375",
+  "name": "Little Squam Lake (overall)",
+  "complete": false,
+  "sp": [
+   "hoomer"
+  ]
+ },
+ "S421845028": {
+  "d": "2027-01-01",
+  "loc": "L44824063",
+  "name": "King Bird Sanctuary and Trescott Ridge Wetlands, Etna",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "rebnut",
+   "carwre",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "pinsis",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421824766": {
+  "d": "2027-01-01",
+  "loc": "L29739233",
+  "name": "Costello Field",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "blujay",
+   "amecro"
+  ]
+ },
+ "S421825965": {
+  "d": "2027-01-01",
+  "loc": "L81308718",
+  "name": "333 River Road, Piermont, New Hampshire, US (44.017, -72.078)",
+  "complete": false,
+  "sp": [
+   "wiltur",
+   "tuftit"
+  ]
+ },
+ "S421822937": {
+  "d": "2027-01-01",
+  "loc": "L40125340",
+  "name": "Littleton Patriot's Dr",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "tuftit",
+   "herthr",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S421835404": {
+  "d": "2027-01-01",
+  "loc": "L3164760",
+  "name": "Pine Park, Hanover",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "amerob"
+  ]
+ },
+ "S421877383": {
+  "d": "2027-01-01",
+  "loc": "L4753329",
+  "name": "Trescott Water Supply Lands, Hanover",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "carwre",
+   "easblu",
+   "amerob",
+   "purfin",
+   "norcar"
+  ]
+ },
+ "S421879317": {
+  "d": "2027-01-01",
+  "loc": "L4753329",
+  "name": "Trescott Water Supply Lands, Hanover",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "carwre",
+   "easblu",
+   "amerob",
+   "purfin",
+   "norcar"
+  ]
+ },
+ "S422005002": {
+  "d": "2027-01-01",
+  "loc": "L81337061",
+  "name": "21 Trescott Rd, Etna US-NH 43.70680, -72.24572",
+  "complete": false,
+  "sp": [
+   "blujay",
+   "comrav"
+  ]
+ },
+ "S422043831": {
+  "d": "2027-01-01",
+  "loc": "L81337061",
+  "name": "21 Trescott Rd, Etna US-NH 43.70680, -72.24572",
+  "complete": false,
+  "sp": [
+   "blujay",
+   "comrav"
+  ]
+ },
+ "S421940959": {
+  "d": "2027-01-01",
+  "loc": "L60095779",
+  "name": "Squam Lake--Squam Lakes Association boat launch, Holderness",
+  "complete": false,
+  "sp": [
+   "rocpig1",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "normoc",
+   "norcar"
+  ]
+ },
+ "S421814907": {
+  "d": "2027-01-01",
+  "loc": "L16821827",
+  "name": "Wilson's Landing, Hanover",
+  "complete": true,
+  "sp": [
+   "gnwtea",
+   "blujay",
+   "bkcchi",
+   "brncre"
+  ]
+ },
+ "S422032957": {
+  "d": "2027-01-01",
+  "loc": "L4243625",
+  "name": "9 Quail Drive, Etna",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "carwre",
+   "houfin",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S421915643": {
+  "d": "2027-01-01",
+  "loc": "L526503",
+  "name": "*Kendal at Hanover feeders, 32 Penn Rd. (previously called 80 Lyme Road)",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "houspa",
+   "daejun"
+  ]
+ },
+ "S421807845": {
+  "d": "2027-01-01",
+  "loc": "L39271442",
+  "name": "41 Grasse Rd, Hanover US-NH 43.71683, -72.25108",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "slcjun"
+  ]
+ },
+ "S421814557": {
+  "d": "2027-01-01",
+  "loc": "L39271442",
+  "name": "41 Grasse Rd, Hanover US-NH 43.71683, -72.25108",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "slcjun"
+  ]
+ },
+ "S421940055": {
+  "d": "2027-01-01",
+  "loc": "L81259600",
+  "name": "Mill Pond (Ashland)",
+  "complete": false,
+  "sp": [
+   "comrav",
+   "bkcchi"
+  ]
+ },
+ "S421797267": {
+  "d": "2027-01-01",
+  "loc": "L81304607",
+  "name": "80–98 Curtiss Rd, Hanover US-NH (43.7192,-72.2708)",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "amerob",
+   "houfin",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421814534": {
+  "d": "2027-01-01",
+  "loc": "L81304607",
+  "name": "80–98 Curtiss Rd, Hanover US-NH (43.7192,-72.2708)",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "amerob",
+   "houfin",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421801900": {
+  "d": "2027-01-01",
+  "loc": "L3083939",
+  "name": "Dartmouth College--Occom Pond, Hanover",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "cedwax"
+  ]
+ },
+ "S421925976": {
+  "d": "2027-01-01",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo1",
+   "bkcchi",
+   "whbnut2",
+   "amegfi"
+  ]
+ },
+ "S421782895": {
+  "d": "2027-01-01",
+  "loc": "L31566357",
+  "name": "Alexandria Backyard",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "tuftit",
+   "daejun"
+  ]
+ },
+ "S421773474": {
+  "d": "2027-01-01",
+  "loc": "L31566357",
+  "name": "Alexandria Backyard",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "daejun"
+  ]
+ },
+ "S421819231": {
+  "d": "2027-01-01",
+  "loc": "L779633",
+  "name": "Bedell Bridge State Historic Site, Haverhill",
+  "complete": true,
+  "sp": [
+   "shshaw",
+   "rethaw",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "brncre",
+   "easblu",
+   "amerob",
+   "amegfi"
+  ]
+ },
+ "S421937316": {
+  "d": "2027-01-01",
+  "loc": "L779633",
+  "name": "Bedell Bridge State Historic Site, Haverhill",
+  "complete": true,
+  "sp": [
+   "shshaw",
+   "rethaw",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "brncre",
+   "easblu",
+   "amerob",
+   "amegfi"
+  ]
+ },
+ "S421939231": {
+  "d": "2027-01-01",
+  "loc": "L779633",
+  "name": "Bedell Bridge State Historic Site, Haverhill",
+  "complete": true,
+  "sp": [
+   "shshaw",
+   "rethaw",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "brncre",
+   "easblu",
+   "amerob",
+   "amegfi"
+  ]
+ },
+ "S421925933": {
+  "d": "2027-01-01",
+  "loc": "L779633",
+  "name": "Bedell Bridge State Historic Site, Haverhill",
+  "complete": true,
+  "sp": [
+   "shshaw",
+   "rethaw",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "gockin",
+   "whbnut",
+   "brncre",
+   "easblu",
+   "amerob",
+   "amegfi"
+  ]
+ },
+ "S421765493": {
+  "d": "2027-01-01",
+  "loc": "L81299930",
+  "name": "25 S Mountain Rd, Lincoln US-NH 44.04283, -71.66950",
+  "complete": false,
+  "sp": [
+   "rocpig1",
+   "amerob",
+   "cedwax"
+  ]
+ },
+ "S421764582": {
+  "d": "2027-01-01",
+  "loc": "L42569215",
+  "name": "520 Dartmouth College Highway, Piermont, New Hampshire, US (44.022, -72.07)",
+  "complete": false,
+  "sp": [
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "easblu"
+  ]
+ },
+ "S421916345": {
+  "d": "2027-01-01",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "bkcchi",
+   "whbnut2"
+  ]
+ },
+ "S421771330": {
+  "d": "2027-01-01",
+  "loc": "L31863119",
+  "name": "Ray School",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amerob",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S421936627": {
+  "d": "2027-01-01",
+  "loc": "L16596880",
+  "name": "633 New Hampshire 10, Orford, New Hampshire, US (43.9, -72.138)",
+  "complete": false,
+  "sp": [
+   "amecro",
+   "amerob",
+   "daejun"
+  ]
+ },
+ "S421936629": {
+  "d": "2027-01-01",
+  "loc": "L16596880",
+  "name": "633 New Hampshire 10, Orford, New Hampshire, US (43.9, -72.138)",
+  "complete": false,
+  "sp": [
+   "amecro",
+   "amerob",
+   "daejun"
+  ]
+ },
+ "S421762199": {
+  "d": "2027-01-01",
+  "loc": "L32587466",
+  "name": "Hanover Garden Club",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "blujay",
+   "amecro"
+  ]
+ },
+ "S421780025": {
+  "d": "2027-01-01",
+  "loc": "L16982636",
+  "name": "Loon Mountain Cabin Feeder",
+  "complete": true,
+  "sp": [
+   "bkcchi"
+  ]
+ },
+ "S421785428": {
+  "d": "2027-01-01",
+  "loc": "L14032819",
+  "name": "Dartmouth College, Hanover",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "rebwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "amerob",
+   "cedwax",
+   "norcar"
+  ]
+ },
+ "S422048907": {
+  "d": "2027-01-01",
+  "loc": "L14032819",
+  "name": "Dartmouth College, Hanover",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "rebwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "amerob",
+   "cedwax",
+   "norcar"
+  ]
+ },
+ "S421814566": {
+  "d": "2027-01-01",
+  "loc": "L25632606",
+  "name": "Backyard, 2 Aldrich Ave, West Lebanon",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421755436": {
+  "d": "2027-01-01",
+  "loc": "L3083939",
+  "name": "Dartmouth College--Occom Pond, Hanover",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "brncre",
+   "carwre",
+   "amerob",
+   "houfin",
+   "amegfi",
+   "slcjun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S421814510": {
+  "d": "2027-01-01",
+  "loc": "L3083939",
+  "name": "Dartmouth College--Occom Pond, Hanover",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "brncre",
+   "carwre",
+   "amerob",
+   "houfin",
+   "amegfi",
+   "slcjun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S421753268": {
+  "d": "2027-01-01",
+  "loc": "L227347",
+  "name": "Kendal at Hanover",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "tuftit",
+   "whbnut",
+   "eursta",
+   "amerob",
+   "daejun"
+  ]
+ },
+ "S421810333": {
+  "d": "2027-01-01",
+  "loc": "L7375052",
+  "name": "401 Dorchester Road, Lyme, New Hampshire, US (43.799, -72.085)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "evegro",
+   "norcar"
+  ]
+ },
+ "S422023919": {
+  "d": "2027-01-01",
+  "loc": "L72248582",
+  "name": "Lakeview Lane",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "haiwoo",
+   "bkcchi",
+   "tuftit",
+   "daejun"
+  ]
+ },
+ "S421952366": {
+  "d": "2027-01-01",
+  "loc": "L81328947",
+  "name": "232 Union Street, Lyme, New Hampshire, US (43.796, -72.17)",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "moudov",
+   "coohaw",
+   "rethaw",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "ruckin",
+   "gockin",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "carwre",
+   "eursta",
+   "easblu",
+   "amerob",
+   "cedwax",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "whtspa",
+   "rewbla",
+   "norcar"
+  ]
+ },
+ "S421739535": {
+  "d": "2027-01-01",
+  "loc": "L29140061",
+  "name": "Grasse Rd",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut",
+   "amerob"
+  ]
+ },
+ "S421749721": {
+  "d": "2027-01-01",
+  "loc": "L15738503",
+  "name": "254 Kathy Rae Dr, Sugar Hill US-NH 44.22442, -71.82505",
+  "complete": true,
+  "sp": [
+   "haiwoo2",
+   "blujay",
+   "bkcchi",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S421728958": {
+  "d": "2027-01-01",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "easblu",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421728956": {
+  "d": "2027-01-01",
+  "loc": "L14188824",
+  "name": "Eagle's Rest, 236 Dame Hill Rd, Orford US-NH 43.89400, -72.08934",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "easblu",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421744995": {
+  "d": "2027-01-01",
+  "loc": "L3164760",
+  "name": "Pine Park, Hanover",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421745147": {
+  "d": "2027-01-01",
+  "loc": "L3164760",
+  "name": "Pine Park, Hanover",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421997819": {
+  "d": "2027-01-01",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S421928984": {
+  "d": "2026-12-31",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut2",
+   "amegfi"
+  ]
+ },
+ "S421928248": {
+  "d": "2026-12-31",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": false,
+  "sp": [
+   "whbnut2"
+  ]
+ },
+ "S421989254": {
+  "d": "2026-12-31",
+  "loc": "L43127098",
+  "name": "629 Dyke Road, Sugar Hill, New Hampshire, US (44.188, -71.821)",
+  "complete": true,
+  "sp": [
+   "pilwoo"
+  ]
+ },
+ "S421997645": {
+  "d": "2026-12-31",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S421982147": {
+  "d": "2026-12-30",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "bkcchi",
+   "whbnut2",
+   "amegfi"
+  ]
+ },
+ "S421997545": {
+  "d": "2026-12-30",
+  "loc": "L24123929",
+  "name": "🏡",
+  "complete": false,
+  "sp": [
+   "bkcchi",
+   "whbnut"
+  ]
+ },
+ "S421981046": {
+  "d": "2026-12-29",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "bkcchi",
+   "tuftit",
+   "whbnut2",
+   "amegfi"
+  ]
+ },
+ "S421980214": {
+  "d": "2026-12-29",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "whbnut2",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S421978797": {
+  "d": "2026-12-28",
+  "loc": "L3337187",
+  "name": "Fox Run Rd near Big Rock Rd, Lincoln",
+  "complete": true,
+  "sp": [
+   "dowwoo1",
+   "haiwoo2",
+   "bkcchi",
+   "whbnut2",
+   "amegfi"
+  ]
  }
 }

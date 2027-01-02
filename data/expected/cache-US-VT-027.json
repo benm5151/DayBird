@@ -4938,5 +4938,1295 @@
    "tuftit",
    "rebnut"
   ]
+ },
+ "S421979129": {
+  "d": "2027-01-01",
+  "loc": "L81332795",
+  "name": "North Pomfret, residence",
+  "complete": false,
+  "sp": [
+   "whcspa"
+  ]
+ },
+ "S421996264": {
+  "d": "2027-01-01",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "rinduc",
+   "hoomer",
+   "commer",
+   "moudov",
+   "baleag",
+   "haiwoo",
+   "pilwoo",
+   "bkcchi",
+   "amerob",
+   "houfin",
+   "daejun"
+  ]
+ },
+ "S421996263": {
+  "d": "2027-01-01",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "rinduc",
+   "hoomer",
+   "commer",
+   "moudov",
+   "baleag",
+   "haiwoo",
+   "pilwoo",
+   "bkcchi",
+   "amerob",
+   "houfin",
+   "daejun"
+  ]
+ },
+ "S422042922": {
+  "d": "2027-01-01",
+  "loc": "L28577455",
+  "name": "Bradley Hill Rd (Norwich, VT)",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "amerob"
+  ]
+ },
+ "S422042398": {
+  "d": "2027-01-01",
+  "loc": "L81342738",
+  "name": "Union Village Rd",
+  "complete": true,
+  "sp": [
+   "rethaw"
+  ]
+ },
+ "S421980518": {
+  "d": "2027-01-01",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "rinduc",
+   "comgol",
+   "hoomer",
+   "commer",
+   "baleag",
+   "blujay",
+   "normoc",
+   "slcjun",
+   "whcspa"
+  ]
+ },
+ "S421955552": {
+  "d": "2027-01-01",
+  "loc": "L4230810",
+  "name": "Fogg's Hardware Store",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "bkcchi",
+   "tuftit",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "houfin",
+   "norcar"
+  ]
+ },
+ "S421980931": {
+  "d": "2027-01-01",
+  "loc": "L21976297",
+  "name": "Jericho Road, Hartford, Vermont, US (43.66, -72.34)",
+  "complete": true,
+  "sp": [
+   "wiltur",
+   "moudov",
+   "baleag",
+   "brdowl",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "brncre",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "houfin",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421990189": {
+  "d": "2027-01-01",
+  "loc": "L17171051",
+  "name": "Camp Hill, Weathersfield, Vermont, US (43.351, -72.454)",
+  "complete": true,
+  "sp": [
+   "pilwoo",
+   "bkcchi"
+  ]
+ },
+ "S421955730": {
+  "d": "2027-01-01",
+  "loc": "L73512744",
+  "name": "Heart's Hill",
+  "complete": true,
+  "sp": [
+   "pilwoo",
+   "comrav"
+  ]
+ },
+ "S422012342": {
+  "d": "2027-01-01",
+  "loc": "L4297822",
+  "name": "Waterman Rd",
+  "complete": true,
+  "sp": [
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "eursta",
+   "houspa"
+  ]
+ },
+ "S422013794": {
+  "d": "2027-01-01",
+  "loc": "L1099545",
+  "name": "Bethel Village",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "bkcchi",
+   "whbnut",
+   "amegfi"
+  ]
+ },
+ "S422041686": {
+  "d": "2027-01-01",
+  "loc": "L17285576",
+  "name": "Turnpike Road, Norwich",
+  "complete": true,
+  "sp": [
+   "brdowl",
+   "bkcchi"
+  ]
+ },
+ "S421972725": {
+  "d": "2027-01-01",
+  "loc": "L9257800",
+  "name": "Cady Brook Trail",
+  "complete": true,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S421942123": {
+  "d": "2027-01-01",
+  "loc": "L17282692",
+  "name": "Hartford Village, Vermont, US (43.661, -72.341)",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "eursta",
+   "easblu",
+   "houspa",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421963109": {
+  "d": "2027-01-01",
+  "loc": "L752029",
+  "name": "Lake Runnemede / Evarts Pond - (62 acres) - Paradise Park",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "amerob",
+   "amtspa",
+   "daejun",
+   "slcjun",
+   "sonspa"
+  ]
+ },
+ "S421913254": {
+  "d": "2027-01-01",
+  "loc": "L65145269",
+  "name": "160 Barrister Dr, White River Junction US-VT 43.69469, -72.32255",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "houfin",
+   "norcar"
+  ]
+ },
+ "S421913481": {
+  "d": "2027-01-01",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "commer",
+   "moudov",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "carwre",
+   "normoc",
+   "cedwax",
+   "houfin",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421919051": {
+  "d": "2027-01-01",
+  "loc": "L17281449",
+  "name": "VA and VA Cut off to White River bridgee , Hartford, Vermont, US (43.648, -72.34",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "moudov",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "slcjun"
+  ]
+ },
+ "S421903604": {
+  "d": "2027-01-01",
+  "loc": "L28576745",
+  "name": "Patchen's Point",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "pilwoo",
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S421910743": {
+  "d": "2027-01-01",
+  "loc": "L7046027",
+  "name": "Weston Heights/Kennedy Drive Neighborhood, Windsor, Vermont, US (43.443, -72.399",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "houfin",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421951431": {
+  "d": "2027-01-01",
+  "loc": "L249167",
+  "name": "Lyman Point Park",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "commer",
+   "rocpig1",
+   "amecro",
+   "carwre",
+   "amerob",
+   "cedwax",
+   "sonspa"
+  ]
+ },
+ "S421897243": {
+  "d": "2027-01-01",
+  "loc": "L249167",
+  "name": "Lyman Point Park",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "commer",
+   "rocpig1",
+   "amecro",
+   "carwre",
+   "amerob",
+   "cedwax",
+   "sonspa"
+  ]
+ },
+ "S421939050": {
+  "d": "2027-01-01",
+  "loc": "L1863933",
+  "name": "Hickory Ridge Road loop",
+  "complete": true,
+  "sp": [
+   "brdowl",
+   "dowwoo",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre"
+  ]
+ },
+ "S421898835": {
+  "d": "2027-01-01",
+  "loc": "L81319993",
+  "name": "Sykes Mountain Avenue, Hartford, Vermont, US (43.645, -72.331)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "normoc",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421903351": {
+  "d": "2027-01-01",
+  "loc": "L44429363",
+  "name": "47 Huntley Street, Norwich, Vermont, US (43.719, -72.314)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "carwre",
+   "houspa",
+   "daejun",
+   "whtspa"
+  ]
+ },
+ "S421877432": {
+  "d": "2027-01-01",
+  "loc": "L42520386",
+  "name": "05037, Brownsville US-VT 43.45484, -72.48327",
+  "complete": false,
+  "sp": [
+   "amecro",
+   "easblu"
+  ]
+ },
+ "S421878578": {
+  "d": "2027-01-01",
+  "loc": "L81316877",
+  "name": "47 Blood Hill Road, Norwich, Vermont, US (43.739, -72.279)",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "blujay",
+   "amecro",
+   "comrav"
+  ]
+ },
+ "S421881741": {
+  "d": "2027-01-01",
+  "loc": "L1060068",
+  "name": "Ed's Yard",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "blujay",
+   "bkcchi",
+   "whbnut2",
+   "daejun"
+  ]
+ },
+ "S421883540": {
+  "d": "2027-01-01",
+  "loc": "L81317616",
+  "name": "I-91 North between Exits 13 & 14, Norwich, Vermont, US (43.743, -72.262)",
+  "complete": false,
+  "sp": [
+   "rethaw",
+   "amecro"
+  ]
+ },
+ "S421877868": {
+  "d": "2027-01-01",
+  "loc": "L8439006",
+  "name": "Feeder",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "bkcchi",
+   "houspa",
+   "daejun"
+  ]
+ },
+ "S421867628": {
+  "d": "2027-01-01",
+  "loc": "L60777058",
+  "name": "Dunkin, 352 North Hartland Road, Hartford, Vermont, US (43.645, -72.342)",
+  "complete": false,
+  "sp": [
+   "rocpig1"
+  ]
+ },
+ "S421880850": {
+  "d": "2027-01-01",
+  "loc": "L725081",
+  "name": "Windsor Grasslands WMA",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "easblu",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S422000509": {
+  "d": "2027-01-01",
+  "loc": "L3264250",
+  "name": "Home, Breezy Hill Rd",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo1",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut2",
+   "easblu",
+   "amegfi",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421866548": {
+  "d": "2027-01-01",
+  "loc": "L81314845",
+  "name": "2459 Old River Road, Hartford, Vermont, US (43.7, -72.41)",
+  "complete": false,
+  "sp": [
+   "baleag",
+   "rethaw"
+  ]
+ },
+ "S421880693": {
+  "d": "2027-01-01",
+  "loc": "L14872818",
+  "name": "Lily Pond, White River Junction",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "moudov",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "normoc",
+   "houfin",
+   "slcjun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S422054683": {
+  "d": "2027-01-01",
+  "loc": "L15059652",
+  "name": "Quechee Gorge",
+  "complete": false,
+  "sp": [
+   "amecro",
+   "bkcchi"
+  ]
+ },
+ "S421874454": {
+  "d": "2027-01-01",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "rocpig1",
+   "perfal",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "houspa",
+   "houfin",
+   "amtspa",
+   "daejun"
+  ]
+ },
+ "S421950275": {
+  "d": "2027-01-01",
+  "loc": "L81328547",
+  "name": "3rd Avenue, Hartford, Vermont, US (43.647, -72.325)",
+  "complete": false,
+  "sp": [
+   "rocpig1",
+   "blujay",
+   "amecro"
+  ]
+ },
+ "S421951414": {
+  "d": "2027-01-01",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "rocpig1",
+   "moudov",
+   "perfal",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "normoc",
+   "houspa",
+   "houfin",
+   "amegfi",
+   "amtspa",
+   "daejun"
+  ]
+ },
+ "S421882838": {
+  "d": "2027-01-01",
+  "loc": "L687022",
+  "name": "Wilder Dam--boat ramp",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "rocpig1",
+   "moudov",
+   "perfal",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "normoc",
+   "houspa",
+   "houfin",
+   "amegfi",
+   "amtspa",
+   "daejun"
+  ]
+ },
+ "S421873107": {
+  "d": "2027-01-01",
+  "loc": "L28577200",
+  "name": "Pattrell Rd (Norwich, VT)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "blujay",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "houspa",
+   "daejun"
+  ]
+ },
+ "S421990592": {
+  "d": "2027-01-01",
+  "loc": "L4205920",
+  "name": "US-VT-Rochester-39 Huntington Pl - 43.8737x-72.8065",
+  "complete": true,
+  "sp": [
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "eursta",
+   "amegfi"
+  ]
+ },
+ "S421854008": {
+  "d": "2027-01-01",
+  "loc": "L5066939",
+  "name": "Trestle on Ompompanoosuc River",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "hoomer",
+   "amerob"
+  ]
+ },
+ "S421854502": {
+  "d": "2027-01-01",
+  "loc": "L3569150",
+  "name": "North Springfield Dam crest",
+  "complete": false,
+  "sp": [
+   "mallar3",
+   "ambduc"
+  ]
+ },
+ "S421926934": {
+  "d": "2027-01-01",
+  "loc": "L17454648",
+  "name": "163 Clay Hill Rd, Hartland US-VT (43.5938,-72.3811)",
+  "complete": true,
+  "sp": [
+   "rebwoo",
+   "dowwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "carwre",
+   "amerob",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421862178": {
+  "d": "2027-01-01",
+  "loc": "L1862185",
+  "name": "Bloody Brook floodplain",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "bkcchi",
+   "whbnut",
+   "brncre",
+   "carwre",
+   "easblu",
+   "houfin",
+   "amegfi",
+   "norcar"
+  ]
+ },
+ "S421847380": {
+  "d": "2027-01-01",
+  "loc": "L8092679",
+  "name": "Pompy Farm Oxbow",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "houfin",
+   "amegfi",
+   "amtspa",
+   "daejun",
+   "sonspa"
+  ]
+ },
+ "S421982311": {
+  "d": "2027-01-01",
+  "loc": "L17284484",
+  "name": "300 Gifford Rd, White River Junction US-VT 43.66247, -72.31731",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "rebwoo",
+   "haiwoo",
+   "amecro",
+   "bkcchi",
+   "carwre",
+   "normoc",
+   "easblu",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421862391": {
+  "d": "2027-01-01",
+  "loc": "L21972496",
+  "name": "South Main Street, Hartford, Vermont, US (43.645, -72.318)",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "moudov",
+   "baleag",
+   "rebwoo",
+   "dowwoo",
+   "yesfli",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "normoc",
+   "amerob",
+   "cedwax",
+   "houspa",
+   "houfin",
+   "amegfi",
+   "amtspa",
+   "slcjun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S421829955": {
+  "d": "2027-01-01",
+  "loc": "L28576875",
+  "name": "Farrell Farm Rd (Norwich, VT)",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "daejun"
+  ]
+ },
+ "S421814973": {
+  "d": "2027-01-01",
+  "loc": "L39088865",
+  "name": "Big Empty Field That Never Has Birds",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "blujay",
+   "eursta",
+   "easblu",
+   "amerob"
+  ]
+ },
+ "S421843490": {
+  "d": "2027-01-01",
+  "loc": "L684263",
+  "name": "Springfield Meadows (Flats), Connecticut River",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "moudov",
+   "rethaw",
+   "dowwoo1",
+   "haiwoo2",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut2",
+   "carwre",
+   "amerob",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421815088": {
+  "d": "2027-01-01",
+  "loc": "L249167",
+  "name": "Lyman Point Park",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "commer",
+   "rocpig1",
+   "rebwoo",
+   "dowwoo",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "houfin",
+   "slcjun",
+   "sonspa"
+  ]
+ },
+ "S421797246": {
+  "d": "2027-01-01",
+  "loc": "L7046027",
+  "name": "Weston Heights/Kennedy Drive Neighborhood, Windsor, Vermont, US (43.443, -72.399",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "carwre",
+   "amegfi",
+   "daejun"
+  ]
+ },
+ "S421784862": {
+  "d": "2027-01-01",
+  "loc": "L684256",
+  "name": "Black River mouth / Hoyts Landing",
+  "complete": true,
+  "sp": [
+   "baleag",
+   "blujay",
+   "amecro",
+   "houfin",
+   "amtspa"
+  ]
+ },
+ "S421800454": {
+  "d": "2027-01-01",
+  "loc": "L4124359",
+  "name": "Kendall Station Road",
+  "complete": true,
+  "sp": [
+   "hoomer",
+   "moudov",
+   "belkin1",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "eursta",
+   "houspa",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421784894": {
+  "d": "2027-01-01",
+  "loc": "L17275799",
+  "name": "Tafts Flat, Hartford, Vermont, US (43.665, -72.312) HNCBC",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "rebwoo",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "houfin",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421773468": {
+  "d": "2027-01-01",
+  "loc": "L1359887",
+  "name": "rte 132 ",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "bkcchi",
+   "eursta",
+   "daejun"
+  ]
+ },
+ "S421772112": {
+  "d": "2027-01-01",
+  "loc": "L2922742",
+  "name": "South Reading Home",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "moudov",
+   "rebwoo",
+   "dowwoo1",
+   "bkcchi",
+   "whbnut2",
+   "carwre"
+  ]
+ },
+ "S421762590": {
+  "d": "2027-01-01",
+  "loc": "L28577108",
+  "name": "Waterman Hill Rd (Norwich, VT)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "amerob",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421982143": {
+  "d": "2027-01-01",
+  "loc": "L29764121",
+  "name": "300 Gifford Rd, White River Junction US-VT 43.66251, -72.31743",
+  "complete": false,
+  "sp": [
+   "moudov",
+   "baleag",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "brncre",
+   "carwre",
+   "normoc",
+   "houfin",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421757733": {
+  "d": "2027-01-01",
+  "loc": "L81298880",
+  "name": "708 Goodrich Four Corners Road, Norwich, Vermont, US (43.755, -72.278)",
+  "complete": true,
+  "sp": [
+   "rethaw"
+  ]
+ },
+ "S421763074": {
+  "d": "2027-01-01",
+  "loc": "L39088883",
+  "name": "Hogwash Farm",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "moudov",
+   "blujay",
+   "amecro",
+   "comrav",
+   "tuftit",
+   "whbnut",
+   "eursta",
+   "easblu",
+   "houspa",
+   "houfin",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S422078058": {
+  "d": "2027-01-01",
+  "loc": "L3553748",
+  "name": "Campbell Flats Road",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rethaw",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "winwre3",
+   "eursta",
+   "amegfi",
+   "snobun",
+   "daejun"
+  ]
+ },
+ "S421783127": {
+  "d": "2027-01-01",
+  "loc": "L1283103",
+  "name": "Great Hawk-Upper Sparrow Hawk Rd",
+  "complete": true,
+  "sp": [
+   "dowwoo",
+   "bkcchi",
+   "rebnut",
+   "redcro"
+  ]
+ },
+ "S421739861": {
+  "d": "2027-01-01",
+  "loc": "L55672753",
+  "name": "Kate’s Yard Windsor US-VT 43.54108, -72.47920",
+  "complete": true,
+  "sp": [
+   "amecro"
+  ]
+ },
+ "S421738938": {
+  "d": "2027-01-01",
+  "loc": "L10400002",
+  "name": "Goodrich Four Corners (east end)",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amtspa",
+   "daejun"
+  ]
+ },
+ "S421782170": {
+  "d": "2027-01-01",
+  "loc": "L1283103",
+  "name": "Great Hawk-Upper Sparrow Hawk Rd",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi"
+  ]
+ },
+ "S421732483": {
+  "d": "2027-01-01",
+  "loc": "L17284726",
+  "name": "Loveland Road",
+  "complete": true,
+  "sp": [
+   "commer",
+   "bkcchi"
+  ]
+ },
+ "S422051453": {
+  "d": "2027-01-01",
+  "loc": "L8308321",
+  "name": "1 Richmond Farm",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amerob",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S422052944": {
+  "d": "2027-01-01",
+  "loc": "L3577866",
+  "name": "610 Lakota",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amerob",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421818652": {
+  "d": "2027-01-01",
+  "loc": "L153531",
+  "name": "91 Spring Pond Road",
+  "complete": true,
+  "sp": [
+   "rocpig1",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "brncre",
+   "carwre",
+   "normoc",
+   "easblu",
+   "houfin",
+   "amegfi",
+   "slcjun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S421762267": {
+  "d": "2027-01-01",
+  "loc": "L17274036",
+  "name": "Wilder South, Hartford, Vermont, US (43.669, -72.304) HNCBC",
+  "complete": true,
+  "sp": [
+   "commer",
+   "rocpig1",
+   "baleag",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "amerob",
+   "houspa",
+   "houfin",
+   "amegfi",
+   "slcjun",
+   "norcar"
+  ]
+ },
+ "S421866712": {
+  "d": "2027-01-01",
+  "loc": "L297975",
+  "name": "230 Elm St, Norwich",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "houfin"
+  ]
+ },
+ "S421742289": {
+  "d": "2027-01-01",
+  "loc": "L44429363",
+  "name": "47 Huntley Street, Norwich, Vermont, US (43.719, -72.314)",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "dowwoo",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "houspa",
+   "houfin",
+   "daejun",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S421848753": {
+  "d": "2026-12-31",
+  "loc": "L57377545",
+  "name": "Wilder Yard",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "eursta",
+   "amerob",
+   "cedwax",
+   "houfin",
+   "slcjun"
+  ]
+ },
+ "S421732979": {
+  "d": "2026-12-30",
+  "loc": "L165599",
+  "name": "VINS Quechee Nature Center",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "dowwoo",
+   "haiwoo",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "amegfi",
+   "slcjun"
+  ]
+ },
+ "S421815456": {
+  "d": "2026-12-30",
+  "loc": "L12287607",
+  "name": "Forest Hawk Farm",
+  "complete": false,
+  "sp": [
+   "merlin"
+  ]
  }
 }

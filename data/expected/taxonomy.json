@@ -455,5 +455,14 @@
  "dabduc1": {
   "name": "dabbling duck sp.",
   "category": "spuh"
+ },
+ "yesfli": {
+  "name": "Northern Flicker (Yellow-shafted)",
+  "category": "issf",
+  "reportAs": "norfli"
+ },
+ "winwre3": {
+  "name": "Winter Wren",
+  "category": "species"
  }
 }

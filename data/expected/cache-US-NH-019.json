@@ -1009,85 +1009,6 @@
    "dowwoo"
   ]
  },
- "S415047340": {
-  "d": "2026-12-04",
-  "loc": "L17431592",
-  "name": "Conservation easement, Rt. 12A, Claremont NH",
-  "complete": true,
-  "sp": [
-   "amecro",
-   "amegfi",
-   "amtspa"
-  ]
- },
- "S414992473": {
-  "d": "2026-12-04",
-  "loc": "L36340105",
-  "name": "249 Route 10 North, Grantham, New Hampshire, US (43.504, -72.133)",
-  "complete": false,
-  "sp": [
-   "amecro"
-  ]
- },
- "S415046874": {
-  "d": "2026-12-04",
-  "loc": "L9701021",
-  "name": "Morningside Farms, Charlestown",
-  "complete": true,
-  "sp": [
-   "rocpig1",
-   "moudov",
-   "rethaw",
-   "blujay",
-   "amecro",
-   "bkcchi",
-   "tuftit",
-   "easblu",
-   "houspa"
-  ]
- },
- "S415046098": {
-  "d": "2026-12-04",
-  "loc": "L18012768",
-  "name": "Oxbow wetland and Beaver Brook",
-  "complete": true,
-  "sp": [
-   "mallar3",
-   "moudov",
-   "rebwoo",
-   "dowwoo",
-   "haiwoo",
-   "pilwoo",
-   "blujay",
-   "amecro",
-   "bkcchi",
-   "amerob",
-   "amegfi",
-   "daejun",
-   "rewbla",
-   "norcar"
-  ]
- },
- "S415045254": {
-  "d": "2026-12-04",
-  "loc": "L17481625",
-  "name": "residence, Quaker City Rd, Unity NH",
-  "complete": true,
-  "sp": [
-   "rebwoo",
-   "dowwoo",
-   "haiwoo",
-   "blujay",
-   "comrav",
-   "bkcchi",
-   "tuftit",
-   "whbnut",
-   "rebnut",
-   "amerob",
-   "amegfi",
-   "norcar"
-  ]
- },
  "S420029109": {
   "d": "2026-12-26",
   "loc": "L81002800",
@@ -1325,6 +1246,257 @@
   "complete": false,
   "sp": [
    "bkcchi"
+  ]
+ },
+ "S421981319": {
+  "d": "2027-01-01",
+  "loc": "L35942602",
+  "name": "354 Cash Street Croydon Nh",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "norcar"
+  ]
+ },
+ "S421946962": {
+  "d": "2027-01-01",
+  "loc": "L12544134",
+  "name": "Trail to Leavitt Pond, Grantham",
+  "complete": false,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S421946963": {
+  "d": "2027-01-01",
+  "loc": "L12544134",
+  "name": "Trail to Leavitt Pond, Grantham",
+  "complete": false,
+  "sp": [
+   "comrav"
+  ]
+ },
+ "S421914141": {
+  "d": "2027-01-01",
+  "loc": "L38558107",
+  "name": "Route 12, Bellow Falls Rd, Charlestown US-NH",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "hoomer"
+  ]
+ },
+ "S421941809": {
+  "d": "2027-01-01",
+  "loc": "L38558107",
+  "name": "Route 12, Bellow Falls Rd, Charlestown US-NH",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "ambduc",
+   "hoomer"
+  ]
+ },
+ "S421908645": {
+  "d": "2027-01-01",
+  "loc": "L109527",
+  "name": "Connecticut River opposite Herricks Cove, Charlestown",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "comgol",
+   "hoomer",
+   "baleag"
+  ]
+ },
+ "S421941822": {
+  "d": "2027-01-01",
+  "loc": "L109527",
+  "name": "Connecticut River opposite Herricks Cove, Charlestown",
+  "complete": true,
+  "sp": [
+   "cangoo",
+   "mallar3",
+   "ambduc",
+   "comgol",
+   "hoomer",
+   "baleag"
+  ]
+ },
+ "S421897390": {
+  "d": "2027-01-01",
+  "loc": "L1123962",
+  "name": "Great Meadow, Charlestown",
+  "complete": false,
+  "sp": [
+   "rolhaw"
+  ]
+ },
+ "S421941830": {
+  "d": "2027-01-01",
+  "loc": "L1123962",
+  "name": "Great Meadow, Charlestown",
+  "complete": false,
+  "sp": [
+   "rolhaw"
+  ]
+ },
+ "S421887056": {
+  "d": "2027-01-01",
+  "loc": "L1431559",
+  "name": "Connecticut River--Ferry Road Boat Launch, Claremont",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "commer",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "easblu",
+   "cedwax",
+   "amegfi",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S421941846": {
+  "d": "2027-01-01",
+  "loc": "L1431559",
+  "name": "Connecticut River--Ferry Road Boat Launch, Claremont",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "commer",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "whbnut",
+   "easblu",
+   "cedwax",
+   "amegfi",
+   "whtspa",
+   "norcar"
+  ]
+ },
+ "S421852048": {
+  "d": "2027-01-01",
+  "loc": "L2715773",
+  "name": "Connecticut River--North End of River Rd., Plainfield",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "wiltur",
+   "rocpig1",
+   "baleag",
+   "rethaw",
+   "rebwoo",
+   "dowwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "eursta",
+   "easblu"
+  ]
+ },
+ "S421867147": {
+  "d": "2027-01-01",
+  "loc": "L2715773",
+  "name": "Connecticut River--North End of River Rd., Plainfield",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "wiltur",
+   "rocpig1",
+   "baleag",
+   "rethaw",
+   "rebwoo",
+   "dowwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "eursta",
+   "easblu"
+  ]
+ },
+ "S421812454": {
+  "d": "2027-01-01",
+  "loc": "L21589021",
+  "name": "Connecticut River Cartop Boat Access Cornish NH US-NH 43.47894, -72.38165",
+  "complete": true,
+  "sp": [
+   "ambduc",
+   "hoomer",
+   "commer",
+   "belkin1",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "houfin",
+   "amegfi"
+  ]
+ },
+ "S421867159": {
+  "d": "2027-01-01",
+  "loc": "L21589021",
+  "name": "Connecticut River Cartop Boat Access Cornish NH US-NH 43.47894, -72.38165",
+  "complete": true,
+  "sp": [
+   "ambduc",
+   "hoomer",
+   "commer",
+   "belkin1",
+   "blujay",
+   "amecro",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "houfin",
+   "amegfi"
+  ]
+ },
+ "S421760484": {
+  "d": "2027-01-01",
+  "loc": "L24276959",
+  "name": "348 Cornish Turnpike, Newport, New Hampshire, US (43.403, -72.238)",
+  "complete": true,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "brncre",
+   "daejun"
+  ]
+ },
+ "S421981596": {
+  "d": "2026-12-26",
+  "loc": "L35942602",
+  "name": "354 Cash Street Croydon Nh",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "norcar"
   ]
  }
 }

@@ -33,24 +33,6 @@
    "rethaw"
   ]
  },
- "S415023042": {
-  "d": "2026-12-04",
-  "loc": "L21704652",
-  "name": "Hulbert Outdoor Ctr., 2968 Lake Morey Rd, Fairlee US-VT (43.9344,-72.1400)",
-  "complete": true,
-  "sp": [
-   "gresca",
-   "rethaw",
-   "dowwoo",
-   "comrav",
-   "whbnut",
-   "amerob",
-   "cedwax",
-   "amtspa",
-   "daejun",
-   "whtspa"
-  ]
- },
  "S419650137": {
   "d": "2026-12-25",
   "loc": "L14158934",
@@ -1088,83 +1070,6 @@
    "norcar"
   ]
  },
- "S415060381": {
-  "d": "2026-12-04",
-  "loc": "L2082369",
-  "name": "Tenney Road, Cookeville",
-  "complete": true,
-  "sp": [
-   "pilwoo",
-   "blujay",
-   "comrav",
-   "bkcchi",
-   "rebnut",
-   "brncre"
-  ]
- },
- "S415020304": {
-  "d": "2026-12-04",
-  "loc": "L80287095",
-  "name": "VT-110, Washington US-VT (44.1025,-72.4361)",
-  "complete": true,
-  "sp": [
-   "baleag",
-   "blujay",
-   "amecro"
-  ]
- },
- "S416103387": {
-  "d": "2026-12-04",
-  "loc": "L80427208",
-  "name": "6000–6204 VT-12A, Randolph US-VT 43.98171, -72.75131",
-  "complete": false,
-  "sp": [
-   "wiltur"
-  ]
- },
- "S415019717": {
-  "d": "2026-12-04",
-  "loc": "L80287008",
-  "name": "Williamstown US-VT (44.0870,-72.5534)",
-  "complete": true,
-  "sp": [
-   "mallar3",
-   "blujay"
-  ]
- },
- "S415060783": {
-  "d": "2026-12-04",
-  "loc": "L7575216",
-  "name": "Cookeville Center",
-  "complete": true,
-  "sp": [
-   "moudov",
-   "dowwoo",
-   "haiwoo",
-   "blujay",
-   "amecro",
-   "bkcchi",
-   "tuftit",
-   "whbnut",
-   "brncre",
-   "amerob",
-   "amegfi"
-  ]
- },
- "S414972649": {
-  "d": "2026-12-04",
-  "loc": "L3346136",
-  "name": "Stevens Rd., Thetford",
-  "complete": true,
-  "sp": [
-   "blujay",
-   "amecro",
-   "eursta",
-   "easblu",
-   "cedwax",
-   "amegfi"
-  ]
- },
  "S419942991": {
   "d": "2026-12-26",
   "loc": "L10013713",
@@ -1591,6 +1496,193 @@
    "moudov",
    "dowwoo",
    "haiwoo",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S421976721": {
+  "d": "2027-01-01",
+  "loc": "L2082369",
+  "name": "Tenney Road, Cookeville",
+  "complete": true,
+  "sp": [
+   "haiwoo",
+   "pilwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "gockin",
+   "rebnut",
+   "brncre"
+  ]
+ },
+ "S421899209": {
+  "d": "2027-01-01",
+  "loc": "L39986251",
+  "name": "391 Newbury Crossing Road, Newbury, Vermont, US (44.067, -72.052)",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "brncre",
+   "redpol1",
+   "amegfi",
+   "snobun",
+   "amtspa",
+   "slcjun",
+   "sonspa"
+  ]
+ },
+ "S421939083": {
+  "d": "2027-01-01",
+  "loc": "L39986251",
+  "name": "391 Newbury Crossing Road, Newbury, Vermont, US (44.067, -72.052)",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "brncre",
+   "redpol1",
+   "amegfi",
+   "snobun",
+   "amtspa",
+   "slcjun",
+   "sonspa"
+  ]
+ },
+ "S421899211": {
+  "d": "2027-01-01",
+  "loc": "L39986251",
+  "name": "391 Newbury Crossing Road, Newbury, Vermont, US (44.067, -72.052)",
+  "complete": true,
+  "sp": [
+   "rethaw",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "whbnut",
+   "brncre",
+   "redpol1",
+   "amegfi",
+   "snobun",
+   "amtspa",
+   "slcjun",
+   "sonspa"
+  ]
+ },
+ "S421839502": {
+  "d": "2027-01-01",
+  "loc": "L752023",
+  "name": "Lake Morey - Fairlee (547 acres)",
+  "complete": true,
+  "sp": [
+   "mallar3",
+   "hoomer",
+   "dowwoo",
+   "amecro",
+   "tuftit",
+   "amerob"
+  ]
+ },
+ "S421796445": {
+  "d": "2027-01-01",
+  "loc": "L21998966",
+  "name": "Bradford House",
+  "complete": false,
+  "sp": [
+   "blujay",
+   "bkcchi",
+   "whbnut",
+   "rebnut",
+   "evegro",
+   "amegfi"
+  ]
+ },
+ "S422078608": {
+  "d": "2027-01-01",
+  "loc": "L8353543",
+  "name": "Vaughn Farm East Thet.",
+  "complete": true,
+  "sp": [
+   "wiltur",
+   "rocpig1",
+   "moudov",
+   "shshaw",
+   "coohaw",
+   "rethaw",
+   "rebwoo",
+   "dowwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "carwre",
+   "eursta",
+   "easblu",
+   "amerob",
+   "cedwax",
+   "houspa",
+   "amtspa",
+   "daejun",
+   "whtspa",
+   "sonspa",
+   "norcar"
+  ]
+ },
+ "S421988120": {
+  "d": "2027-01-01",
+  "loc": "L7575216",
+  "name": "Cookeville Center",
+  "complete": true,
+  "sp": [
+   "moudov",
+   "haiwoo",
+   "blujay",
+   "amecro",
+   "comrav",
+   "bkcchi",
+   "tuftit",
+   "whbnut",
+   "rebnut",
+   "amegfi",
+   "daejun",
+   "norcar"
+  ]
+ },
+ "S422077538": {
+  "d": "2027-01-01",
+  "loc": "L6605121",
+  "name": "1 2360 Academy Road",
+  "complete": true,
+  "sp": [
+   "brdowl",
+   "rebwoo",
+   "dowwoo",
+   "haiwoo",
+   "pilwoo",
+   "blujay",
    "amecro",
    "comrav",
    "bkcchi",
